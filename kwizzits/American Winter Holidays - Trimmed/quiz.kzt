@@ -157,7 +157,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "When is Christmas?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -220,7 +220,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What does 'celebrate' mean?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -265,7 +265,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Who celebrates Hanukkah?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -328,7 +328,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the holiday on December 25th",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -371,7 +371,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the verb: to do something special for a big day",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -420,7 +420,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the group of people who celebrate Hanukkah",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -441,7 +441,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What does 'rebuild' mean?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -479,7 +479,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What is a temple?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -541,7 +541,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "On Christmas, families eat a big dinner called a ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -591,7 +591,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "We ______ Christmas every December.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -637,7 +637,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the noun: a building used for religion",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -673,7 +673,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Hanukkah is usually in November or ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -698,7 +698,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "How many nights is Hanukkah?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -761,7 +761,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What is a candle?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -799,7 +799,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What does a lit candle give off?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -837,7 +837,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "People pray in a ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -867,7 +867,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the word: the dark time when the candles are lit",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -911,7 +911,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the noun: a wax stick that gives light",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -986,7 +986,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What do we call a donut with jelly inside?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -1024,7 +1024,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Which is the short name for a jelly-filled donut?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -1062,7 +1062,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Hanukkah lasts eight ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1082,7 +1082,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "How do you play with a dreidel?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -1120,7 +1120,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Please light the ______ on the cake.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1172,7 +1172,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell it (2 words): the short name for a jelly-filled donut",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1195,7 +1195,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What do families usually use to play dreidel?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -1327,7 +1327,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "On Hanukkah, people eat sweet foods like ______ donuts.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1349,7 +1349,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "When does Kwanzaa start?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -1412,7 +1412,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "On Hanukkah, families play a ______ with a dreidel.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1437,7 +1437,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "How many candles are lit during Kwanzaa?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -1500,7 +1500,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What does Kwanzaa honor?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -1563,7 +1563,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the word: the history and culture passed down in a family",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1590,7 +1590,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the noun: a big public celebration",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1611,7 +1611,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "When is Festivus?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -1649,7 +1649,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the word: the time of day after the sun goes down",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1671,7 +1671,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What is the Festivus pole like?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -1741,7 +1741,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the word: the way of life of a group of people",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1809,7 +1809,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the joke holiday from the TV show Seinfeld",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1827,7 +1827,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What is an 'airing of grievances'?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -1897,7 +1897,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Kwanzaa honors African-American ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1918,7 +1918,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the long thin stick used for Festivus",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -1936,7 +1936,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Which one is a feat of strength?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -2006,7 +2006,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Kwanzaa lasts seven ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2027,7 +2027,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "What is the Festivus dinner?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -2065,7 +2065,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Kwanzaa honors African heritage and ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2086,7 +2086,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Which three holidays have we learned about?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -2124,7 +2124,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the plural: complaints about things that are unfair",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2149,7 +2149,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "When is New Year's Eve?",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "answers": [
@@ -2187,7 +2187,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Festivus is on ______ 23rd.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2205,7 +2205,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the word: how strong you are",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2223,7 +2223,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Instead of a tree, Festivus has a ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2241,7 +2241,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the green leaf vegetable used in salad",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2269,7 +2269,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Spell the bright lights that explode in the night sky",
-      "timeLimit": 20,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2287,7 +2287,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "At Festivus there is an airing of ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2305,7 +2305,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Lifting a heavy object is a feat of ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2323,7 +2323,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "The Festivus dinner is meatloaf on top of ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2341,7 +2341,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "Hanukkah, Kwanzaa and Festivus are all winter ______.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
@@ -2370,7 +2370,7 @@
       "picture": null,
       "layout": "classic",
       "prompt": "On New Year's Eve, people watch ______ in the sky.",
-      "timeLimit": 30,
+      "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
