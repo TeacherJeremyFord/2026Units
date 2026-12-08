@@ -1,0 +1,259 @@
+{
+  "quizId": "quiz-mixed-sample",
+  "title": "Mixed Sample Quiz",
+  "description": "Fixture quiz covering all offline lecture item types.",
+  "author": "teacher-1",
+  "tags": [
+    "fixture",
+    "sample"
+  ],
+  "createdAt": "2026-03-09T00:00:00Z",
+  "updatedAt": "2026-03-09T00:00:00Z",
+  "settings": {
+    "timers": {
+      "lecture": {
+        "slide": 10,
+        "multiple-choice-2": 10,
+        "multiple-choice-3": 12,
+        "multiple-choice-4": 15,
+        "multiple-choice-5": 17,
+        "multiple-choice-6": 20,
+        "true-false": 10,
+        "multi-select-2": 12,
+        "multi-select-3": 15,
+        "multi-select-4": 17,
+        "multi-select-5": 20,
+        "multi-select-6": 22,
+        "short-answer": 30,
+        "stack-order": 25,
+        "domino": 25
+      },
+      "game": {
+        "multiple-choice-2": 10,
+        "multiple-choice-3": 12,
+        "multiple-choice-4": 15,
+        "multiple-choice-5": 17,
+        "multiple-choice-6": 20,
+        "true-false": 10,
+        "multi-select-2": 12,
+        "multi-select-3": 15,
+        "multi-select-4": 17,
+        "multi-select-5": 20,
+        "multi-select-6": 22,
+        "short-answer": 30,
+        "stack-order": 25,
+        "domino": 25
+      }
+    },
+    "scoring": {
+      "mode": "countdown",
+      "basePoints": 1000,
+      "floor": 0.8,
+      "streakMultiplier": 25,
+      "perfectGameMultiplier": 0.15
+    },
+    "scoreboardDisplay": "by-scoreboard",
+    "shuffleQuestions": false,
+    "shuffleAnswers": false,
+    "feedbackColors": {
+      "correctColor": "#22C55E",
+      "incorrectColor": "#EF4444"
+    }
+  },
+  "items": [
+    {
+      "itemId": "slide-intro",
+      "type": "slide",
+      "hidden": false,
+      "header": "Welcome",
+      "body": "This fixture quiz covers every lecture item type.",
+      "image": null,
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-hidden",
+      "type": "slide",
+      "hidden": true,
+      "header": "Hidden",
+      "body": "This slide should never appear in runtime flow.",
+      "image": null,
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "mc-brush",
+      "type": "multiple-choice",
+      "hidden": false,
+      "level": 0,
+      "prompt": "What do you brush your teeth with?",
+      "promptImage": null,
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "A toothbrush is used for brushing teeth.",
+      "answers": [
+        {
+          "answerId": "mc-a1",
+          "text": "Toothbrush",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "mc-a2",
+          "text": "Banana",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "mc-a3",
+          "text": "Notebook",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "mc-a4",
+          "text": "Pillow",
+          "image": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "itemId": "score-mid",
+      "type": "scoreboard",
+      "hidden": false,
+      "topN": 3,
+      "duration": 5
+    },
+    {
+      "itemId": "tf-mito",
+      "type": "true-false",
+      "hidden": false,
+      "level": 0,
+      "prompt": "Mitochondria help produce energy for the cell.",
+      "promptImage": null,
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "Mitochondria produce ATP.",
+      "correctAnswer": true
+    },
+    {
+      "itemId": "ms-primes",
+      "type": "multi-select",
+      "hidden": false,
+      "level": 1,
+      "prompt": "Select all prime numbers.",
+      "promptImage": null,
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "showHint": true,
+      "explanation": "2, 3, and 5 are prime.",
+      "answers": [
+        {
+          "answerId": "ms-a1",
+          "text": "2",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "ms-a2",
+          "text": "3",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "ms-a3",
+          "text": "4",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "ms-a4",
+          "text": "5",
+          "image": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "itemId": "sa-energy",
+      "type": "short-answer",
+      "hidden": false,
+      "level": 1,
+      "prompt": "What organelle produces energy?",
+      "promptImage": null,
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "The mitochondria produce ATP.",
+      "acceptedAnswers": [
+        "mitochondria",
+        "mitochondrion"
+      ],
+      "caseSensitive": false,
+      "trimWhitespace": true
+    },
+    {
+      "itemId": "stack-life",
+      "type": "stack-order",
+      "hidden": false,
+      "level": 2,
+      "prompt": "Order these life stages from youngest to oldest.",
+      "promptImage": null,
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "Egg, larva, pupa, adult.",
+      "validationMode": "submit",
+      "correctOrder": [
+        {
+          "answerId": "stack-a1",
+          "text": "Egg",
+          "image": null
+        },
+        {
+          "answerId": "stack-a2",
+          "text": "Larva",
+          "image": null
+        },
+        {
+          "answerId": "stack-a3",
+          "text": "Pupa",
+          "image": null
+        },
+        {
+          "answerId": "stack-a4",
+          "text": "Adult",
+          "image": null
+        }
+      ]
+    },
+    {
+      "itemId": "domino-days",
+      "type": "domino",
+      "hidden": false,
+      "level": 1,
+      "prompt": "Put the first three weekdays in order.",
+      "promptImage": null,
+      "timeLimit": null,
+      "pointMultiplier": 2,
+      "explanation": "Monday, Tuesday, Wednesday.",
+      "validationMode": "submit",
+      "correctOrder": [
+        {
+          "answerId": "domino-a1",
+          "text": "Monday",
+          "image": null
+        },
+        {
+          "answerId": "domino-a2",
+          "text": "Tuesday",
+          "image": null
+        },
+        {
+          "answerId": "domino-a3",
+          "text": "Wednesday",
+          "image": null
+        }
+      ]
+    }
+  ]
+}

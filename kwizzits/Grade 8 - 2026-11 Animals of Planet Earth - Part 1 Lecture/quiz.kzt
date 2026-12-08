@@ -1,0 +1,1686 @@
+{
+  "quizId": "lesson-mxdv2q5a5uxp",
+  "title": "Animals of Planet Earth",
+  "description": "Made from materials/Grade 8/2026-11 Animals of Planet Earth/Part 1 Lecture on 2026-12-07.",
+  "author": "",
+  "tags": [
+    "Grade 8",
+    "2026-11 Animals of Planet Earth",
+    "Part 1 Lecture"
+  ],
+  "createdAt": "2026-12-07T22:48:02.782Z",
+  "updatedAt": "2026-12-07T22:48:02.782Z",
+  "sources": [
+    {
+      "id": "pdf-mxdv2q5a5v21",
+      "kind": "pdf",
+      "name": "Animals of Planet Earth — Lecture",
+      "pages": [
+        "animals-of-planet-earth-001.jpg",
+        "animals-of-planet-earth-002.jpg",
+        "animals-of-planet-earth-003.jpg",
+        "animals-of-planet-earth-004.jpg",
+        "animals-of-planet-earth-005.jpg",
+        "animals-of-planet-earth-006.jpg",
+        "animals-of-planet-earth-007.jpg",
+        "animals-of-planet-earth-008.jpg",
+        "animals-of-planet-earth-009.jpg",
+        "animals-of-planet-earth-010.jpg",
+        "animals-of-planet-earth-011.jpg",
+        "animals-of-planet-earth-012.jpg",
+        "animals-of-planet-earth-013.jpg",
+        "animals-of-planet-earth-014.jpg",
+        "animals-of-planet-earth-015.jpg",
+        "animals-of-planet-earth-016.jpg",
+        "animals-of-planet-earth-017.jpg",
+        "animals-of-planet-earth-018.jpg",
+        "animals-of-planet-earth-019.jpg",
+        "animals-of-planet-earth-020.jpg",
+        "animals-of-planet-earth-021.jpg",
+        "animals-of-planet-earth-022.jpg",
+        "animals-of-planet-earth-023.jpg"
+      ]
+    }
+  ],
+  "settings": {
+    "scoring": {
+      "mode": "countdown",
+      "basePoints": 1000,
+      "floor": 0.8,
+      "streakMultiplier": 25,
+      "perfectGameMultiplier": 0.15
+    },
+    "leaderboardEvery": 3
+  },
+  "items": [
+    {
+      "itemId": "slide-mxdv2q5abpr2",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 1
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5abq8f",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 2
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5abr90",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 3
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5abspv",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 4
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv6atpcfos",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "📄 Wanted w610afb: Bodies of Water",
+      "body": "Q28 asks students to group rivers, lakes, and oceans, but Slide 4 only lists them without explaining the category.",
+      "wantId": "w610afb",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5abt7a",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 5
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5abu87",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 6
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5abvn2",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 7
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5abwyi",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 8
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5abx89",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 9
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv6atpcegg",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "image": "unit-nile_crocodile.jpg"
+      },
+      "header": "",
+      "body": "",
+      "image": "unit-nile_crocodile.jpg"
+    },
+    {
+      "itemId": "slide-mxdv2q5abyp6",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 10
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv6atpcdxu",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "image": "unit-goliath_frog.jpg"
+      },
+      "header": "",
+      "body": "",
+      "image": "unit-goliath_frog.jpg"
+    },
+    {
+      "itemId": "slide-mxdv2q5abz4q",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 11
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5ac0e6",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 12
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5ac1ux",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 13
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5ac2h3",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 14
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5ac3cy",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 15
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5ac4cz",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 16
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5ac5cy",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 17
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5ac63e",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 18
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv6atpccv",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "📄 Wanted w5b260a: Flightless Birds",
+      "body": "Q36 and Q70 test the misconception that all birds fly; the lecture mentions penguins and emus but never explicitly teaches they cannot fly.",
+      "wantId": "w5b260a",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5ac79v",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 19
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5ac8c2",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 20
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5ac9n4",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 21
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5aca8h",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 22
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdv2q5acbg0",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdv2q5a5v21",
+        "page": 23
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdv2q5a5w8s",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? The panda lives in Asia.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a5xpj",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which animal lives in Antarctica?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a62cs",
+          "text": "penguin",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a63hy",
+          "text": "elephant",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a64ap",
+          "text": "jaguar",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a65rr",
+          "text": "hedgehog",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a66x3",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: the biggest animal on land",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "elephant"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a673y",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? An ocean is a very big river.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a6835",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A river, a lake and an ocean are all ___.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a6do2",
+          "text": "water",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a6er2",
+          "text": "ice",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a6fx0",
+          "text": "mountains",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a6g2a",
+          "text": "land",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a6h32",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: very high land",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "mountain"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a6i34",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? There are 5 animal groups in our lesson.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a6jwv",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which one is NOT one of our 5 animal groups?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a6ont",
+          "text": "mammal",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a6pqn",
+          "text": "amphibian",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a6qpa",
+          "text": "insect",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a6rp8",
+          "text": "reptile",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a6sp9",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: the animal group with feathers",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "bird"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a6t9h",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? A mammal has hair or fur.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a6uys",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Baby mammals drink ___.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a6zph",
+          "text": "water",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a70rt",
+          "text": "milk",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a71f7",
+          "text": "juice",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a72gp",
+          "text": "nothing",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a73b",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: an animal with fur; babies drink milk",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "mammal"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a74ij",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? All birds can fly.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a75ui",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A bird has ___.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a7al7",
+          "text": "fur",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a7bo6",
+          "text": "gills and fins",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a7cg9",
+          "text": "wet skin",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a7d4a",
+          "text": "feathers and wings",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a7e32",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: soft, light parts that cover a bird",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "feathers"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a7fo4",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? A fish breathes air with its nose.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a7gcn",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A fish breathes with ___.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a7l7a",
+          "text": "gills",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a7m3i",
+          "text": "fur",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a7na7",
+          "text": "lungs",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a7ovu",
+          "text": "wings",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a7pkq",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: the parts of a fish that help it breathe in water",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "gills"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a7qen",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? A reptile has wet skin.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a7rpo",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A reptile has dry skin with ___.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a7wdu",
+          "text": "gills",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a7xb2",
+          "text": "scales",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a7ymb",
+          "text": "feathers",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a7zjs",
+          "text": "fur",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a80ni",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: an animal with dry skin and scales",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "reptile"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a81q9",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? An amphibian can live in water and on land.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a8249",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "\"Amphi\" means ___.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a87f7",
+          "text": "water",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a88d3",
+          "text": "both",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a89bz",
+          "text": "frog",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a8ae3",
+          "text": "cold",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a8bdu",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: an animal with wet skin; it lives in water and on land",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "amphibian"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a8cun",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? There are 7 continents.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a8dh3",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "How many animals are on our Animal Tour?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a8itw",
+          "text": "7",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a8jwq",
+          "text": "12",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a8kwy",
+          "text": "34",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a8l8y",
+          "text": "5",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a8m8y",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: a very big piece of land, like Asia or Africa",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "continent"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a8ndx",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? The Komodo dragon lives in Asia.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a8oy5",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which animal lives in Asia?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a8tsu",
+          "text": "jaguar",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a8ur0",
+          "text": "panda",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a8vlw",
+          "text": "kangaroo",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a8wof",
+          "text": "penguin",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a8x1l",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: the continent of the panda",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Asia"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a8y8z",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? The ostrich lives in Europe.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a8zb5",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which animal lives in Africa?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a94hj",
+          "text": "emu",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a9542",
+          "text": "puffin",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a96wh",
+          "text": "elephant",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a97p1",
+          "text": "grizzly bear",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a98wk",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: the continent of the elephant",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Africa"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a993e",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? The bald eagle lives in North America.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a9ajz",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which amphibian lives in North America?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a9ft",
+          "text": "Goliath frog",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a9go",
+          "text": "fire salamander",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a9h3u",
+          "text": "axolotl",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a9iu1",
+          "text": "green tree frog",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a9jyu",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: the continent of the grizzly bear (2 words)",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "North America"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a9k6p",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? The jaguar lives in the ocean.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a9lz5",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which bird lives in the South American rainforest?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5a9qfk",
+          "text": "ostrich",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a9rhm",
+          "text": "toucan",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5a9sni",
+          "text": "penguin",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5a9t5r",
+          "text": "puffin",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a9u5d",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: the continent of the jaguar (2 words)",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "South America"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a9v41",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? There are no reptiles in Antarctica.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5a9wrn",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Why are there no reptiles or amphibians in Antarctica?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5aa1zl",
+          "text": "There is no land.",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5aa2nt",
+          "text": "It is too cold.",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5aa361",
+          "text": "There is no water.",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5aa4b",
+          "text": "It is too hot.",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5aa51f",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: the coldest continent",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Antarctica"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5aa6sp",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? The hedgehog lives in Europe.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5aa7go",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which bird lives in Europe?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5aaczt",
+          "text": "toucan",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5aadwq",
+          "text": "emu",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5aaecq",
+          "text": "puffin",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5aaf3x",
+          "text": "peacock",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5aag2a",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: the continent of the hedgehog",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Europe"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5aahdq",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? The kangaroo lives in Australia.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5aait3",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which bird from Australia can't fly?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5aan6n",
+          "text": "emu",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5aao9",
+          "text": "puffin",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5aapi9",
+          "text": "toucan",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5aaq1s",
+          "text": "bald eagle",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5aartq",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: the continent of the kangaroo",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Australia"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5aas59",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? The platypus is a bird because it lays eggs.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5aat89",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The platypus is a mammal because ___.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5aaymu",
+          "text": "it has a bill",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5aaz8q",
+          "text": "it lives in rivers",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5ab0hv",
+          "text": "it has fur and babies drink milk",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5ab1b1",
+          "text": "it lays eggs",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5ab2wv",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: a mammal with a bill like a duck that lays eggs",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "platypus"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5ab33a",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? The leopard seal is a fish.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5ab4i6",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The leopard seal lives in the ocean, but it is a ___.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5ab9g5",
+          "text": "reptile",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5abanf",
+          "text": "mammal",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5abbn7",
+          "text": "amphibian",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5abcmx",
+          "text": "fish",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5abdxk",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: a big seal with spots from Antarctica (2 words)",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "leopard seal"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5abez9",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "True or false? The Nile crocodile is a reptile.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5abfxr",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which group is the axolotl in?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdv2q5abkte",
+          "text": "reptile",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5ablz0",
+          "text": "amphibian",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdv2q5abmla",
+          "text": "fish",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdv2q5abnxb",
+          "text": "mammal",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdv2q5abots",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spelling: which is correct? Clue: a big reptile from rivers in Africa",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "crocodile"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    }
+  ]
+}

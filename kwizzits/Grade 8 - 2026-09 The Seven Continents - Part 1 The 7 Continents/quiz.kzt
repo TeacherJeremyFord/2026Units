@@ -1,0 +1,589 @@
+{
+  "quizId": "lesson-mxdvywyc1bd",
+  "title": "The 7 Continents",
+  "description": "Made from materials/Grade 8/2026-09 The Seven Continents/Part 1 The 7 Continents on 2026-12-07.",
+  "author": "",
+  "tags": [
+    "Grade 8",
+    "2026-09 The Seven Continents",
+    "Part 1 The 7 Continents"
+  ],
+  "createdAt": "2026-12-07T23:13:04.596Z",
+  "updatedAt": "2026-12-07T23:13:04.596Z",
+  "sources": [
+    {
+      "id": "pdf-mxdvywyc238",
+      "kind": "pdf",
+      "name": "Presentation - The 7 Continents",
+      "pages": [
+        "presentation-the-7-continents-001.jpg",
+        "presentation-the-7-continents-002.jpg",
+        "presentation-the-7-continents-003.jpg",
+        "presentation-the-7-continents-004.jpg",
+        "presentation-the-7-continents-005.jpg",
+        "presentation-the-7-continents-006.jpg",
+        "presentation-the-7-continents-007.jpg",
+        "presentation-the-7-continents-008.jpg",
+        "presentation-the-7-continents-009.jpg",
+        "presentation-the-7-continents-010.jpg",
+        "presentation-the-7-continents-011.jpg"
+      ]
+    }
+  ],
+  "settings": {
+    "scoring": {
+      "mode": "countdown",
+      "basePoints": 1000,
+      "floor": 0.8,
+      "streakMultiplier": 25,
+      "perfectGameMultiplier": 0.15
+    },
+    "leaderboardEvery": 3
+  },
+  "items": [
+    {
+      "itemId": "slide-mxdvywyc1ti",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 1
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdvywyc1uqo",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 2
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvywyc3y",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A continent is a big piece of land.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvywyc1vxo",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 3
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdvywyc1wim",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 4
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdw1hly29j8",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "📄 Wanted w2e4822: a simple chart showing major languages spoken in Asia (e.g., Mandarin, Hindi, Arabic)",
+      "body": "Q7 asks about Asian languages, but Slide 5 only covers population.",
+      "wantId": "w2e4822",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvywyc49u",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Mount Everest is the highest ______ in the world.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "mountain"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvywyc5m2",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "How many different languages do people speak in Asia?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvywycb30",
+          "text": "About 50",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywyca8b",
+          "text": "More than 2,000",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvywycc6n",
+          "text": "Less than 100",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywycd1k",
+          "text": "Only one",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvywyc1xc4",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 5
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvywycee3",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The Sahara Desert is in Africa.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvywycf81",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The ______ River is the longest river in the world.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Nile"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvywyc1y1",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 6
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvywycga",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which country has the Grand Canyon?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvywyclsu",
+          "text": "USA",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvywycoja",
+          "text": "Brazil",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywycn9o",
+          "text": "Mexico",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywycm2h",
+          "text": "Canada",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvywyc1ztx",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 7
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdw1hly28ys",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "📄 Wanted w32ccf9: a labeled map highlighting the Andes Mountains along South America's western coast",
+      "body": "Q15 asks about the Andes, but Slide 13 only covers the Amazon.",
+      "wantId": "w32ccf9",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvywycpl5",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The Amazon Rainforest is in South America.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvywycqzl",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which continent has the Andes Mountains?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvywycvkt",
+          "text": "South America",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvywycxpk",
+          "text": "Asia",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywycwz3",
+          "text": "Africa",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywycyyr",
+          "text": "Europe",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvywyc203i",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 8
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdw1hly27xc",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "📄 Wanted w8570c5: a simple graphic showing that most of Earth's fresh water is stored as ice in Antarctica",
+      "body": "Q18 asks about fresh water storage, but Slide 16 omits it.",
+      "wantId": "w8570c5",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdw1hly26n9",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted wb64057: a clear photo of emperor penguins on Antarctic ice",
+      "body": "Q17 asks about Antarctic animals, but Slide 16 only vaguely mentions them.",
+      "wantId": "wb64057",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvywyczzs",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What animal lives in Antarctica?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvywyc16z5",
+          "text": "Kangaroos",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywyc17lb",
+          "text": "Elephants",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywyc14w4",
+          "text": "Penguins",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvywyc15ws",
+          "text": "Lions",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvywyc18oa",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Most of the fresh water on Earth is ______ here.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "frozen"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvywyc212j",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 9
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdw1hly25if",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "📄 Wanted we42e5b: a map of Europe with major language groups labeled (e.g., Romance, Germanic, Slavic)",
+      "body": "Q21 asks about European languages, but Slide 19 only covers countries.",
+      "wantId": "we42e5b",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvywyc19i9",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Vatican City is the smallest country in the world.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvywyc1ag1",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which language is spoken in Europe?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvywyc1ghk",
+          "text": "Japanese",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywyc1hn",
+          "text": "Swahili",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywyc1ft7",
+          "text": "French",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvywyc1im3",
+          "text": "Hindi",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvywyc22b7",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 10
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdw1hly24e2",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted wbb6d6f: a photo of a koala resting in a eucalyptus tree",
+      "body": "Q24 asks about koala behavior, but Slide 22 only introduces 'special animals'.",
+      "wantId": "wbb6d6f",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvywyc1jtx",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Australia is the ______ continent.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "smallest"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvywyc1k3s",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What do koalas do all day?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvywyc1qdc",
+          "text": "Jump very high",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywyc1rhc",
+          "text": "Swim in oceans",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywyc1sux",
+          "text": "Build homes",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvywyc1pvg",
+          "text": "Sleep in trees",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvywyc23ch",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvywyc238",
+        "page": 11
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,901 @@
+{
+  "quizId": "lesson-mxdx5o6m53dt",
+  "title": "Fall Festivals and Holidays",
+  "description": "Made from materials/Grade 8/2026-10 Fall Festivals and Holidays/Stations Spiral on 2026-12-07.",
+  "author": "",
+  "tags": [
+    "Grade 8",
+    "2026-10 Fall Festivals and Holidays",
+    "Stations Spiral"
+  ],
+  "createdAt": "2026-12-07T23:46:19.438Z",
+  "updatedAt": "2026-12-07T23:46:19.438Z",
+  "sources": [],
+  "settings": {
+    "scoring": {
+      "mode": "countdown",
+      "basePoints": 1000,
+      "floor": 0.8,
+      "streakMultiplier": 25,
+      "perfectGameMultiplier": 0.15
+    },
+    "leaderboardEvery": 0
+  },
+  "items": [
+    {
+      "itemId": "q-mxdx5o6m54iu",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "SLIDE: Halloween",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m59g5",
+          "text": "costume",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m5ans",
+          "text": "candy",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m5b3s",
+          "text": "ghost",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m5c72",
+          "text": "decorate",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdx89okacrx",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w3b1e8a: children wearing costumes and holding bags of candy",
+      "body": "Q2, Q5, and Q9 ask about costumes and candy, which the slide only names",
+      "wantId": "w3b1e8a",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdx5o6m5dy3",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "At Halloween, children wear costumes and get candy.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m5eqo",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "SLIDE: Day of the Dead",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m5jyt",
+          "text": "ancestor",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m5k6s",
+          "text": "candle",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m5l1o",
+          "text": "remember",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m5mju",
+          "text": "honor",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdx89okabqd",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted wa5fa6c: a colorful altar with marigolds and sugar skulls",
+      "body": "Q4 asks if the holiday is sad/scary; a picture clarifies it is actually celebratory",
+      "wantId": "wa5fa6c",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdx5o6m5nhc",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Day of the Dead is a sad and scary holiday.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m5on8",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "At Halloween, children wear ___ and get candy.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m5tgs",
+          "text": "costumes",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m5uyx",
+          "text": "mooncakes",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m5vkp",
+          "text": "lanterns",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m5wlh",
+          "text": "turkeys",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m5x5h",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "SLIDE: Ghost Month",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m62w5",
+          "text": "spirit",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m63lp",
+          "text": "pray",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m64s4",
+          "text": "worship",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m65k0",
+          "text": "ghost",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdx89okaa4h",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w036ccc: food offerings placed on a table or street",
+      "body": "Q7 asks about giving food to hungry ghosts, which the slide only names",
+      "wantId": "w036ccc",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdx5o6m66r6",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "In Ghost Month, people give food to hungry ghosts.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m6778",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "On Day of the Dead, families remember and honor their ___.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m6c9h",
+          "text": "pumpkins",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m6dvy",
+          "text": "ancestors",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m6e7n",
+          "text": "costumes",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m6f4e",
+          "text": "lanterns",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m6gp3",
+      "type": "multi-select",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell it! Children get this at Halloween. c _ _ _ y",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m6lsv",
+          "text": "candy",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m6mmt",
+          "text": "candy",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m6n6p",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "SLIDE: Mid-Autumn Festival",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m6so7",
+          "text": "moon",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m6to",
+          "text": "lantern",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m6uci",
+          "text": "gather",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m6v15",
+          "text": "share",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdx89oka974",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w3a408e: families eating mooncakes under a full moon while holding lanterns",
+      "body": "Q16 and Q21 ask about mooncakes and lanterns, which are central but only named on the slide",
+      "wantId": "w3a408e",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdx5o6m6w5r",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Mid-Autumn Festival is about the sun.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m6xkr",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "In Ghost Month, people ___ and give food to the ghosts.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m72wk",
+          "text": "wear costumes",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m73c9",
+          "text": "eat turkey",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m74n1",
+          "text": "pray",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m75v7",
+          "text": "carry lanterns",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m76sr",
+      "type": "multi-select",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell it! You light it. It is on the table for Day of the Dead. c _ _ _ l e",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m7bja",
+          "text": "candle",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m7c2c",
+          "text": "candle",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m7dyl",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "SLIDE: Diwali",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m7ik5",
+          "text": "decorate",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m7ja5",
+          "text": "candle",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m7kfl",
+          "text": "pray",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m7li7",
+          "text": "share",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdx89oka8la",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted wc5d061: a home exterior decorated with rows of oil lamps",
+      "body": "Q20 and Q25 ask about decorating homes with lamps and candles, which the slide only names",
+      "wantId": "wc5d061",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdx5o6m7m86",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Diwali is a festival of lights.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m7n65",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "At Mid-Autumn Festival, families eat ___ and look at the moon.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m7si9",
+          "text": "candy",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m7txl",
+          "text": "turkey",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m7u3n",
+          "text": "mooncakes",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m7v11",
+          "text": "pumpkin pie",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m7wsa",
+      "type": "multi-select",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell it! A spirit of a dead person. g _ _ _ t",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m81sp",
+          "text": "ghost",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m82t9",
+          "text": "ghost",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m832k",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "SLIDE: Thanksgiving",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m88v8",
+          "text": "gather",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m8992",
+          "text": "thankful",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m8aac",
+          "text": "harvest",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m8bf0",
+          "text": "share",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdx89oka7ow",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w9090a5: a large autumn harvest table with pumpkins, corn, and turkey",
+      "body": "Q19, Q24, and Q27 ask about the season, gratitude, and farm food; a picture provides visual context for 'harvest' and 'thankful'",
+      "wantId": "w9090a5",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdx5o6m8cf3",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Thanksgiving is in the spring.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m8dde",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "At Diwali, people ___ their homes with lamps and candles.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m8itx",
+          "text": "decorate",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m8j5u",
+          "text": "harvest",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m8kmw",
+          "text": "gather",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m8l5h",
+          "text": "pray",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m8myk",
+      "type": "multi-select",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell it! Children carry this at Mid-Autumn Festival. l _ _ _ _ _ n",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m8rk5",
+          "text": "lantern",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m8s2y",
+          "text": "lantern",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m8tq6",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "SLIDE: Chuseok",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m8ymd",
+          "text": "harvest",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m8zuz",
+          "text": "ancestor",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m90vn",
+          "text": "honor",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m916v",
+          "text": "moon",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdx89oka6lg",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted wbe4aca: a family gathering outdoors looking at a large full moon",
+      "body": "Q23 and Q26 ask about honoring ancestors and celebrating under the full moon, which the slide only names",
+      "wantId": "wbe4aca",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdx5o6m924x",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "At Chuseok, families honor their ancestors.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m935j",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "At Thanksgiving, people say what they are ___ for.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m98wd",
+          "text": "scary",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m99k9",
+          "text": "hungry",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m9a2d",
+          "text": "thankful",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m9be9",
+          "text": "sorry",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m9c5",
+      "type": "multi-select",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell it! Make your home look nice for Diwali. d _ _ _ _ _ _ e",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m9h27",
+          "text": "decorate",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m9icp",
+          "text": "decorate",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m9jh4",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Chuseok celebrates the ___ under the full moon.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m9oil",
+          "text": "candy",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m9p2z",
+          "text": "costumes",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m9qhz",
+          "text": "ghosts",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdx5o6m9rkg",
+          "text": "harvest",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m9sgk",
+      "type": "multi-select",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell it! Bringing in food from the farm in the fall. h _ _ _ _ _ t",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6m9xad",
+          "text": "harvest",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6m9yf5",
+          "text": "harvest",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdx5o6m9z2j",
+      "type": "multi-select",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell it! Your family members from long ago. a _ _ _ _ _ _ r s",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdx5o6ma424",
+          "text": "ancestors",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdx5o6ma5sm",
+          "text": "ancestors",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    }
+  ]
+}

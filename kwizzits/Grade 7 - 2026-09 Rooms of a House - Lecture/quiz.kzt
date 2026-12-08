@@ -1,0 +1,658 @@
+{
+  "quizId": "lesson-mxdwif1d1ag",
+  "title": "Rooms of a House",
+  "description": "Made from materials/Grade 7/2026-09 Rooms of a House/Lecture on 2026-12-07.",
+  "author": "",
+  "tags": [
+    "Grade 7",
+    "2026-09 Rooms of a House",
+    "Lecture"
+  ],
+  "createdAt": "2026-12-07T23:28:14.497Z",
+  "updatedAt": "2026-12-07T23:28:14.497Z",
+  "sources": [
+    {
+      "id": "pdf-mxdwif1d2wk",
+      "kind": "pdf",
+      "name": "Rooms of a House - 2025-26",
+      "pages": [
+        "rooms-of-a-house-2025-26-001.jpg",
+        "rooms-of-a-house-2025-26-002.jpg",
+        "rooms-of-a-house-2025-26-003.jpg",
+        "rooms-of-a-house-2025-26-004.jpg",
+        "rooms-of-a-house-2025-26-005.jpg",
+        "rooms-of-a-house-2025-26-006.jpg",
+        "rooms-of-a-house-2025-26-007.jpg",
+        "rooms-of-a-house-2025-26-008.jpg",
+        "rooms-of-a-house-2025-26-009.jpg",
+        "rooms-of-a-house-2025-26-010.jpg",
+        "rooms-of-a-house-2025-26-011.jpg",
+        "rooms-of-a-house-2025-26-012.jpg",
+        "rooms-of-a-house-2025-26-013.jpg",
+        "rooms-of-a-house-2025-26-014.jpg",
+        "rooms-of-a-house-2025-26-015.jpg",
+        "rooms-of-a-house-2025-26-016.jpg",
+        "rooms-of-a-house-2025-26-017.jpg",
+        "rooms-of-a-house-2025-26-018.jpg",
+        "rooms-of-a-house-2025-26-019.jpg",
+        "rooms-of-a-house-2025-26-020.jpg"
+      ]
+    }
+  ],
+  "settings": {
+    "scoring": {
+      "mode": "countdown",
+      "basePoints": 1000,
+      "floor": 0.8,
+      "streakMultiplier": 25,
+      "perfectGameMultiplier": 0.15
+    },
+    "leaderboardEvery": 3
+  },
+  "items": [
+    {
+      "itemId": "slide-mxdwif1e1kqh",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 1
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1lez",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 2
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwkqky281n",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted wff8c91: a bedroom with a bed",
+      "body": "Q3 and Q13 ask about sleeping in the bedroom",
+      "wantId": "wff8c91",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1d3kw",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Where do you sleep?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwif1e81r",
+          "text": "Bedroom",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdwif1eael",
+          "text": "Garage",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1e92d",
+          "text": "Kitchen",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1ebvz",
+          "text": "Yard",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdwif1ecx5",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "You swim in the ______.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Swimming Pool"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1m5w",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 3
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1ner",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 4
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1o52",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 5
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1pka",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 6
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1qsd",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 7
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1rx6",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 8
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwkqky27ia",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted we12c71: a kitchen with a stove and fridge",
+      "body": "Q11 and Q21 ask about cooking food",
+      "wantId": "we12c71",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1edal",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Where do you cook food?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwif1eker",
+          "text": "Garage",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1ejvp",
+          "text": "Bathroom",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1eigg",
+          "text": "Kitchen",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdwif1el3r",
+          "text": "Yard",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1sb2",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 9
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1emmj",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "People sleep in the bedroom.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1tsl",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 10
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwkqky26ow",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w2b15c7: a garage with a car inside",
+      "body": "Q15 and Q29 ask about parking cars in the garage",
+      "wantId": "w2b15c7",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1en5s",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "You park your car in the ______.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "garage"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1uzq",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 11
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwkqky25px",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted wc2d0bb: a laundry room with a washing machine",
+      "body": "Q17 and Q25 ask about washing clothes",
+      "wantId": "wc2d0bb",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1eo40",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Where do you wash clothes?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwif1eubr",
+          "text": "Kitchen",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1evmq",
+          "text": "Pantry",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1etm7",
+          "text": "Laundry Room",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdwif1ewih",
+          "text": "Parlor",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1vgv",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 12
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1exr8",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The yard is outside the house.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1wwp",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 13
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwkqky24sv",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w92f083: a living room with sofas and a TV",
+      "body": "Q27 asks about watching TV with family",
+      "wantId": "w92f083",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1eypd",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Where do you cook dinner?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwif1e14n7",
+          "text": "Bedroom",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1e16lw",
+          "text": "Yard",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1e157p",
+          "text": "Bathroom",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1e13jz",
+          "text": "Kitchen",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1xt7",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 14
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1e17nn",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "People sleep in the bedroom.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1y5y",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 15
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1e182e",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "You wash clothes in the ______.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "laundry room"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e1z8z",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 16
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1e19ss",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Where do you watch TV with your family?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwif1e1fub",
+          "text": "Garage",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1e1etv",
+          "text": "Living Room",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdwif1e1hxv",
+          "text": "Nursery",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwif1e1gxb",
+          "text": "Pantry",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e20kr",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 17
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1e1ie9",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The garage is for cars.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e21u",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 18
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwif1e1jvn",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "You store food in the ______.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "pantry"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwif1e22rw",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 19
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwif1e23s6",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwif1d2wk",
+        "page": 20
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    }
+  ]
+}

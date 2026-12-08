@@ -1,0 +1,820 @@
+{
+  "quizId": "lesson-mxdvjghs1gx",
+  "title": "Part 3 Body Clues",
+  "description": "Made from materials/Grade 8/2026-11 Animals of Planet Earth/Part 3 Body Clues on 2026-12-07.",
+  "author": "",
+  "tags": [
+    "Grade 8",
+    "2026-11 Animals of Planet Earth",
+    "Part 3 Body Clues"
+  ],
+  "createdAt": "2026-12-07T23:01:03.423Z",
+  "updatedAt": "2026-12-07T23:01:03.423Z",
+  "sources": [
+    {
+      "id": "pdf-mxdvjghs254",
+      "kind": "pdf",
+      "name": "Animals_of_Planet_Earth_-_Lecture_3_Body_Clues",
+      "pages": [
+        "animals-of-planet-earth-001.jpg",
+        "animals-of-planet-earth-002.jpg",
+        "animals-of-planet-earth-003.jpg",
+        "animals-of-planet-earth-004.jpg",
+        "animals-of-planet-earth-005.jpg",
+        "animals-of-planet-earth-006.jpg",
+        "animals-of-planet-earth-007.jpg",
+        "animals-of-planet-earth-008.jpg",
+        "animals-of-planet-earth-009.jpg",
+        "animals-of-planet-earth-010.jpg",
+        "animals-of-planet-earth-011.jpg",
+        "animals-of-planet-earth-012.jpg",
+        "animals-of-planet-earth-013.jpg",
+        "animals-of-planet-earth-014.jpg",
+        "animals-of-planet-earth-015.jpg",
+        "animals-of-planet-earth-016.jpg",
+        "animals-of-planet-earth-017.jpg",
+        "animals-of-planet-earth-018.jpg"
+      ]
+    }
+  ],
+  "settings": {
+    "scoring": {
+      "mode": "countdown",
+      "basePoints": 1000,
+      "floor": 0.8,
+      "streakMultiplier": 25,
+      "perfectGameMultiplier": 0.15
+    },
+    "leaderboardEvery": 5
+  },
+  "items": [
+    {
+      "itemId": "slide-mxdvjghs2g6z",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 1
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2hm5",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 2
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghs3ro",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What are the two body clues we look for?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvjghsbyz",
+          "text": "Name and habitat",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs85l",
+          "text": "Body covering and breathing method",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvjghsaya",
+          "text": "Number of legs and eyes",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs9x",
+          "text": "Skin color and size",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2i57",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 3
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghscdb",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which animal group breathes with lungs and drinks milk? ______",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "mammal"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2jkg",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 4
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghsda9",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Scales are small, hard plates on the skin.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2k87",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 5
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghsek3",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What covers a mammal's body?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvjghslir",
+          "text": "Wet skin",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghsm5b",
+          "text": "Scales",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghsk2n",
+          "text": "Feathers",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghsjer",
+          "text": "Hair or fur",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2lhe",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 6
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghsnk0",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What do only mammal mothers make? ______",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "milk"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2mk7",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 7
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghsoha",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Only birds have feathers.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2nf2",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 8
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghsp41",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What takes oxygen from the water?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvjghsueg",
+          "text": "Gills",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvjghsvnm",
+          "text": "Lungs",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghsxo7",
+          "text": "Scales",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghswr3",
+          "text": "Fins",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2ooc",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 9
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghsysz",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Reptiles have ______ skin.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "dry"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2p6m",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 10
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghszct",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What do adult amphibians use to breathe?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvjghs153h",
+          "text": "Gills",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs17z1",
+          "text": "Beak",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs146q",
+          "text": "Lungs",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvjghs16aa",
+          "text": "Fins",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2qrd",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 11
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghs18d0",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The word part \"amphi\" means both.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2rlq",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 12
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghs19w8",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "All five groups have a ______.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "backbone"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2sbo",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 13
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdvmwmw31ph",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "image": "unit-fire_salamander.jpg"
+      },
+      "header": "",
+      "body": "",
+      "image": "unit-fire_salamander.jpg"
+    },
+    {
+      "itemId": "slide-mxdvmwmw30wn",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "image": "unit-frilled_lizard.jpg"
+      },
+      "header": "",
+      "body": "",
+      "image": "unit-frilled_lizard.jpg"
+    },
+    {
+      "itemId": "q-mxdvjghs1aav",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which group is a frilled lizard?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvjghs1hhm",
+          "text": "Fish",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs1g5c",
+          "text": "Amphibian",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs1irg",
+          "text": "Bird",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs1fnu",
+          "text": "Reptile",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvjghs1jii",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A fire salamander has dry skin with scales.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2tnd",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 14
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdvmwmw2zfr",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "image": "unit-platypus.jpg"
+      },
+      "header": "",
+      "body": "",
+      "image": "unit-platypus.jpg"
+    },
+    {
+      "itemId": "q-mxdvjghs1kxb",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The platypus has ________, so it is a mammal.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "fur"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvjghs1lp5",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What do platypus babies drink?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvjghs1q2o",
+          "text": "Milk",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvjghs1t2p",
+          "text": "Eggs",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs1r8j",
+          "text": "Water",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs1su5",
+          "text": "Fish",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2us",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 15
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdvmwmv2ygv",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "image": "unit-leopard_seal.jpg"
+      },
+      "header": "",
+      "body": "",
+      "image": "unit-leopard_seal.jpg"
+    },
+    {
+      "itemId": "q-mxdvjghs1unj",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A leopard seal breathes with gills.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvjghs1vhq",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which body clue shows a leopard seal is a mammal?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvjghs20kc",
+          "text": "Fur",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvjghs21rr",
+          "text": "Scales",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs22i2",
+          "text": "Feathers",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs23pj",
+          "text": "Gills",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2v7n",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 16
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghs24in",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "It has gills and fins. It is a/an ________.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "fish"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvjghs25ig",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which group has dry scales and lungs?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdvjghs2d7c",
+          "text": "Fish",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs2ckl",
+          "text": "Bird",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdvjghs2aem",
+          "text": "Reptile",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdvjghs2b3i",
+          "text": "Amphibian",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2wni",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 17
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdvjghs2x1k",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdvjghs254",
+        "page": 18
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdvjghs2ewh",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Wet skin means the animal is a reptile.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdvjghs2fj4",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A bird has feathers and a ________.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "beak"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    }
+  ]
+}

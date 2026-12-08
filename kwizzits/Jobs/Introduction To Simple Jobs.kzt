@@ -1,0 +1,632 @@
+{
+  "quizId": "lecture-Introduction To Simple Jobs",
+  "title": "Lecture: Introduction To Simple Jobs",
+  "description": "PDF lecture converted from Introduction To Simple Jobs.pdf",
+  "author": "converter",
+  "tags": [
+    "pdf-converted",
+    "lecture"
+  ],
+  "createdAt": "2026-04-07T09:57:31.382616+00:00",
+  "updatedAt": "2026-04-07T09:57:31.382616+00:00",
+  "settings": {
+    "timers": {
+      "lecture": {
+        "slide": 10,
+        "multiple-choice-2": 10,
+        "multiple-choice-3": 12,
+        "multiple-choice-4": 15,
+        "multiple-choice-5": 17,
+        "multiple-choice-6": 20,
+        "true-false": 10,
+        "multi-select-2": 12,
+        "multi-select-3": 15,
+        "multi-select-4": 17,
+        "multi-select-5": 20,
+        "multi-select-6": 22,
+        "short-answer": 30,
+        "stack-order": 25,
+        "domino": 25
+      },
+      "game": {
+        "multiple-choice-2": 10,
+        "multiple-choice-3": 12,
+        "multiple-choice-4": 15,
+        "multiple-choice-5": 17,
+        "multiple-choice-6": 20,
+        "true-false": 10,
+        "multi-select-2": 12,
+        "multi-select-3": 15,
+        "multi-select-4": 17,
+        "multi-select-5": 20,
+        "multi-select-6": 22,
+        "short-answer": 30,
+        "stack-order": 25,
+        "domino": 25
+      }
+    },
+    "scoring": {
+      "mode": "countdown",
+      "basePoints": 1000,
+      "floor": 0.8,
+      "streakMultiplier": 25,
+      "perfectGameMultiplier": 0.15
+    },
+    "scoreboardDisplay": "auto",
+    "shuffleQuestions": false,
+    "shuffleAnswers": false,
+    "feedbackColors": {
+      "correctColor": "#22C55E",
+      "incorrectColor": "#EF4444"
+    }
+  },
+  "items": [
+    {
+      "itemId": "slide-001",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 1",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_001.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-002",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 2",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_002.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-003",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 3",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_003.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-004",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 4",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_004.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-005",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 5",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_005.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-006",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 6",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_006.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-007",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 7",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_007.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-008",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 8",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_008.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-009",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 9",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_009.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-010",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 10",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_010.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-011",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 11",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_011.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-012",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 12",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_012.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-013",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 13",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_013.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-014",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 14",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_014.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-015",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 15",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_015.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-016",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 16",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_016.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-017",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 17",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_017.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-018",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 18",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_018.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-019",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 19",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_019.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-020",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 20",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_020.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-021",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 21",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_021.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-022",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 22",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_022.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "slide-023",
+      "type": "slide",
+      "hidden": false,
+      "header": "Page 23",
+      "body": "",
+      "image": "Introduction To Simple Jobs_page_023.png",
+      "imageDisplay": "stage",
+      "duration": null
+    },
+    {
+      "itemId": "q-001",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who helps students learn?",
+      "answers": [
+        {"answerId": "q-001-a", "text": "Teacher", "correct": true},
+        {"answerId": "q-001-b", "text": "Doctor", "correct": false},
+        {"answerId": "q-001-c", "text": "Farmer", "correct": false},
+        {"answerId": "q-001-d", "text": "Singer", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-002",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who learns in school?",
+      "answers": [
+        {"answerId": "q-002-a", "text": "Teacher", "correct": false},
+        {"answerId": "q-002-b", "text": "Student", "correct": true},
+        {"answerId": "q-002-c", "text": "Farmer", "correct": false},
+        {"answerId": "q-002-d", "text": "Singer", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-003",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who sings songs?",
+      "answers": [
+        {"answerId": "q-003-a", "text": "Teacher", "correct": false},
+        {"answerId": "q-003-b", "text": "Farmer", "correct": false},
+        {"answerId": "q-003-c", "text": "Singer", "correct": true},
+        {"answerId": "q-003-d", "text": "Doctor", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-004",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who grows food?",
+      "answers": [
+        {"answerId": "q-004-a", "text": "Cook", "correct": false},
+        {"answerId": "q-004-b", "text": "Teacher", "correct": false},
+        {"answerId": "q-004-c", "text": "Singer", "correct": false},
+        {"answerId": "q-004-d", "text": "Farmer", "correct": true}
+      ]
+    },
+    {
+      "itemId": "q-005",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who helps sick people?",
+      "answers": [
+        {"answerId": "q-005-a", "text": "Doctor", "correct": true},
+        {"answerId": "q-005-b", "text": "Teacher", "correct": false},
+        {"answerId": "q-005-c", "text": "Farmer", "correct": false},
+        {"answerId": "q-005-d", "text": "Singer", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-006",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who fixes people's teeth?",
+      "answers": [
+        {"answerId": "q-006-a", "text": "Doctor", "correct": false},
+        {"answerId": "q-006-b", "text": "Dentist", "correct": true},
+        {"answerId": "q-006-c", "text": "Nurse", "correct": false},
+        {"answerId": "q-006-d", "text": "Farmer", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-007",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who takes care of people?",
+      "answers": [
+        {"answerId": "q-007-a", "text": "Doctor", "correct": false},
+        {"answerId": "q-007-b", "text": "Teacher", "correct": false},
+        {"answerId": "q-007-c", "text": "Farmer", "correct": false},
+        {"answerId": "q-007-d", "text": "Nurse", "correct": true}
+      ]
+    },
+    {
+      "itemId": "q-008",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who works with laws?",
+      "answers": [
+        {"answerId": "q-008-a", "text": "Lawyer", "correct": true},
+        {"answerId": "q-008-b", "text": "Doctor", "correct": false},
+        {"answerId": "q-008-c", "text": "Teacher", "correct": false},
+        {"answerId": "q-008-d", "text": "Police officer", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-009",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who helps keep people safe?",
+      "answers": [
+        {"answerId": "q-009-a", "text": "Firefighter", "correct": false},
+        {"answerId": "q-009-b", "text": "Lawyer", "correct": false},
+        {"answerId": "q-009-c", "text": "Police officer", "correct": true},
+        {"answerId": "q-009-d", "text": "Teacher", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-010",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who puts out fires?",
+      "answers": [
+        {"answerId": "q-010-a", "text": "Police officer", "correct": false},
+        {"answerId": "q-010-b", "text": "Cook", "correct": false},
+        {"answerId": "q-010-c", "text": "Bus driver", "correct": false},
+        {"answerId": "q-010-d", "text": "Firefighter", "correct": true}
+      ]
+    },
+    {
+      "itemId": "q-011",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who drives a bus?",
+      "answers": [
+        {"answerId": "q-011-a", "text": "Bus driver", "correct": true},
+        {"answerId": "q-011-b", "text": "Cook", "correct": false},
+        {"answerId": "q-011-c", "text": "Teacher", "correct": false},
+        {"answerId": "q-011-d", "text": "Farmer", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-012",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who cooks food?",
+      "answers": [
+        {"answerId": "q-012-a", "text": "Farmer", "correct": false},
+        {"answerId": "q-012-b", "text": "Chef", "correct": false},
+        {"answerId": "q-012-c", "text": "Cook", "correct": true},
+        {"answerId": "q-012-d", "text": "Teacher", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-013",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who went to school to learn cooking?",
+      "answers": [
+        {"answerId": "q-013-a", "text": "Cook", "correct": false},
+        {"answerId": "q-013-b", "text": "Farmer", "correct": false},
+        {"answerId": "q-013-c", "text": "Teacher", "correct": false},
+        {"answerId": "q-013-d", "text": "Chef", "correct": true}
+      ]
+    },
+    {
+      "itemId": "q-014",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who helps sick people?",
+      "answers": [
+        {"answerId": "q-014-a", "text": "Nurse", "correct": false},
+        {"answerId": "q-014-b", "text": "Doctor", "correct": true},
+        {"answerId": "q-014-c", "text": "Dentist", "correct": false},
+        {"answerId": "q-014-d", "text": "Farmer", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-015",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who takes care of people?",
+      "answers": [
+        {"answerId": "q-015-a", "text": "Doctor", "correct": false},
+        {"answerId": "q-015-b", "text": "Teacher", "correct": false},
+        {"answerId": "q-015-c", "text": "Nurse", "correct": true},
+        {"answerId": "q-015-d", "text": "Cook", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-016",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who works on a farm?",
+      "answers": [
+        {"answerId": "q-016-a", "text": "Cook", "correct": false},
+        {"answerId": "q-016-b", "text": "Singer", "correct": false},
+        {"answerId": "q-016-c", "text": "Teacher", "correct": false},
+        {"answerId": "q-016-d", "text": "Farmer", "correct": true}
+      ]
+    },
+    {
+      "itemId": "q-017",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who cooks food?",
+      "answers": [
+        {"answerId": "q-017-a", "text": "Cook", "correct": true},
+        {"answerId": "q-017-b", "text": "Chef", "correct": false},
+        {"answerId": "q-017-c", "text": "Farmer", "correct": false},
+        {"answerId": "q-017-d", "text": "Bus driver", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-018",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who helps people with the law?",
+      "answers": [
+        {"answerId": "q-018-a", "text": "Police officer", "correct": false},
+        {"answerId": "q-018-b", "text": "Teacher", "correct": false},
+        {"answerId": "q-018-c", "text": "Lawyer", "correct": true},
+        {"answerId": "q-018-d", "text": "Doctor", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-019",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "Who fights fires and helps people in emergencies?",
+      "answers": [
+        {"answerId": "q-019-a", "text": "Police officer", "correct": false},
+        {"answerId": "q-019-b", "text": "Nurse", "correct": false},
+        {"answerId": "q-019-c", "text": "Doctor", "correct": false},
+        {"answerId": "q-019-d", "text": "Firefighter", "correct": true}
+      ]
+    },
+    {
+      "itemId": "q-020",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "I help sick people. Who am I?",
+      "answers": [
+        {"answerId": "q-020-a", "text": "Doctor", "correct": true},
+        {"answerId": "q-020-b", "text": "Nurse", "correct": false},
+        {"answerId": "q-020-c", "text": "Teacher", "correct": false},
+        {"answerId": "q-020-d", "text": "Farmer", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-021",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "I teach students. Who am I?",
+      "answers": [
+        {"answerId": "q-021-a", "text": "Doctor", "correct": false},
+        {"answerId": "q-021-b", "text": "Teacher", "correct": true},
+        {"answerId": "q-021-c", "text": "Farmer", "correct": false},
+        {"answerId": "q-021-d", "text": "Singer", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-022",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "I grow vegetables and fruits. Who am I?",
+      "answers": [
+        {"answerId": "q-022-a", "text": "Cook", "correct": false},
+        {"answerId": "q-022-b", "text": "Singer", "correct": false},
+        {"answerId": "q-022-c", "text": "Farmer", "correct": true},
+        {"answerId": "q-022-d", "text": "Teacher", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-023",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "I drive a bus. Who am I?",
+      "answers": [
+        {"answerId": "q-023-a", "text": "Cook", "correct": false},
+        {"answerId": "q-023-b", "text": "Farmer", "correct": false},
+        {"answerId": "q-023-c", "text": "Teacher", "correct": false},
+        {"answerId": "q-023-d", "text": "Bus driver", "correct": true}
+      ]
+    },
+    {
+      "itemId": "q-024",
+      "type": "multiple-choice",
+      "hidden": false,
+      "prompt": "I went to school to learn cooking. Who am I?",
+      "answers": [
+        {"answerId": "q-024-a", "text": "Chef", "correct": true},
+        {"answerId": "q-024-b", "text": "Cook", "correct": false},
+        {"answerId": "q-024-c", "text": "Teacher", "correct": false},
+        {"answerId": "q-024-d", "text": "Farmer", "correct": false}
+      ]
+    },
+    {
+      "itemId": "q-025",
+      "type": "true-false",
+      "hidden": false,
+      "prompt": "A student teaches in school.",
+      "correctAnswer": false
+    },
+    {
+      "itemId": "q-026",
+      "type": "true-false",
+      "hidden": false,
+      "prompt": "A student teaches in school.",
+      "correctAnswer": false
+    },
+    {
+      "itemId": "q-027",
+      "type": "true-false",
+      "hidden": false,
+      "prompt": "A firefighter puts out fires.",
+      "correctAnswer": true
+    },
+    {
+      "itemId": "q-028",
+      "type": "true-false",
+      "hidden": false,
+      "prompt": "A chef and a cook are exactly the same.",
+      "correctAnswer": false
+    },
+    {
+      "itemId": "q-029",
+      "type": "true-false",
+      "hidden": false,
+      "prompt": "A nurse helps take care of sick people.",
+      "correctAnswer": true
+    },
+    {
+      "itemId": "q-030",
+      "type": "true-false",
+      "hidden": false,
+      "prompt": "Nurses take care of old people.",
+      "correctAnswer": true
+    },
+    {
+      "itemId": "q-031",
+      "type": "true-false",
+      "hidden": false,
+      "prompt": "A police officer keeps people safe.",
+      "correctAnswer": true
+    }
+  ]
+}

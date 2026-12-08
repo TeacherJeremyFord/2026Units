@@ -1,0 +1,1002 @@
+{
+  "quizId": "lesson-mxduric93xhh",
+  "title": "Grade 8 - 2026-12 Winter Festivals and Holidays - Part 1 The Dark Half of the Year",
+  "description": "Made from materials/Grade 8/2026-12 Winter Festivals and Holidays/Part 1 The Dark Half of the Year on 2026-12-07.",
+  "author": "",
+  "tags": [
+    "Grade 8",
+    "2026-12 Winter Festivals and Holidays",
+    "Part 1 The Dark Half of the Year"
+  ],
+  "createdAt": "2026-12-07T22:39:19.449Z",
+  "updatedAt": "2026-12-07T22:39:19.449Z",
+  "sources": [
+    {
+      "id": "pdf-mxduric93ybg",
+      "kind": "pdf",
+      "name": "WH-Part1-Slides-Comic",
+      "pages": [
+        "wh-part1-slides-comic-001.jpg",
+        "wh-part1-slides-comic-002.jpg",
+        "wh-part1-slides-comic-003.jpg",
+        "wh-part1-slides-comic-004.jpg",
+        "wh-part1-slides-comic-005.jpg",
+        "wh-part1-slides-comic-006.jpg",
+        "wh-part1-slides-comic-007.jpg",
+        "wh-part1-slides-comic-008.jpg",
+        "wh-part1-slides-comic-009.jpg",
+        "wh-part1-slides-comic-010.jpg",
+        "wh-part1-slides-comic-011.jpg",
+        "wh-part1-slides-comic-012.jpg",
+        "wh-part1-slides-comic-013.jpg",
+        "wh-part1-slides-comic-014.jpg",
+        "wh-part1-slides-comic-015.jpg",
+        "wh-part1-slides-comic-016.jpg",
+        "wh-part1-slides-comic-017.jpg",
+        "wh-part1-slides-comic-018.jpg"
+      ]
+    }
+  ],
+  "settings": {
+    "scoring": {
+      "mode": "countdown",
+      "basePoints": 1000,
+      "floor": 0.8,
+      "streakMultiplier": 25,
+      "perfectGameMultiplier": 0.15
+    }
+  },
+  "items": [
+    {
+      "itemId": "slide-mxduric93z20",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted wa58090: boy with a lantern at a lit world map",
+      "body": "Title picture (recipe image _10).",
+      "wantId": "wa58090",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric940cf",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 1
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric941t5",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 2
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric942p7",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w2c717d: tangyuan in a Yilan window (宜蘭夜市 on the sign) - open here, it is THEIR town",
+      "body": "Scene art for \"It gets dark at five\" (recipe image _5).",
+      "wantId": "w2c717d",
+      "image": null
+    },
+    {
+      "itemId": "q-mxduric81m5",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "People make light in the dark.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxduric943qc",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 3
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric944vn",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 4
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric945xd",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w1aed05: menorah in a window  (Asia / Israel)",
+      "body": "Scene art for \"Make light\" (recipe image _7).",
+      "wantId": "w1aed05",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric946mc",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted wdcf276: St Lucia procession  (Europe / Sweden)",
+      "body": "Scene art for \"Make light\" (recipe image _3).",
+      "wantId": "wdcf276",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric9479y",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w655507: Colombian lantern street  (South America / Colombia)",
+      "body": "Scene art for \"Make light\" (recipe image _4).",
+      "wantId": "w655507",
+      "image": null
+    },
+    {
+      "itemId": "q-mxduric82kc",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Dark means with no light.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric83pd",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "People answer the dark in three ways. Which is one of them?",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric886g",
+          "text": "They make light",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric89hm",
+          "text": "They go to school",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric8aaw",
+          "text": "They swim",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric8b4w",
+          "text": "They sleep all day",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxduric94817",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 5
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric949mv",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 6
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric94ajy",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 7
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric94b85",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 8
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric94ckg",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w0fbb86: couscous feast, North Africa (Africa / Yennayer)",
+      "body": "Scene art for \"Eat special food\" (recipe image _9).",
+      "wantId": "w0fbb86",
+      "image": null
+    },
+    {
+      "itemId": "q-mxduric8coa",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "To boil food, you use very hot water.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric8d6u",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which one is spelled correctly?  (黑暗的)",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric8iwj",
+          "text": "darck",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric8jj2",
+          "text": "darke",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric8k3i",
+          "text": "dark",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric8lsq",
+          "text": "dak",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric8mxq",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "People make light in the ______.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric8rpx",
+          "text": "meal",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric8s77",
+          "text": "dark",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric8thg",
+          "text": "season",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric8uzv",
+          "text": "sugar",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxduric94d3f",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 9
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric94e1c",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 10
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric94ftf",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 11
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxduric8vfh",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A meal is the food you eat at one time.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric8wm0",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which one is spelled correctly?  (甜的)",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric8115u",
+          "text": "swet",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric812s6",
+          "text": "sweat",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric813di",
+          "text": "sweit",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric814ky",
+          "text": "sweet",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric815bt",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "At night it is ______.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric81a8k",
+          "text": "bright",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric81bjd",
+          "text": "dark",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric81csg",
+          "text": "sweet",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric81dis",
+          "text": "warm",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxduric94goh",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 12
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduric94hya",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 13
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdurica4irn",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w637fdb: Brazil beach in December  (the twist, in one picture)",
+      "body": "Scene art for \"December is summer in the south\" (recipe image _6).",
+      "wantId": "w637fdb",
+      "image": null
+    },
+    {
+      "itemId": "q-mxduric81eob",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "December is cold in every country.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric81fla",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does visit mean?",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric81kk8",
+          "text": "to go and see someone",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric81lfg",
+          "text": "to cook food",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric81m8t",
+          "text": "to get bigger",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric81nu6",
+          "text": "to make light",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric81o7f",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Sweet food tastes like ______.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric81tdr",
+          "text": "salt",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric81ugr",
+          "text": "oil",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric81vwf",
+          "text": "water",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric81wqz",
+          "text": "sugar",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdurica4jd7",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 14
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdurica4ku",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 15
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdurica4lpz",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w70f6a6: boy under a crescent moon  (no season, only the moon)",
+      "body": "Scene art for \"Ramadan has no season\" (recipe image _8).",
+      "wantId": "w70f6a6",
+      "image": null
+    },
+    {
+      "itemId": "q-mxduric91xvg",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which one is spelled correctly?  (月亮)",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric922fi",
+          "text": "mone",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric92398",
+          "text": "moun",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric924pi",
+          "text": "moon",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric925pk",
+          "text": "mooon",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric9266n",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What season is December in Australia?",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric92b4j",
+          "text": "summer",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric92cul",
+          "text": "winter",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric92dg1",
+          "text": "autumn",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric92ev5",
+          "text": "spring",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric92fxs",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A ______ is the food you eat at one time.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric92k2e",
+          "text": "season",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric92lsg",
+          "text": "meal",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric92ma0",
+          "text": "lantern",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric92nue",
+          "text": "candle",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdurica4mxd",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 16
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxduusym4qp6",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "📄 Wanted wfe6757: Ethiopia · Genna · 7 JANUARY",
+      "body": "Q44 asks what Ethiopian families celebrate on Jan 7, but no slide covers this holiday.",
+      "wantId": "wfe6757",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdurica4ne7",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 17
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxduric92onv",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which holiday is in Taiwan?",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric92t7d",
+          "text": "Genna",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric92ut1",
+          "text": "Matariki",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric92vw9",
+          "text": "Dongzhi",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric92w4p",
+          "text": "St Lucia",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric92x3f",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Ramadan follows ______.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric932f1",
+          "text": "the sun only",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric933ae",
+          "text": "the sun and the moon",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric934dk",
+          "text": "a farming calendar",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric9358r",
+          "text": "the moon only",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric936uz",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which one is spelled correctly?  (季節)",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric93bgx",
+          "text": "seson",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric93c5x",
+          "text": "season",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric93dsz",
+          "text": "seeson",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric93ef4",
+          "text": "seasen",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric93f5h",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "On 7 January, Ethiopian families celebrate ______.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric93kei",
+          "text": "Genna",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric93lc5",
+          "text": "Dongzhi",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric93mbh",
+          "text": "Matariki",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric93nlt",
+          "text": "Yalda",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxduric93o7e",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which one is spelled correctly?  (裝飾)",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxduric93t15",
+          "text": "decarate",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric93u2i",
+          "text": "decorait",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxduric93vq2",
+          "text": "decorate",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxduric93w1v",
+          "text": "dekorate",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdurica4o56",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxduric93ybg",
+        "page": 18
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdurica4paj",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w98874d: boy with a lantern in a snowy street",
+      "body": "Closing picture (recipe image _2).",
+      "wantId": "w98874d",
+      "image": null
+    }
+  ]
+}

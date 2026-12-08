@@ -1,0 +1,4766 @@
+{
+  "quizId": "lesson-mxdax28o1xv",
+  "title": "American Winter Holidays",
+  "description": "Made from inbox/American Winter Holidays on 2026-12-07.",
+  "author": "",
+  "tags": [],
+  "createdAt": "2026-12-07T13:23:46.200Z",
+  "updatedAt": "2026-12-07T13:23:46.200Z",
+  "sources": [
+    {
+      "id": "pdf-mxdax28o2tg",
+      "kind": "pdf",
+      "name": "American Winter Holidays — Kahoot Slides",
+      "pages": [
+        "american-winter-holidays-001.jpg",
+        "american-winter-holidays-002.jpg",
+        "american-winter-holidays-003.jpg",
+        "american-winter-holidays-004.jpg",
+        "american-winter-holidays-005.jpg",
+        "american-winter-holidays-006.jpg",
+        "american-winter-holidays-007.jpg",
+        "american-winter-holidays-008.jpg",
+        "american-winter-holidays-009.jpg",
+        "american-winter-holidays-010.jpg",
+        "american-winter-holidays-011.jpg",
+        "american-winter-holidays-012.jpg",
+        "american-winter-holidays-013.jpg",
+        "american-winter-holidays-014.jpg",
+        "american-winter-holidays-015.jpg",
+        "american-winter-holidays-016.jpg",
+        "american-winter-holidays-017.jpg",
+        "american-winter-holidays-018.jpg",
+        "american-winter-holidays-019.jpg",
+        "american-winter-holidays-020.jpg",
+        "american-winter-holidays-021.jpg",
+        "american-winter-holidays-022.jpg",
+        "american-winter-holidays-023.jpg",
+        "american-winter-holidays-024.jpg",
+        "american-winter-holidays-025.jpg",
+        "american-winter-holidays-026.jpg",
+        "american-winter-holidays-027.jpg",
+        "american-winter-holidays-028.jpg",
+        "american-winter-holidays-029.jpg",
+        "american-winter-holidays-030.jpg",
+        "american-winter-holidays-031.jpg",
+        "american-winter-holidays-032.jpg",
+        "american-winter-holidays-033.jpg",
+        "american-winter-holidays-034.jpg",
+        "american-winter-holidays-035.jpg",
+        "american-winter-holidays-036.jpg",
+        "american-winter-holidays-037.jpg",
+        "american-winter-holidays-038.jpg",
+        "american-winter-holidays-039.jpg",
+        "american-winter-holidays-040.jpg",
+        "american-winter-holidays-041.jpg",
+        "american-winter-holidays-042.jpg"
+      ]
+    },
+    {
+      "id": "pdf-mxdax28o31w",
+      "kind": "pdf",
+      "name": "American Winter Holidays",
+      "pages": [
+        "american-winter-holidays-2-001.jpg",
+        "american-winter-holidays-2-002.jpg",
+        "american-winter-holidays-2-003.jpg",
+        "american-winter-holidays-2-004.jpg",
+        "american-winter-holidays-2-005.jpg",
+        "american-winter-holidays-2-006.jpg",
+        "american-winter-holidays-2-007.jpg",
+        "american-winter-holidays-2-008.jpg",
+        "american-winter-holidays-2-009.jpg",
+        "american-winter-holidays-2-010.jpg",
+        "american-winter-holidays-2-011.jpg",
+        "american-winter-holidays-2-012.jpg",
+        "american-winter-holidays-2-013.jpg"
+      ]
+    }
+  ],
+  "settings": {
+    "scoring": {
+      "mode": "countdown",
+      "basePoints": 1000,
+      "floor": 0.8,
+      "streakMultiplier": 25,
+      "perfectGameMultiplier": 0.15
+    },
+    "leaderboardEvery": 5
+  },
+  "items": [
+    {
+      "itemId": "slide-mxdax28rjw24",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "image": "pic-gemini-generated-image-c0f977.jpg"
+      },
+      "header": "",
+      "body": "",
+      "image": "pic-gemini-generated-image-c0f977.jpg"
+    },
+    {
+      "itemId": "slide-mxdax28rjx6o",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 1
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p4yo",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Christmas is on December 25th.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rjy94",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 2
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p5tl",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "To celebrate means to do something special for an important day.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rjz7f",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 3
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p6v7",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "'Celebrate' is a verb and 'celebration' is a noun.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p7ev",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "When is Christmas?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28pdmc",
+          "text": "December 31st",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28pf67",
+          "text": "January 1st",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28pco6",
+          "text": "December 25th",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28peff",
+          "text": "December 23rd",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rk0rk",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 4
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28pg5j",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Hanukkah is celebrated by Jewish people.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28phnj",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does 'celebrate' mean?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28pm15",
+          "text": "To do something special for a big day",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28pppr",
+          "text": "To study for a test",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28pnyx",
+          "text": "To clean your room",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28pocj",
+          "text": "To go to sleep early",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rk127",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 5
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28pqi",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A building is a kind of food.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28prrk",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "We (1) celebrate Christmas, and the party is a big (2) celebration.  What is (1) celebrate in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28pxzv",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28pyaj",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28pzh3",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28pw26",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rk2d0",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 6
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p10d0",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "'Building' can only be a noun, never a verb.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p11is",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which one is the noun?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p16mh",
+          "text": "Celebration",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p17v2",
+          "text": "Celebrate",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p18v3",
+          "text": "Celebrated",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p19qc",
+          "text": "Celebrates",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p1av4",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Who celebrates Hanukkah?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p1h7z",
+          "text": "Only teachers",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p1f12",
+          "text": "Jewish people",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p1iwp",
+          "text": "Nobody",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p1g4x",
+          "text": "Only American children",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rk3tg",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 7
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p1jdi",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "To rebuild means to build something again.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p1ku3",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the holiday on December 25th",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Christmas"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "slide-mxdax28rk4b3",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 8
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p1lwr",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A temple is a building used for religion.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p1m5q",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "They are (1) building a (2) building.  What is (1) building in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p1uo9",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p1s2a",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p1tq7",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p1r14",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p1vpe",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "We (1) celebrate Christmas, and the party is a big (2) celebration.  What is (2) celebration in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p23he",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p20b6",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p2252",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p21f5",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p24a",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the verb: to do something special for a big day",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "celebrate"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28p25f2",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the noun: a place like a house or a school",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "building"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "home"
+      ]
+    },
+    {
+      "itemId": "slide-mxdax28rk5xt",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 9
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p265n",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The Jewish people's special temple was destroyed.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p27f",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The workers are (1) rebuilding the broken (2) buildings.  What is (1) rebuilding in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p2dx4",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p2fus",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p2er9",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p2c7l",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p2g2x",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "In 'They are building a building', the first 'building' is a ______.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p2lce",
+          "text": "verb",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p2o60",
+          "text": "color",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p2m6r",
+          "text": "noun",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p2nwe",
+          "text": "number",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rk61w",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 10
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p2plw",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The Jewish people never rebuilt their temple.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p2q3k",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "After the earthquake these are (1) broken (2) buildings.  What is (1) broken in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p2yrv",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p2w2q",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p2x39",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p2v5i",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p2zkk",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the group of people who celebrate Hanukkah",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Jewish"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "Jews",
+        "Jewish people"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28p30bi",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does 'rebuild' mean?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p36i3",
+          "text": "To break something",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p38e",
+          "text": "To sell something",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p373w",
+          "text": "To paint something",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p35eg",
+          "text": "To build something again",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p3912",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What is a temple?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p3edn",
+          "text": "A building used for religion",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p3hc0",
+          "text": "A winter month",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p3fto",
+          "text": "A kind of donut",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p3gkz",
+          "text": "A spinning toy",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rk712",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 11
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p3ipw",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The rebuilt temple is called the Second Temple.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p3jop",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "They are (1) building a (2) building.  What is (2) building in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p3rqn",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p3qgb",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p3pja",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p3oet",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rk84a",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 12
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p3sjd",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "After they rebuilt the temple, the Jewish people were too tired to celebrate.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p3th9",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The workers are (1) rebuilding the broken (2) buildings.  What is (2) buildings in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p3yb9",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p3zm8",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p41iy",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p40b8",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p42sn",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "They (1) rebuilt the temple, and then they (2) celebrated.  What is (1) rebuilt in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p497m",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p47mn",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p4anz",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p48oq",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p4b1s",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "On Christmas, families eat a big dinner called a ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "feast"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28p4czg",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What happened to the Jewish people's special temple?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p4kzd",
+          "text": "It was moved",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p4h6q",
+          "text": "It was destroyed",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p4inr",
+          "text": "It was painted",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p4j20",
+          "text": "It was sold",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rk9zb",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 13
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p4ll4",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Hanukkah lasts two nights.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p4mbv",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "After the earthquake these are (1) broken (2) buildings.  What is (2) buildings in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p4rxe",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p4tqu",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p4ud9",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p4s2c",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p4vlt",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "We ______ Christmas every December.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "celebrate"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "love",
+        "enjoy"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28p4wan",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What did the Jewish people do after the temple was destroyed?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p547k",
+          "text": "They sold it",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p53xk",
+          "text": "They moved away",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p52uo",
+          "text": "They forgot it",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p5158",
+          "text": "They rebuilt it",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkabl",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 14
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p55qc",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A candle gives light when you light it.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p56rp",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the noun: a building used for religion",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "temple"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "church",
+        "mosque",
+        "synagogue",
+        "shrine"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28p573w",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What is the rebuilt temple called?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p5cvd",
+          "text": "The Second Temple",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p5f48",
+          "text": "The Big House",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p5ewg",
+          "text": "The New School",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p5djh",
+          "text": "The First Temple",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkbk",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 15
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p5gbg",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A candle that is lit gives off light.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p5hk1",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "They (1) rebuilt the temple, and then they (2) celebrated.  What is (2) celebrated in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p5o92",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p5p67",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p5n9i",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p5mum",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p5qxq",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Hanukkah is usually in November or ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "December"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28p5r2z",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What did the Jewish people do after rebuilding the temple?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p5z3p",
+          "text": "They left",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p5wnp",
+          "text": "They celebrated",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p5xea",
+          "text": "They went to sleep",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p5yuy",
+          "text": "They cried",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p60sp",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "How many nights is Hanukkah?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p68xl",
+          "text": "Ten",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p67ts",
+          "text": "Seven",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p65hl",
+          "text": "Eight",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p666e",
+          "text": "Two",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkcem",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 16
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p69nu",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Hanukkah has no special foods.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p6aru",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What is a candle?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p6ivl",
+          "text": "A toy that spins",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p6ghe",
+          "text": "A kind of coin",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p6f51",
+          "text": "A wax stick that gives light",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p6h73",
+          "text": "A sweet donut",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkdwu",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 17
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p6jb0",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A hole is a solid part with nothing missing.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p6kff",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "When you (1) light a candle it gives off (2) light.  What is (1) light in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p6png",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p6r8h",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p6s83",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p6qt0",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkexf",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 18
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28p6tbu",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Donut holes are too small to eat.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p6uj2",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Jelly donuts are a (1) traditional Hanukkah (2) food.  What is (1) traditional in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p724n",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p70xv",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p6zhi",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p716r",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p73xp",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does a lit candle give off?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p784v",
+          "text": "Light",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p7b14",
+          "text": "Wind",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p7anj",
+          "text": "Water",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p79f",
+          "text": "Ice",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28p7cw8",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does 'traditional' mean?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28p7iv4",
+          "text": "Brand new",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q7kji",
+          "text": "Very cold",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28p7hy",
+          "text": "Done the same way for a long time",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28p7jm4",
+          "text": "Very expensive",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkf7l",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 19
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28q7l5o",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Jelly is sweet and made from fruit.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q7mul",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "People pray in a ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "temple"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "church",
+        "mosque",
+        "synagogue",
+        "shrine"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28q7ni6",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the word: the dark time when the candles are lit",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "night"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "evening"
+      ]
+    },
+    {
+      "itemId": "slide-mxdax28rkg1p",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 20
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdax28rkhp9",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "image": "pic-gemini-generated-image-66e9a7.jpg"
+      },
+      "header": "",
+      "body": "",
+      "image": "pic-gemini-generated-image-66e9a7.jpg"
+    },
+    {
+      "itemId": "q-mxdax28q7ozp",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A donut with jelly inside is called a jelly-filled donut.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q7pr1",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "When you (1) light a candle it gives off (2) light.  What is (2) light in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28q7wmu",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q7x88",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q7vzk",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q7u0",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q7yeg",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "He ate three (1) donut hole (2) donuts.  What is (1) donut hole in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28q845w",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q85h5",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28q86ak",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q8399",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q87uk",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the noun: a wax stick that gives light",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "candle"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28q88ao",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the noun: an empty opening in something",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "hole"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "slide-mxdax28rkicu",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 21
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28q89gj",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "'Jelly donut' is a short way to say 'jelly-filled donut'.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q8ay3",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Jelly donuts are a (1) traditional Hanukkah (2) food.  What is (2) food in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28q8igl",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q8fnx",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28q8gle",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q8het",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q8ji9",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What do people do with donut holes?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28q8o2u",
+          "text": "Eat them",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28q8qnt",
+          "text": "Light them",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q8r9n",
+          "text": "Wear them",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q8pxn",
+          "text": "Spin them",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkjyi",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 22
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28q8suv",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "You spin a dreidel like a top.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q8tr8",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "She bought six (1) jelly-filled (2) donuts.  What is (1) jelly-filled in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28q91wo",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q8yjk",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q8zkz",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q90jm",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q92yh",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the word: done the same way for many years",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "traditional"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [
+        "tradition"
+      ],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28q9353",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the sweet fruit spread you put on bread",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "jelly"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "jam"
+      ]
+    },
+    {
+      "itemId": "slide-mxdax28rkkjn",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 23
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28q941v",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A top is a toy that you eat.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q9565",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "He ate three (1) donut hole (2) donuts.  What is (2) donuts in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28q9c5e",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q9dbe",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q9bwf",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q9ayz",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q9err",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What do we call a donut with jelly inside?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28q9l2r",
+          "text": "A donut hole",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q9m31",
+          "text": "A glazed ring",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q9kul",
+          "text": "A Long John",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q9jm0",
+          "text": "A jelly-filled donut",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q9nki",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which is the short name for a jelly-filled donut?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28q9vqw",
+          "text": "Glazed donut",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q9t7y",
+          "text": "Long John",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q9uef",
+          "text": "Donut hole",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28q9sfx",
+          "text": "Jelly donut",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkld4",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 24
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28q9w2z",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "'Wooden' means made of plastic.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28q9xz0",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "You (1) spin the dreidel (2) quickly.  What is (1) spin in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qa5gx",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qa3se",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qa43k",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qa287",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qa66r",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Hanukkah lasts eight ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "nights"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "days"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qa7vo",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "How do you play with a dreidel?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qae8r",
+          "text": "You light it",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qaca4",
+          "text": "You spin it like a top",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qad9w",
+          "text": "You eat it",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qafkq",
+          "text": "You wear it",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkmjg",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 25
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qaghm",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Wood comes from rocks.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qah6v",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "She bought six (1) jelly-filled (2) donuts.  What is (2) donuts in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qanrh",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qaoh5",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qamdw",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qapxh",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qaqa9",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Please light the ______ on the cake.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "candle"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "candles"
+      ]
+    },
+    {
+      "itemId": "slide-mxdax28rknnx",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 26
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qar3n",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Families usually play dreidel with chocolate coins.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qasql",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The shop sells (1) wooden (2) dreidels.  What is (1) wooden in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qaxxu",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qazr1",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qaybu",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qb0gb",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qb1h3",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the verb: to turn around and around quickly",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "spin"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "twirl",
+        "rotate"
+      ]
+    },
+    {
+      "itemId": "slide-mxdax28rko3n",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 27
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qb2rb",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A coin is money made of paper.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qb3mz",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "You (1) spin the dreidel (2) quickly.  What is (2) quickly in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qbbau",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qb9x9",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qba9h",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qb8h2",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qbcex",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Jelly donuts are a ______ Hanukkah food.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "traditional"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [
+        "tradition"
+      ],
+      "alternativeAnswers": [
+        "popular",
+        "special",
+        "favorite",
+        "sweet"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qbd2s",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell it (2 words): the short name for a jelly-filled donut",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "jelly donut"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [
+        "donut"
+      ],
+      "alternativeAnswers": [
+        "jelly doughnut",
+        "jelly-donut"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qbewq",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does 'wooden' mean?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qbl9l",
+          "text": "Made of clay",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qbjci",
+          "text": "Made of wood",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qbmua",
+          "text": "Made of metal",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qbk4z",
+          "text": "Made of plastic",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkpg3",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 28
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qbnc0",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Chocolate is made from cocoa.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qboca",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Some dreidels are made of (1) plastic, so they are (2) plastic dreidels.  What is (1) plastic in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qbuoe",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qbvtj",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qbtv5",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qbw3m",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qbxwy",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Families (1) usually play dreidel with chocolate (2) coins.  What is (1) usually in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qc3m8",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qc4nd",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qc5b4",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qc2ho",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qc6pf",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A dreidel is a kind of spinning ______.",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "top"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "toy"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qc734",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the plural: tall plants that give us wood",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "trees"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [
+        "tree"
+      ],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28qc82i",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What do families usually use to play dreidel?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qcgip",
+          "text": "Donuts",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qceqo",
+          "text": "Real money",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qcfg3",
+          "text": "Candles",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qcd5n",
+          "text": "Chocolate coins",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkqtl",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 29
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qchmf",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "There is a story that tells us why people celebrate Hanukkah.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qcinv",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The shop sells (1) wooden (2) dreidels.  What is (2) dreidels in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qcnb7",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qcqfu",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qcpnk",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qco6o",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qcrkc",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Players win (1) chocolate (2) coins in the game.  What is (1) chocolate in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qcxrz",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qcw8z",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qczhv",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qcylj",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkr4a",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 30
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qd09y",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Kwanzaa is celebrated mostly by African-American people.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qd138",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the round metal money",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "coin"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "slide-mxdax28rks3t",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 31
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qd21",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "During Kwanzaa, people light one candle each evening for seven evenings.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qd34z",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Some dreidels are made of (1) plastic, so they are (2) plastic dreidels.  What is (2) plastic in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qd897",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qdak4",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qd9c4",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qdbsx",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qdc66",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Families (1) usually play dreidel with chocolate (2) coins.  What is (2) coins in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qdhxs",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qdkh9",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qdj56",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qdio0",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qdlql",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the sweet brown food made from cocoa",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "chocolate"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "slide-mxdax28rktfj",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 32
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qdmuq",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Kwanzaa honors Japanese culture.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qdn42",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Players win (1) chocolate (2) coins in the game.  What is (2) coins in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qdue4",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qdv10",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qdtr1",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qds3y",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qdwd2",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "On Hanukkah, people eat sweet foods like ______ donuts.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "jelly"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "jam",
+        "glazed",
+        "chocolate"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qdx7b",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the word: most of the time; normally",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "usually"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "often",
+        "generally"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qdyes",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does the Hanukkah story tell us?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qe327",
+          "text": "Why people celebrate Hanukkah",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qe6gg",
+          "text": "Where to buy candles",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qe532",
+          "text": "How to spin a top",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qe4jw",
+          "text": "How to make a donut",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qe7g1",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "When does Kwanzaa start?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qedoa",
+          "text": "December 23rd",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qec9m",
+          "text": "December 26th",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qefnt",
+          "text": "January 1st",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qeeb1",
+          "text": "December 25th",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkujz",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 33
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qeg6t",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A festival is a small, quiet test.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qehjl",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "On Hanukkah, families play a ______ with a dreidel.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "game"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28qei2y",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "How many candles are lit during Kwanzaa?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qent9",
+          "text": "Seven",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qeo5z",
+          "text": "Eight",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qeq1s",
+          "text": "One",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qepec",
+          "text": "Four",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkvpq",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 34
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qer92",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Festivus is on December 23rd.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qes5w",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does Kwanzaa honor?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qezze",
+          "text": "American sports",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qf0se",
+          "text": "European cars",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qeytj",
+          "text": "Japanese food",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qexmi",
+          "text": "African heritage and culture",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkwjl",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 35
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qf1g4",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The Festivus pole is like a poor person's Christmas tree.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkxed",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 36
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qf2bo",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Air is something you can eat.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qf3ck",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Don't take Festivus (1) seriously — just have (2) fun.  What is (1) seriously in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qfac9",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qf87",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qf9tz",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qfbnm",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qfct8",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the word: the history and culture passed down in a family",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "heritage"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [
+        "tradition"
+      ],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28qfduv",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the noun: a big public celebration",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "festival"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "party",
+        "parade"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qfeev",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "When is Festivus?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qfl7v",
+          "text": "December 26th",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qfjbk",
+          "text": "December 23rd",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qfm4r",
+          "text": "December 31st",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qfk7c",
+          "text": "December 25th",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkyhk",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 37
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qfn7a",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "To air laundry means to wash the dishes.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qfo1y",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A (1) fake tree is not a (2) real tree.  What is (1) fake in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qftyn",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qfucg",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qfwpj",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qfvb8",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qfx3z",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Families ______ play dreidel with chocolate coins.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "usually"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "often",
+        "sometimes",
+        "always",
+        "also",
+        "can"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qfyos",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the word: the time of day after the sun goes down",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "evening"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [
+        "sunset"
+      ],
+      "alternativeAnswers": [
+        "night"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qfzh0",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What is the Festivus pole like?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qg6zo",
+          "text": "A big candle",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qg5kq",
+          "text": "A real pine tree",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qg4g0",
+          "text": "A poor person's Christmas tree",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qg7kd",
+          "text": "A chocolate bar",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rkzbd",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 38
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qg89",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "An airing of grievances means telling people your complaints.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qg97r",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the word: the way of life of a group of people",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "culture"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "slide-mxdax28rl0ef",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 39
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qgas6",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Lifting something heavy is a feat of strength.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qgb2c",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "We (1) air the laundry outside, and the fresh (2) air dries it.  What is (1) air in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qgim1",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qgjng",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qggzc",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qghbo",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qgkbl",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Don't take Festivus (1) seriously — just have (2) fun.  What is (2) fun in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qgsbk",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qgqkq",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qgp1n",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qgr0",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qgt3m",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the thing we breathe",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "air"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "oxygen"
+      ]
+    },
+    {
+      "itemId": "slide-mxdax28rl18o",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 40
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qguut",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "At Festivus, people eat meatloaf on top of lettuce.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qgvr3",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A (1) fake tree is not a (2) real tree.  What is (2) real in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qh1io",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qh2fk",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qh3ww",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qh0zh",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qh436",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the joke holiday from the TV show Seinfeld",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Festivus"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28qh5uj",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does 'airing the laundry' mean?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qhc17",
+          "text": "Cooking dinner",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qhdeq",
+          "text": "Lighting candles",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qha2l",
+          "text": "Hanging clothes outside",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qhb2a",
+          "text": "Washing dishes",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qhe5a",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What is an 'airing of grievances'?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qhjyw",
+          "text": "Telling people your complaints",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qhk6r",
+          "text": "Singing a happy song",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qhlr5",
+          "text": "Eating a big dinner",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qhmx",
+          "text": "Lighting a candle",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rl27z",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 41
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qhntg",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Hanukkah, Kwanzaa, and Festivus are all winter holidays.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qho7d",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Lifting a heavy box is a (1) feat of (2) strength.  What is (1) feat in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qhtnk",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qhuih",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qhvme",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qhwx",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qhxwl",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Kwanzaa honors African-American ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "heritage"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "culture",
+        "history"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qhyhc",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the long thin stick used for Festivus",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "pole"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28qhzoy",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which one is a feat of strength?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qi77q",
+          "text": "Watching TV",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qi5t4",
+          "text": "Reading a book",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qi4ku",
+          "text": "Lifting a heavy box",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qi6gn",
+          "text": "Drinking water",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdax28rl3x6",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdax28o2tg",
+        "page": 42
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdax28qi8tg",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "New Year's Eve is on December 31st.",
+      "timeLimit": 10,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qi933",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "We (1) air the laundry outside, and the fresh (2) air dries it.  What is (2) air in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qigl6",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qiht7",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qie9w",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qifsw",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qiibd",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Kwanzaa lasts seven ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "evenings"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "days",
+        "nights"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qijk0",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What is the Festivus dinner?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qipvb",
+          "text": "Turkey and rice",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qir96",
+          "text": "Chocolate coins",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qiqzd",
+          "text": "Jelly donuts",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qioro",
+          "text": "Meatloaf on lettuce",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28qiscs",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Kwanzaa honors African heritage and ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "culture"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "history",
+        "traditions"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28qit1j",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Which three holidays have we learned about?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28qiyxj",
+          "text": "Hanukkah, Kwanzaa, Festivus",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28qizzp",
+          "text": "Christmas, Easter, Halloween",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qj0g2",
+          "text": "Festivus, Easter, Kwanzaa",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28qj1pl",
+          "text": "New Year's, Easter, Hanukkah",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28rj2t8",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Lifting a heavy box is a (1) feat of (2) strength.  What is (2) strength in that sentence?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28rj9ah",
+          "text": "形容詞 (adjective)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28rj87x",
+          "text": "動詞 (verb)",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28rj7a0",
+          "text": "名詞 (noun)",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28rjat",
+          "text": "副詞 (adverb)",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28rjb8z",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the plural: complaints about things that are unfair",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "grievances"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28rjccb",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "When is New Year's Eve?",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdax28rjim6",
+          "text": "December 23rd",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28rjhvd",
+          "text": "December 31st",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdax28rjj7a",
+          "text": "December 25th",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdax28rjk2o",
+          "text": "December 26th",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdax28rjlt9",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Festivus is on ______ 23rd.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "December"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28rjm8e",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the word: how strong you are",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "strength"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28rjnt",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Instead of a tree, Festivus has a ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "pole"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28rjo9w",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the green leaf vegetable used in salad",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "lettuce"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "cabbage",
+        "spinach"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28rjpcc",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the word: when we look again at what we learned",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "review"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28rjqol",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Spell the bright lights that explode in the night sky",
+      "timeLimit": 20,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "fireworks"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28rjrf3",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "At Festivus there is an airing of ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "grievances"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28rjsr6",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Lifting a heavy object is a feat of ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "strength"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28rjtir",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The Festivus dinner is meatloaf on top of ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "lettuce"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-mxdax28rjurv",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Hanukkah, Kwanzaa and Festivus are all winter ______.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "holidays"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": [
+        "celebrations",
+        "festivals",
+        "traditions"
+      ]
+    },
+    {
+      "itemId": "q-mxdax28rjvav",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "On New Year's Eve, people watch ______ in the sky.",
+      "timeLimit": 30,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "fireworks"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "slide-mxdax28rl4ye",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "image": "pic-gemini-generated-image-254aa2.jpg"
+      },
+      "header": "",
+      "body": "",
+      "image": "pic-gemini-generated-image-254aa2.jpg"
+    }
+  ]
+}

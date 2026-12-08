@@ -1,0 +1,902 @@
+{
+  "quizId": "lesson-mxdwsskv1xg",
+  "title": "Telling Time",
+  "description": "Made from materials/Grade 7/2026-11 Telling Time/Lecture on 2026-12-07.",
+  "author": "",
+  "tags": [
+    "Grade 7",
+    "2026-11 Telling Time",
+    "Lecture"
+  ],
+  "createdAt": "2026-12-07T23:36:18.607Z",
+  "updatedAt": "2026-12-07T23:36:18.607Z",
+  "sources": [
+    {
+      "id": "pdf-mxdwsskv2gi",
+      "kind": "pdf",
+      "name": "Telling Time Worksheet – How To",
+      "pages": [
+        "telling-time-worksheet-how-to-001.jpg",
+        "telling-time-worksheet-how-to-002.jpg",
+        "telling-time-worksheet-how-to-003.jpg",
+        "telling-time-worksheet-how-to-004.jpg",
+        "telling-time-worksheet-how-to-005.jpg",
+        "telling-time-worksheet-how-to-006.jpg",
+        "telling-time-worksheet-how-to-007.jpg",
+        "telling-time-worksheet-how-to-008.jpg",
+        "telling-time-worksheet-how-to-009.jpg",
+        "telling-time-worksheet-how-to-010.jpg",
+        "telling-time-worksheet-how-to-011.jpg",
+        "telling-time-worksheet-how-to-012.jpg",
+        "telling-time-worksheet-how-to-013.jpg",
+        "telling-time-worksheet-how-to-014.jpg",
+        "telling-time-worksheet-how-to-015.jpg",
+        "telling-time-worksheet-how-to-016.jpg",
+        "telling-time-worksheet-how-to-017.jpg",
+        "telling-time-worksheet-how-to-018.jpg",
+        "telling-time-worksheet-how-to-019.jpg",
+        "telling-time-worksheet-how-to-020.jpg",
+        "telling-time-worksheet-how-to-021.jpg"
+      ]
+    }
+  ],
+  "settings": {
+    "scoring": {
+      "mode": "countdown",
+      "basePoints": 1000,
+      "floor": 0.8,
+      "streakMultiplier": 25,
+      "perfectGameMultiplier": 0.15
+    },
+    "leaderboardEvery": 5
+  },
+  "items": [
+    {
+      "itemId": "slide-mxdwsskw2qe9",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 1
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwsskw2r0",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 2
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw3k2",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "How many bonus questions are on the worksheet?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "two",
+        "2"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw2sdh",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 3
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwvaai3di1",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w6d063a: a clear analog clock face with labeled numbers and distinct hour/minute hands",
+      "body": "Q5 and Q7 ask about hand functions and number values, but slides only show text rings",
+      "wantId": "w6d063a",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw4be",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does the short hand show?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwsskwc21",
+          "text": "the month",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskwavg",
+          "text": "the minutes",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskwb6h",
+          "text": "the day",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw9h0",
+          "text": "the hour",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw2toc",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 4
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskwdcm",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Each number on the clock is 5 minutes.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw2ukc",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 5
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskweo2",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The short hand just passed 2. What is the hour?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw2vqe",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 6
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwvaai3cp3",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w25456f: a clock showing 5:50 with hands drawn in",
+      "body": "Q11 asks what time is on the second clock, but slide 10 only lists the number without a visual",
+      "wantId": "w25456f",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskwff7",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What time is on the second clock?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwsskwk57",
+          "text": "5:50",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdwsskwnd6",
+          "text": "4:50",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskwly5",
+          "text": "6:50",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskwmdq",
+          "text": "5:10",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw2wa2",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 7
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskwoto",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Write the number 40 in words.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "forty"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw2xtk",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 8
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskwpzz",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "How do you say 4:07?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwsskwvod",
+          "text": "four zero seven",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskwuem",
+          "text": "four oh seven",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdwsskwweh",
+          "text": "four oh clock",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskwx4x",
+          "text": "four seven",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw2yb4",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 9
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskwyiu",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "For 8:50, we say eight fifty.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw2zlu",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 10
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskwzw6",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Write 1:05 in words.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "one oh five"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw30ro",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 11
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw10aw",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Where does the long hand go for 7:20?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwsskw16rh",
+          "text": "to the 7",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw17rh",
+          "text": "to the 20",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw15zh",
+          "text": "to the 4",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdwsskw185l",
+          "text": "to the 5",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw31gg",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 12
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw197f",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Where does the short hand go at 10:30?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwsskw1hmx",
+          "text": "between 9 and 10",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw1fd1",
+          "text": "on the 10",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw1gs8",
+          "text": "on the 11",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw1enz",
+          "text": "halfway between 10 and 11",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw32p",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 13
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "slide-mxdwvaai3bzq",
+      "type": "slide",
+      "hidden": true,
+      "picture": null,
+      "header": "🖼 Wanted w6e9ac4: a timeline graphic showing the six parts of the day from morning to midnight",
+      "body": "Q25 and Q29 test understanding of these terms, which are currently only listed as text",
+      "wantId": "w6e9ac4",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw1ib",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Noon is 12:00 PM.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw33rt",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 14
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw1ja7",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does AM mean?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwsskw1rmd",
+          "text": "after 5 PM",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw1qt3",
+          "text": "before 12 PM",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw1o9c",
+          "text": "from midnight to noon",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdwsskw1pmq",
+          "text": "from noon to midnight",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw3469",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 15
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw1s24",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "I play games at 3:30 PM. What part of the day is this?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "afternoon"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw359i",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 16
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw1tjf",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does Leo do on Tuesday at 4 PM?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwsskw1z9s",
+          "text": "Swimming",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw20wt",
+          "text": "Math test",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw21jn",
+          "text": "Guitar class",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw1yyi",
+          "text": "Tennis",
+          "image": null,
+          "correct": true
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw36u8",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 17
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw22z6",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "A correct full sentence gets two points.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": true,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw37el",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 18
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw233z",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "When questions ask for the day and ______.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "time"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw38bp",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 19
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw24mb",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does Leo do on Thursday at 7:00 PM?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "guitar class"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdwsskw252",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The math test is in the afternoon.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw39y",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 20
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw2672",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What does the word twilight mean?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwsskw2bnp",
+          "text": "two lights",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdwsskw2chl",
+          "text": "one light",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw2dig",
+          "text": "three days",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw2eqb",
+          "text": "night time",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdwsskw2fpm",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Thursday is named after ______.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Thor"
+      ],
+      "alternativeAnswers": [],
+      "halfAnswers": [],
+      "caseSensitive": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "slide-mxdwsskw3alm",
+      "type": "slide",
+      "hidden": false,
+      "picture": {
+        "source": "pdf-mxdwsskv2gi",
+        "page": 21
+      },
+      "header": "",
+      "body": "",
+      "image": null
+    },
+    {
+      "itemId": "q-mxdwsskw2got",
+      "type": "true-false",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "The short hand shows the minutes.",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "correctAnswer": false,
+      "promptImage": null
+    },
+    {
+      "itemId": "q-mxdwsskw2hfd",
+      "type": "multiple-choice",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "What should you check to know if it is morning or night?",
+      "timeLimit": null,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "answers": [
+        {
+          "answerId": "a-mxdwsskw2mbj",
+          "text": "AM or PM",
+          "image": null,
+          "correct": true
+        },
+        {
+          "answerId": "a-mxdwsskw2oj9",
+          "text": "the month",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw2pdq",
+          "text": "the year",
+          "image": null,
+          "correct": false
+        },
+        {
+          "answerId": "a-mxdwsskw2ntk",
+          "text": "the date",
+          "image": null,
+          "correct": false
+        }
+      ],
+      "promptImage": null
+    }
+  ]
+}
