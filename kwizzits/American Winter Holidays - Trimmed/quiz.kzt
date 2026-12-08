@@ -1,7 +1,7 @@
 {
   "quizId": "lesson-4rqzvil5kr",
   "title": "American Winter Holidays - Trimmed",
-  "description": "Trimmed from American Winter Holidays on 2026-12-08: the holidays and the core vocabulary (the words coloured in the original deck). No parts of speech, no story-fact true/false, no Noisy Neighbors.",
+  "description": "Trimmed from American Winter Holidays on 2026-12-08: the holidays and the core vocabulary (the words coloured in the original deck). No parts of speech, no story-fact true/false, no Noisy Neighbors. Spelling: only words on the 1200-word list.",
   "author": "",
   "tags": [],
   "createdAt": "2026-12-08T03:16:13.325Z",
@@ -252,7 +252,7 @@
       "promptImage": null
     },
     {
-      "itemId": "leaderboard-cdn8e4ivgq",
+      "itemId": "leaderboard-mim8xiblvq",
       "type": "leaderboard",
       "hidden": false,
       "picture": null,
@@ -383,7 +383,7 @@
       "alternativeAnswers": []
     },
     {
-      "itemId": "leaderboard-0718n6d9os",
+      "itemId": "leaderboard-z2vnimkoq9",
       "type": "leaderboard",
       "hidden": false,
       "picture": null,
@@ -414,25 +414,22 @@
       "image": null
     },
     {
-      "itemId": "q-mxdax28p2zkk",
+      "itemId": "q-ycstmi6kuz",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Spell the group of people who celebrate Hanukkah",
+      "prompt": "To rebuild means to ______ something again.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "Jewish"
+        "build"
       ],
       "caseSensitive": false,
       "promptImage": null,
       "halfAnswers": [],
-      "alternativeAnswers": [
-        "Jews",
-        "Jewish people"
-      ]
+      "alternativeAnswers": []
     },
     {
       "itemId": "q-mxdax28p30bi",
@@ -535,17 +532,17 @@
       "image": null
     },
     {
-      "itemId": "q-mxdax28p4b1s",
+      "itemId": "q-evpnk7sj2o",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "On Christmas, families eat a big dinner called a ______.",
+      "prompt": "On Christmas, families eat a big ______ together.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "feast"
+        "dinner"
       ],
       "caseSensitive": false,
       "promptImage": null,
@@ -578,7 +575,7 @@
       "promptImage": null
     },
     {
-      "itemId": "leaderboard-rj5ghn9hnp",
+      "itemId": "leaderboard-cie1eufw6y",
       "type": "leaderboard",
       "hidden": false,
       "picture": null,
@@ -685,7 +682,7 @@
       "alternativeAnswers": []
     },
     {
-      "itemId": "leaderboard-edsaxb2l7l",
+      "itemId": "leaderboard-vvc07lk0xy",
       "type": "leaderboard",
       "hidden": false,
       "picture": null,
@@ -854,7 +851,7 @@
       ]
     },
     {
-      "itemId": "leaderboard-4aoaug7zjq",
+      "itemId": "leaderboard-vf3ttxntlw",
       "type": "leaderboard",
       "hidden": false,
       "picture": null,
@@ -890,19 +887,6 @@
       "header": "",
       "body": "",
       "image": "pic-gemini-generated-image-66e9a7.jpg"
-    },
-    {
-      "itemId": "q-mxdax28q7ozp",
-      "type": "true-false",
-      "hidden": false,
-      "picture": null,
-      "layout": "classic",
-      "prompt": "A donut with jelly inside is called a jelly-filled donut.",
-      "timeLimit": 10,
-      "pointMultiplier": 1,
-      "explanation": "",
-      "correctAnswer": true,
-      "promptImage": null
     },
     {
       "itemId": "q-mxdax28q87uk",
@@ -973,89 +957,6 @@
       "promptImage": null
     },
     {
-      "itemId": "leaderboard-3uq01sq9bj",
-      "type": "leaderboard",
-      "hidden": false,
-      "picture": null,
-      "topN": 5
-    },
-    {
-      "itemId": "q-mxdax28q9err",
-      "type": "multiple-choice",
-      "hidden": false,
-      "picture": null,
-      "layout": "classic",
-      "prompt": "What do we call a donut with jelly inside?",
-      "timeLimit": 15,
-      "pointMultiplier": 1,
-      "explanation": "",
-      "answers": [
-        {
-          "answerId": "a-mxdax28q9l2r",
-          "text": "A donut hole",
-          "image": null,
-          "correct": false
-        },
-        {
-          "answerId": "a-mxdax28q9m31",
-          "text": "A glazed ring",
-          "image": null,
-          "correct": false
-        },
-        {
-          "answerId": "a-mxdax28q9kul",
-          "text": "A Long John",
-          "image": null,
-          "correct": false
-        },
-        {
-          "answerId": "a-mxdax28q9jm0",
-          "text": "A jelly-filled donut",
-          "image": null,
-          "correct": true
-        }
-      ],
-      "promptImage": null
-    },
-    {
-      "itemId": "q-mxdax28q9nki",
-      "type": "multiple-choice",
-      "hidden": false,
-      "picture": null,
-      "layout": "classic",
-      "prompt": "Which is the short name for a jelly-filled donut?",
-      "timeLimit": 15,
-      "pointMultiplier": 1,
-      "explanation": "",
-      "answers": [
-        {
-          "answerId": "a-mxdax28q9vqw",
-          "text": "Glazed donut",
-          "image": null,
-          "correct": false
-        },
-        {
-          "answerId": "a-mxdax28q9t7y",
-          "text": "Long John",
-          "image": null,
-          "correct": false
-        },
-        {
-          "answerId": "a-mxdax28q9uef",
-          "text": "Donut hole",
-          "image": null,
-          "correct": false
-        },
-        {
-          "answerId": "a-mxdax28q9sfx",
-          "text": "Jelly donut",
-          "image": null,
-          "correct": true
-        }
-      ],
-      "promptImage": null
-    },
-    {
       "itemId": "q-mxdax28qa66r",
       "type": "short-answer",
       "hidden": false,
@@ -1074,6 +975,13 @@
       "alternativeAnswers": [
         "days"
       ]
+    },
+    {
+      "itemId": "leaderboard-v2bh3f6nkm",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28qa7vo",
@@ -1134,13 +1042,6 @@
       ]
     },
     {
-      "itemId": "leaderboard-ps4rhypx5e",
-      "type": "leaderboard",
-      "hidden": false,
-      "picture": null,
-      "topN": 5
-    },
-    {
       "itemId": "slide-mxdax28rknnx",
       "type": "slide",
       "hidden": false,
@@ -1166,27 +1067,22 @@
       "promptImage": null
     },
     {
-      "itemId": "q-mxdax28qbd2s",
+      "itemId": "q-mvg3yumvgq",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Spell it (2 words): the short name for a jelly-filled donut",
+      "prompt": "A dreidel is a kind of spinning ______.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "jelly donut"
+        "top"
       ],
       "caseSensitive": false,
       "promptImage": null,
-      "halfAnswers": [
-        "donut"
-      ],
-      "alternativeAnswers": [
-        "jelly doughnut",
-        "jelly-donut"
-      ]
+      "halfAnswers": [],
+      "alternativeAnswers": []
     },
     {
       "itemId": "q-mxdax28qc82i",
@@ -1225,6 +1121,13 @@
         }
       ],
       "promptImage": null
+    },
+    {
+      "itemId": "leaderboard-os61f0eoll",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "slide-mxdax28rkqtl",
@@ -1289,13 +1192,6 @@
       "promptImage": null
     },
     {
-      "itemId": "leaderboard-svcd0p05fj",
-      "type": "leaderboard",
-      "hidden": false,
-      "picture": null,
-      "topN": 5
-    },
-    {
       "itemId": "slide-mxdax28rktfj",
       "type": "slide",
       "hidden": false,
@@ -1321,26 +1217,22 @@
       "promptImage": null
     },
     {
-      "itemId": "q-mxdax28qdwd2",
+      "itemId": "q-5zbl0fy1cw",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "On Hanukkah, people eat sweet foods like ______ donuts.",
+      "prompt": "Families play dreidel with ______ coins.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "jelly"
+        "chocolate"
       ],
       "caseSensitive": false,
       "promptImage": null,
       "halfAnswers": [],
-      "alternativeAnswers": [
-        "jam",
-        "glazed",
-        "chocolate"
-      ]
+      "alternativeAnswers": []
     },
     {
       "itemId": "q-mxdax28qe7g1",
@@ -1379,6 +1271,13 @@
         }
       ],
       "promptImage": null
+    },
+    {
+      "itemId": "leaderboard-c951bxs5ht",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "slide-mxdax28rkujz",
@@ -1422,13 +1321,6 @@
       "promptImage": null,
       "halfAnswers": [],
       "alternativeAnswers": []
-    },
-    {
-      "itemId": "leaderboard-7dcet99565",
-      "type": "leaderboard",
-      "hidden": false,
-      "picture": null,
-      "topN": 5
     },
     {
       "itemId": "q-mxdax28qei2y",
@@ -1532,6 +1424,13 @@
       "promptImage": null
     },
     {
+      "itemId": "leaderboard-yvgy1u47i0",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "slide-mxdax28rkwjl",
       "type": "slide",
       "hidden": false,
@@ -1557,31 +1456,22 @@
       "promptImage": null
     },
     {
-      "itemId": "q-mxdax28qfct8",
+      "itemId": "q-0ba1lw7h0y",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Spell the word: the history and culture passed down in a family",
+      "prompt": "Kwanzaa is from December 26th to ______ 1st.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "heritage"
+        "January"
       ],
       "caseSensitive": false,
       "promptImage": null,
-      "halfAnswers": [
-        "tradition"
-      ],
+      "halfAnswers": [],
       "alternativeAnswers": []
-    },
-    {
-      "itemId": "leaderboard-7kmfzy3g2b",
-      "type": "leaderboard",
-      "hidden": false,
-      "picture": null,
-      "topN": 5
     },
     {
       "itemId": "q-mxdax28qfduv",
@@ -1665,6 +1555,13 @@
       ]
     },
     {
+      "itemId": "leaderboard-qwld66su47",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28qfzh0",
       "type": "multiple-choice",
       "hidden": false,
@@ -1728,24 +1625,17 @@
       "promptImage": null
     },
     {
-      "itemId": "leaderboard-gzlvp4rbxf",
-      "type": "leaderboard",
-      "hidden": false,
-      "picture": null,
-      "topN": 5
-    },
-    {
-      "itemId": "q-mxdax28qg97r",
+      "itemId": "q-1nxxgo4er6",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Spell the word: the way of life of a group of people",
+      "prompt": "At Kwanzaa, families tell stories about their family ______.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "culture"
+        "history"
       ],
       "caseSensitive": false,
       "promptImage": null,
@@ -1803,22 +1693,33 @@
       "promptImage": null
     },
     {
-      "itemId": "q-mxdax28qh436",
+      "itemId": "leaderboard-qu5k5mrvkv",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
+      "itemId": "q-4ujiz9dpv6",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Spell the joke holiday from the TV show Seinfeld",
+      "prompt": "Spell the word: something you give someone on a special day",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "Festivus"
+        "gift"
       ],
       "caseSensitive": false,
       "promptImage": null,
       "halfAnswers": [],
-      "alternativeAnswers": []
+      "alternativeAnswers": [
+        "present",
+        "gifts",
+        "presents"
+      ]
     },
     {
       "itemId": "q-mxdax28qhe5a",
@@ -1859,13 +1760,6 @@
       "promptImage": null
     },
     {
-      "itemId": "leaderboard-qjbu0q9oy7",
-      "type": "leaderboard",
-      "hidden": false,
-      "picture": null,
-      "topN": 5
-    },
-    {
       "itemId": "slide-mxdax28rl27z",
       "type": "slide",
       "hidden": false,
@@ -1891,43 +1785,47 @@
       "promptImage": null
     },
     {
-      "itemId": "q-mxdax28qhxwl",
+      "itemId": "q-idvw4uqj2z",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Kwanzaa honors African-American ______.",
+      "prompt": "Kwanzaa has ______ evenings. (Spell the number.)",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "heritage"
-      ],
-      "caseSensitive": false,
-      "promptImage": null,
-      "halfAnswers": [],
-      "alternativeAnswers": [
-        "culture",
-        "history"
-      ]
-    },
-    {
-      "itemId": "q-mxdax28qhyhc",
-      "type": "short-answer",
-      "hidden": false,
-      "picture": null,
-      "layout": "classic",
-      "prompt": "Spell the long thin stick used for Festivus",
-      "timeLimit": 15,
-      "pointMultiplier": 1,
-      "explanation": "",
-      "acceptedAnswers": [
-        "pole"
+        "seven"
       ],
       "caseSensitive": false,
       "promptImage": null,
       "halfAnswers": [],
       "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-qwtuani1v3",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Don't take Festivus seriously. Just have ______!",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "fun"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "leaderboard-dyfh5co3oe",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28qhzoy",
@@ -1993,13 +1891,6 @@
       "promptImage": null
     },
     {
-      "itemId": "leaderboard-1eqtt3m0m9",
-      "type": "leaderboard",
-      "hidden": false,
-      "picture": null,
-      "topN": 5
-    },
-    {
       "itemId": "q-mxdax28qiibd",
       "type": "short-answer",
       "hidden": false,
@@ -2059,25 +1950,29 @@
       "promptImage": null
     },
     {
-      "itemId": "q-mxdax28qiscs",
+      "itemId": "q-1q4ycavbf6",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Kwanzaa honors African heritage and ______.",
+      "prompt": "At Kwanzaa, people play music and ______.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "culture"
+        "dance"
       ],
       "caseSensitive": false,
       "promptImage": null,
       "halfAnswers": [],
-      "alternativeAnswers": [
-        "history",
-        "traditions"
-      ]
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "leaderboard-7nfee1bgib",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28qit1j",
@@ -2118,29 +2013,22 @@
       "promptImage": null
     },
     {
-      "itemId": "q-mxdax28rjb8z",
+      "itemId": "q-236t2h1ei9",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Spell the plural: complaints about things that are unfair",
+      "prompt": "Meatloaf is made of ______.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "grievances"
+        "meat"
       ],
       "caseSensitive": false,
       "promptImage": null,
       "halfAnswers": [],
       "alternativeAnswers": []
-    },
-    {
-      "itemId": "leaderboard-79v4pj9nyz",
-      "type": "leaderboard",
-      "hidden": false,
-      "picture": null,
-      "topN": 5
     },
     {
       "itemId": "q-mxdax28rjccb",
@@ -2199,17 +2087,17 @@
       "alternativeAnswers": []
     },
     {
-      "itemId": "q-mxdax28rjm8e",
+      "itemId": "q-gcl6g2dw6y",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Spell the word: how strong you are",
+      "prompt": "A feat of strength shows how ______ you are.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "strength"
+        "strong"
       ],
       "caseSensitive": false,
       "promptImage": null,
@@ -2217,17 +2105,24 @@
       "alternativeAnswers": []
     },
     {
-      "itemId": "q-mxdax28rjnt",
+      "itemId": "leaderboard-8sne1i78sz",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
+      "itemId": "q-iiuvsh0bpy",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Instead of a tree, Festivus has a ______.",
+      "prompt": "Instead of a Christmas ______, Festivus has a pole.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "pole"
+        "tree"
       ],
       "caseSensitive": false,
       "promptImage": null,
@@ -2256,65 +2151,65 @@
       ]
     },
     {
-      "itemId": "leaderboard-sm83dt7yjm",
+      "itemId": "q-18vxf7j5f6",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "On New Year's ______, people count down to midnight.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "Eve"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-qe8bih8px4",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "Hanukkah lasts ______ nights. (Spell the number.)",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "eight"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "q-bgni1zjiqp",
+      "type": "short-answer",
+      "hidden": false,
+      "picture": null,
+      "layout": "classic",
+      "prompt": "There was only a little ______ for the lamp, but it burned for eight nights.",
+      "timeLimit": 15,
+      "pointMultiplier": 1,
+      "explanation": "",
+      "acceptedAnswers": [
+        "oil"
+      ],
+      "caseSensitive": false,
+      "promptImage": null,
+      "halfAnswers": [],
+      "alternativeAnswers": []
+    },
+    {
+      "itemId": "leaderboard-az1ukjbscx",
       "type": "leaderboard",
       "hidden": false,
       "picture": null,
       "topN": 5
-    },
-    {
-      "itemId": "q-mxdax28rjqol",
-      "type": "short-answer",
-      "hidden": false,
-      "picture": null,
-      "layout": "classic",
-      "prompt": "Spell the bright lights that explode in the night sky",
-      "timeLimit": 15,
-      "pointMultiplier": 1,
-      "explanation": "",
-      "acceptedAnswers": [
-        "fireworks"
-      ],
-      "caseSensitive": false,
-      "promptImage": null,
-      "halfAnswers": [],
-      "alternativeAnswers": []
-    },
-    {
-      "itemId": "q-mxdax28rjrf3",
-      "type": "short-answer",
-      "hidden": false,
-      "picture": null,
-      "layout": "classic",
-      "prompt": "At Festivus there is an airing of ______.",
-      "timeLimit": 15,
-      "pointMultiplier": 1,
-      "explanation": "",
-      "acceptedAnswers": [
-        "grievances"
-      ],
-      "caseSensitive": false,
-      "promptImage": null,
-      "halfAnswers": [],
-      "alternativeAnswers": []
-    },
-    {
-      "itemId": "q-mxdax28rjsr6",
-      "type": "short-answer",
-      "hidden": false,
-      "picture": null,
-      "layout": "classic",
-      "prompt": "Lifting a heavy object is a feat of ______.",
-      "timeLimit": 15,
-      "pointMultiplier": 1,
-      "explanation": "",
-      "acceptedAnswers": [
-        "strength"
-      ],
-      "caseSensitive": false,
-      "promptImage": null,
-      "halfAnswers": [],
-      "alternativeAnswers": []
     },
     {
       "itemId": "q-mxdax28rjtir",
@@ -2357,24 +2252,17 @@
       ]
     },
     {
-      "itemId": "leaderboard-widcd042xh",
-      "type": "leaderboard",
-      "hidden": false,
-      "picture": null,
-      "topN": 5
-    },
-    {
-      "itemId": "q-mxdax28rjvav",
+      "itemId": "q-1qa9qerias",
       "type": "short-answer",
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "On New Year's Eve, people watch ______ in the sky.",
+      "prompt": "On New Year's Eve, people ______ down from ten to one.",
       "timeLimit": 15,
       "pointMultiplier": 1,
       "explanation": "",
       "acceptedAnswers": [
-        "fireworks"
+        "count"
       ],
       "caseSensitive": false,
       "promptImage": null,
