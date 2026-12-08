@@ -697,7 +697,7 @@
       "hidden": false,
       "picture": null,
       "layout": "classic",
-      "prompt": "Spell the noun: a place like a house or a school",
+      "prompt": "Spell the noun: anything with walls and a roof, like a house, a school or a temple",
       "timeLimit": 20,
       "pointMultiplier": 1,
       "explanation": "",
@@ -708,7 +708,7 @@
       "promptImage": null,
       "halfAnswers": [],
       "alternativeAnswers": [
-        "home"
+        "structure"
       ]
     },
     {
