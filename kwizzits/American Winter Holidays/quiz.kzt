@@ -85,7 +85,8 @@
       "streakMultiplier": 25,
       "perfectGameMultiplier": 0.15
     },
-    "leaderboardEvery": 0
+    "leaderboardEvery": 0,
+    "lobbyMusic": "silent-night"
   },
   "items": [
     {
