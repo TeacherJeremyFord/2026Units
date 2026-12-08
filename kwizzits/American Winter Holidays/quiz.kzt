@@ -85,9 +85,20 @@
       "streakMultiplier": 25,
       "perfectGameMultiplier": 0.15
     },
-    "leaderboardEvery": 5
+    "leaderboardEvery": 0
   },
   "items": [
+    {
+      "itemId": "noisy-neighbors-seats-1",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [],
+      "seatsOnly": true,
+      "seatSeconds": 0,
+      "roundSeconds": 10,
+      "rounds": 5
+    },
     {
       "itemId": "slide-mxdax28rjw24",
       "type": "slide",
@@ -236,6 +247,31 @@
       "explanation": "",
       "correctAnswer": true,
       "promptImage": null
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3kw1yr",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "Jewish",
+        "Hanukkah",
+        "celebration",
+        "celebrate",
+        "Christmas"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kw291",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28phnj",
@@ -402,6 +438,32 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kw3mw",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "building",
+        "Jewish",
+        "Hanukkah",
+        "celebration",
+        "celebrate",
+        "Christmas"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kw4r5",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28p1av4",
       "type": "multiple-choice",
       "hidden": false,
@@ -546,6 +608,34 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kw58h",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "temple",
+        "rebuild",
+        "building",
+        "Jewish",
+        "Hanukkah",
+        "celebration",
+        "celebrate",
+        "Christmas"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kw6jh",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28p1vpe",
       "type": "multiple-choice",
       "hidden": false,
@@ -683,6 +773,34 @@
         }
       ],
       "promptImage": null
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3kw7uj",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "temple",
+        "rebuild",
+        "building",
+        "Jewish",
+        "Hanukkah",
+        "celebration",
+        "celebrate",
+        "Christmas"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kw8ow",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28p2g2x",
@@ -843,6 +961,34 @@
         }
       ],
       "promptImage": null
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3kw96s",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "temple",
+        "rebuild",
+        "building",
+        "Jewish",
+        "Hanukkah",
+        "celebration",
+        "celebrate",
+        "Christmas"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kwawf",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28p3912",
@@ -1009,6 +1155,36 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kwbi",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "spin",
+        "donut",
+        "temple",
+        "rebuild",
+        "building",
+        "Jewish",
+        "Hanukkah",
+        "celebration",
+        "celebrate",
+        "Christmas"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kwck8",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28p42sn",
       "type": "multiple-choice",
       "hidden": false,
@@ -1166,6 +1342,36 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kwddf",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "dinner",
+        "spin",
+        "donut",
+        "temple",
+        "rebuild",
+        "building",
+        "Jewish",
+        "Hanukkah",
+        "celebration",
+        "celebrate"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kwefl",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28p4vlt",
       "type": "short-answer",
       "hidden": false,
@@ -1309,6 +1515,36 @@
         }
       ],
       "promptImage": null
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3kwflj",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "light",
+        "candle",
+        "dinner",
+        "spin",
+        "donut",
+        "temple",
+        "rebuild",
+        "building",
+        "Jewish",
+        "Hanukkah"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kwgll",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "slide-mxdax28rkbk",
@@ -1468,6 +1704,36 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kwhld",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "usually",
+        "light",
+        "candle",
+        "dinner",
+        "spin",
+        "donut",
+        "temple",
+        "rebuild",
+        "building",
+        "Jewish"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kwiae",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "slide-mxdax28rkcem",
       "type": "slide",
       "hidden": false,
@@ -1617,6 +1883,36 @@
       "explanation": "",
       "correctAnswer": false,
       "promptImage": null
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3kxjhd",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "hole",
+        "coin",
+        "usually",
+        "light",
+        "candle",
+        "dinner",
+        "spin",
+        "donut",
+        "temple",
+        "rebuild"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kxk7w",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28p6uj2",
@@ -1781,6 +2077,36 @@
       ]
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kxlpr",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "traditional",
+        "jelly",
+        "hole",
+        "coin",
+        "usually",
+        "light",
+        "candle",
+        "dinner",
+        "spin",
+        "donut"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kxm8p",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28q7ni6",
       "type": "short-answer",
       "hidden": false,
@@ -1931,6 +2257,36 @@
       "alternativeAnswers": []
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kxnwf",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "traditional",
+        "jelly",
+        "hole",
+        "coin",
+        "usually",
+        "light",
+        "candle",
+        "dinner",
+        "spin",
+        "donut"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kxoau",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28q88ao",
       "type": "short-answer",
       "hidden": false,
@@ -2075,6 +2431,36 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kxpa5",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "top",
+        "dreidel",
+        "traditional",
+        "jelly",
+        "hole",
+        "coin",
+        "usually",
+        "light",
+        "candle",
+        "dinner"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kxqj",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28q8tr8",
       "type": "multiple-choice",
       "hidden": false,
@@ -2214,6 +2600,36 @@
         }
       ],
       "promptImage": null
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3kxryg",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "top",
+        "dreidel",
+        "traditional",
+        "jelly",
+        "hole",
+        "coin",
+        "usually",
+        "light",
+        "candle",
+        "dinner"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kxs1",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28q9err",
@@ -2375,6 +2791,36 @@
       ]
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kxty1",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "plastic",
+        "wooden",
+        "top",
+        "dreidel",
+        "traditional",
+        "jelly",
+        "hole",
+        "coin",
+        "usually",
+        "light"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kxucr",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28qa7vo",
       "type": "multiple-choice",
       "hidden": false,
@@ -2519,6 +2965,36 @@
       "explanation": "",
       "correctAnswer": true,
       "promptImage": null
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3kyv9q",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "chocolate",
+        "plastic",
+        "wooden",
+        "top",
+        "dreidel",
+        "traditional",
+        "jelly",
+        "hole",
+        "coin",
+        "usually"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kywme",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28qasql",
@@ -2666,6 +3142,36 @@
         "favorite",
         "sweet"
       ]
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3kyxk4",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "chocolate",
+        "plastic",
+        "wooden",
+        "top",
+        "dreidel",
+        "traditional",
+        "jelly",
+        "hole",
+        "coin",
+        "usually"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kyyk4",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28qbd2s",
@@ -2830,6 +3336,36 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kyzw4",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "chocolate",
+        "plastic",
+        "wooden",
+        "top",
+        "dreidel",
+        "traditional",
+        "jelly",
+        "hole",
+        "coin",
+        "usually"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3ky102t",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28qc6pf",
       "type": "short-answer",
       "hidden": false,
@@ -2969,6 +3505,36 @@
         }
       ],
       "promptImage": null
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3ky11j0",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "story",
+        "trees",
+        "chocolate",
+        "plastic",
+        "wooden",
+        "top",
+        "dreidel",
+        "traditional",
+        "jelly",
+        "hole"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3ky12b0",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28qcrkc",
@@ -3115,6 +3681,36 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3ky13x0",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "evening",
+        "Kwanzaa",
+        "story",
+        "trees",
+        "chocolate",
+        "plastic",
+        "wooden",
+        "top",
+        "dreidel",
+        "traditional"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3ky1415",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28qdc66",
       "type": "multiple-choice",
       "hidden": false,
@@ -3256,6 +3852,36 @@
       ]
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kz15zh",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "culture",
+        "evening",
+        "Kwanzaa",
+        "story",
+        "trees",
+        "chocolate",
+        "plastic",
+        "wooden",
+        "top",
+        "dreidel"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kz166v",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28qdx7b",
       "type": "short-answer",
       "hidden": false,
@@ -3394,6 +4020,36 @@
       "promptImage": null,
       "halfAnswers": [],
       "alternativeAnswers": []
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3kz17ko",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "festival",
+        "culture",
+        "evening",
+        "Kwanzaa",
+        "story",
+        "trees",
+        "chocolate",
+        "plastic",
+        "wooden",
+        "top"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kz183v",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28qei2y",
@@ -3547,6 +4203,36 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3kz19u8",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "air",
+        "pole",
+        "heritage",
+        "Festivus",
+        "festival",
+        "culture",
+        "evening",
+        "Kwanzaa",
+        "story",
+        "trees"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3kz1anv",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28qf3ck",
       "type": "multiple-choice",
       "hidden": false,
@@ -3687,6 +4373,36 @@
       "explanation": "",
       "correctAnswer": false,
       "promptImage": null
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3l01be0",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "laundry",
+        "air",
+        "pole",
+        "heritage",
+        "Festivus",
+        "festival",
+        "culture",
+        "evening",
+        "Kwanzaa",
+        "story"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3l01c6n",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28qfo1y",
@@ -3836,6 +4552,36 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3l01d3f",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "grievances",
+        "laundry",
+        "air",
+        "pole",
+        "heritage",
+        "Festivus",
+        "festival",
+        "culture",
+        "evening",
+        "Kwanzaa"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3l01eyu",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28qg97r",
       "type": "short-answer",
       "hidden": false,
@@ -3973,6 +4719,36 @@
       "alternativeAnswers": [
         "oxygen"
       ]
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3l01fr3",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "strength",
+        "feat",
+        "grievances",
+        "laundry",
+        "air",
+        "pole",
+        "heritage",
+        "Festivus",
+        "festival",
+        "culture"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3l01ga",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "slide-mxdax28rl18o",
@@ -4132,6 +4908,36 @@
       "promptImage": null
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3l11ha9",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "lettuce",
+        "meatloaf",
+        "strength",
+        "feat",
+        "grievances",
+        "laundry",
+        "air",
+        "pole",
+        "heritage",
+        "Festivus"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3l11ier",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "slide-mxdax28rl27z",
       "type": "slide",
       "hidden": false,
@@ -4270,6 +5076,36 @@
         }
       ],
       "promptImage": null
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3l11jcj",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "holidays",
+        "lettuce",
+        "meatloaf",
+        "strength",
+        "feat",
+        "grievances",
+        "laundry",
+        "air",
+        "pole",
+        "heritage"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3l11kib",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "slide-mxdax28rl3x6",
@@ -4413,6 +5249,36 @@
         "history",
         "traditions"
       ]
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3l11l18",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "holidays",
+        "lettuce",
+        "meatloaf",
+        "strength",
+        "feat",
+        "grievances",
+        "laundry",
+        "air",
+        "pole",
+        "heritage"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3l11mms",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28qit1j",
@@ -4565,6 +5431,36 @@
       "alternativeAnswers": []
     },
     {
+      "itemId": "noisy-neighbors-mxdzm3l21nuy",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "holidays",
+        "lettuce",
+        "meatloaf",
+        "strength",
+        "feat",
+        "grievances",
+        "laundry",
+        "air",
+        "pole",
+        "heritage"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3l21obz",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
+    },
+    {
       "itemId": "q-mxdax28rjm8e",
       "type": "short-answer",
       "hidden": false,
@@ -4656,6 +5552,36 @@
       "promptImage": null,
       "halfAnswers": [],
       "alternativeAnswers": []
+    },
+    {
+      "itemId": "noisy-neighbors-mxdzm3l21p7o",
+      "type": "noisy-neighbors",
+      "hidden": false,
+      "picture": null,
+      "words": [
+        "fireworks",
+        "holidays",
+        "lettuce",
+        "meatloaf",
+        "strength",
+        "feat",
+        "grievances",
+        "laundry",
+        "air",
+        "pole"
+      ],
+      "seatSeconds": 20,
+      "roundSeconds": 10,
+      "rounds": 5,
+      "seatsOnly": false,
+      "placed": "before-board"
+    },
+    {
+      "itemId": "leaderboard-mxdzm3l21qx9",
+      "type": "leaderboard",
+      "hidden": false,
+      "picture": null,
+      "topN": 5
     },
     {
       "itemId": "q-mxdax28rjrf3",
