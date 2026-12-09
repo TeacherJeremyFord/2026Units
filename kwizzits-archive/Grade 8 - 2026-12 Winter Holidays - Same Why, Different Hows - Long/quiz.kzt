@@ -1,0 +1,2145 @@
+{
+ "quizId": "lesson-swdh-g8-winter-long",
+ "title": "Grade 8 - 2026-12 Winter Holidays - Same Why, Different Hows - Long",
+ "description": "Grade 8 Winter Holidays, Part 1 lecture, LONG version: a trip around the world (Taiwan, Israel, Sweden, North Africa, Australia). At each stop: where, what, when, who, how, why, and a Taiwan twin; same why, different hows. Built from lesson.py in materials (the - Long folder).",
+ "author": "",
+ "tags": [
+  "grade 8",
+  "winter holidays",
+  "global understanding"
+ ],
+ "createdAt": "2026-12-08T22:05:58.000Z",
+ "updatedAt": "2026-12-08T23:28:33.000Z",
+ "sources": [],
+ "settings": {
+  "scoring": {
+   "mode": "countdown",
+   "basePoints": 1000,
+   "floor": 0.8,
+   "streakMultiplier": 25,
+   "perfectGameMultiplier": 0.15
+  },
+  "leaderboardEvery": 0,
+  "lobbyMusic": "silent-night"
+ },
+ "items": [
+  {
+   "itemId": "slide-swdh046279da",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-01-title.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh540c7b06",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-02-qwords.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh525ff900",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-03-bigq.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh806dd264",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-04-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh5a6212a3",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "WHAT holidays do we celebrate in Taiwan? Pick ALL the right ones.",
+   "timeLimit": 30,
+   "pointMultiplier": 1,
+   "explanation": "We celebrate Lunar New Year, Lantern Festival, Dragon Boat Festival and Mid-Autumn Festival. Thanksgiving and the Fourth of July are American holidays.",
+   "promptImage": null,
+   "type": "multi-select",
+   "answers": [
+    {
+     "answerId": "a-swdh5e6ca8cf",
+     "text": "Lunar New Year 農曆新年",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdhc239b70c",
+     "text": "Thanksgiving 感恩節",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh20da73b4",
+     "text": "Dragon Boat Festival 端午節",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdha6f3b3f9",
+     "text": "Mid-Autumn Festival 中秋節",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdhd62671d8",
+     "text": "Fourth of July 美國國慶日",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh39f9b4bb",
+     "text": "Lantern Festival 元宵節",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "slide-swdh8ea7edc6",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-05-route.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh5e650124",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-06-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh39cef544",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-07-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhfee44ba9",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-08-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh899df643",
+   "hidden": false,
+   "picture": {
+    "image": "pic-longnight.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Dongzhi is a ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Dongzhi 冬至 is a day: the longest night. Tangyuan is the food.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh11012525",
+     "text": "place",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh284c12ee",
+     "text": "food",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhc9b826cf",
+     "text": "day: the longest night",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdh4f9fc5f2",
+     "text": "song",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh650e6cce",
+   "hidden": false,
+   "picture": {
+    "image": "pic-longnight.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHEN is Dongzhi? It follows the ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Dongzhi is a solar term 節氣: 21 or 22 December.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh43a646ca",
+     "text": "sun ☀️ (solar)",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdh7ffb36ec",
+     "text": "moon 🌙 (lunar)",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh762f7401",
+     "text": "days of the week",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhd051246b",
+     "text": "school year",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "slide-swdhd1eb2eb0",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-09-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhf704a167",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-10-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh4f07bfbb",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-11-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhbe9045ab",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-12-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh080c29f1",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-13-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh441f43a7",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-14-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh3f42af5a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-15-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh7d05f6cb",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-16-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh7c362ba5",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-17-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh99b75f30",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-18-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh6016167a",
+   "hidden": false,
+   "picture": {
+    "image": "pic-tangyuan.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHY do families eat tangyuan on Dongzhi?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Round tangyuan = the family is together.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdha3707ac0",
+     "text": "to start school",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh88cf7ef8",
+     "text": "to win a game",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh5c3bfbfb",
+     "text": "to fix the house",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhb9565282",
+     "text": "to be together",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdhb6f0a959",
+   "hidden": false,
+   "picture": {
+    "image": "pic-boil.jpg"
+   },
+   "layout": "classic",
+   "prompt": "We ______ tangyuan in hot water.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "boil = cook in hot water.",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "boil"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [
+    "boild",
+    "boyl",
+    "bol"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "slide-swdh511c79fa",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-19-route.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhcea94321",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-20-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh28ff5c39",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-21-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh07ee73ea",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-22-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdhfc92add1",
+   "hidden": false,
+   "picture": {
+    "image": "pic-place-israel.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHERE is Israel?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Israel is in West Asia — Taiwan is in Asia too!",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh61bcaa2d",
+     "text": "in Europe",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh8476592c",
+     "text": "in Oceania",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh35e54d47",
+     "text": "in Asia",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdh3504ffca",
+     "text": "in Africa",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdhcf64babb",
+   "hidden": false,
+   "picture": {
+    "image": "pic-hanukkiah.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHEN does Hanukkah start?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "A Jewish day starts at sundown. Hanukkah starts at sundown.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdhc9f959d4",
+     "text": "at sundown 🌇",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdhe7b30784",
+     "text": "at sunrise 🌅",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh677a353b",
+     "text": "at noon ☀️",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhe6caa495",
+     "text": "on Monday",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "slide-swdhde50ade3",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-23-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh093a0974",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-24-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh90fc8480",
+   "hidden": false,
+   "picture": {
+    "image": "pic-hanukkiah.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHO celebrates Hanukkah?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Jewish people celebrate Hanukkah.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh0e48c1e3",
+     "text": "Amazigh people",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh9230a26c",
+     "text": "Buddhists",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh939150b6",
+     "text": "only children in Sweden",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh4910c424",
+     "text": "Jewish people",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "slide-swdh6efab7d2",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-25-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh0bd8aa50",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-26-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh0ad17260",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-27-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh6cd7d65a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-28-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhe5093e27",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-29-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhc2054047",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-30-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh5cd91369",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-31-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhec31398f",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-32-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh23615a20",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-33-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh2fb471b7",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-34-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhbb41114a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-35-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhb1b49a62",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-36-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh82bd31fa",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-37-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh049542a8",
+   "hidden": false,
+   "picture": {
+    "image": "pic-fight.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHO broke things in the temple?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Soldiers came and broke things in the temple.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdhc71bdd8b",
+     "text": "farmers",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhd96953c0",
+     "text": "teachers",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhe7056d3e",
+     "text": "children",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhfdd85102",
+     "text": "soldiers",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh0842f402",
+   "hidden": false,
+   "picture": {
+    "image": "pic-mazu.jpg"
+   },
+   "layout": "classic",
+   "prompt": "People pray in a ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "temple = 寺廟",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "temple"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [
+    "tempel",
+    "templ",
+    "tample"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "slide-swdh0515bf6f",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-38-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh82fe9ea6",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-39-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhc2852e6e",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-40-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh24fc6209",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-41-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhbf809d9f",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-42-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh59511525",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-43-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh8f19dcbe",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-44-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh1290cdc9",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-45-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhf8cd2e14",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-46-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh95636d80",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-47-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh6b5ab566",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-48-twin.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdhef34d10a",
+   "hidden": false,
+   "picture": {
+    "image": "pic-hanukkiah.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHY do Jewish families light candles on Hanukkah?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "They remember the temple and the lamp that burned 8 nights.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh4b4dc93a",
+     "text": "to read books",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh32c0aac5",
+     "text": "to cook food",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh9bf3669d",
+     "text": "to start school",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhbca95067",
+     "text": "to remember the temple",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdhf7778021",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Put the Hanukkah story in order.",
+   "timeLimit": 25,
+   "pointMultiplier": 1,
+   "explanation": "break → fight and win → fix → eight nights.",
+   "promptImage": null,
+   "type": "stack-order",
+   "correctOrder": [
+    {
+     "answerId": "a-swdhea97334a",
+     "text": "Soldiers broke things in the temple.",
+     "image": null
+    },
+    {
+     "answerId": "a-swdhbd44ddc2",
+     "text": "The Jewish people fought and won.",
+     "image": null
+    },
+    {
+     "answerId": "a-swdha1a347b9",
+     "text": "They fixed the temple.",
+     "image": null
+    },
+    {
+     "answerId": "a-swdhbe3cf7ab",
+     "text": "The lamp burned for eight nights.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh776445d4",
+   "hidden": false,
+   "picture": {
+    "image": "pic-candle.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Spell it!",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "candle = 蠟燭",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "candle"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [
+    "candel",
+    "candl",
+    "kandle"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "leaderboard-swdh00e214d2",
+   "type": "leaderboard",
+   "hidden": false,
+   "picture": null,
+   "topN": 5
+  },
+  {
+   "itemId": "slide-swdhf40da50f",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-49-route.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh80816d0c",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-50-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhc0d85d63",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-51-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh956c846e",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-52-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdhc51a0c83",
+   "hidden": false,
+   "picture": {
+    "image": "pic-place-sweden.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHERE is Sweden?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Sweden is in the north of Europe.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh4fe23884",
+     "text": "in Oceania",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh13694f4c",
+     "text": "in Europe",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdh2fbc20c1",
+     "text": "in Africa",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh3f950d34",
+     "text": "in Asia",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh7178dac7",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lucia.jpg"
+   },
+   "layout": "classic",
+   "prompt": "13 December 2026 is a ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "St Lucia Day 2026: Sunday, 13 December.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh4561c630",
+     "text": "Friday",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhe884e472",
+     "text": "Wednesday",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh8a51c9e8",
+     "text": "Sunday",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdh6335f0f2",
+     "text": "Monday",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh46e62235",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lucia.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHEN does St Lucia Day start?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Early in the morning, in the dark, before sunrise.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh2bfd547c",
+     "text": "before sunrise 🌅",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdh12f90a37",
+     "text": "after dinner",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh78adb266",
+     "text": "at midnight",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhc41649ac",
+     "text": "at noon ☀️",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "slide-swdh634069a5",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-53-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh0fd4a59b",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-54-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh714feaa5",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-55-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh6609d32a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-56-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhf9ffbebe",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-57-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhf349a24e",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-58-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh0f2e8368",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-59-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhdbe33524",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-60-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdheee36c2f",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-61-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh2eaf46ef",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-62-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh653fc33a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-63-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh929aad08",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-64-twin.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh465a909a",
+   "hidden": false,
+   "picture": {
+    "image": "pic-candle.jpg"
+   },
+   "layout": "classic",
+   "prompt": "The candle is ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "A candle gives light: it is bright.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh859a2a00",
+     "text": "sweet",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhb7320764",
+     "text": "bright",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdhfe2cd8b6",
+     "text": "dark",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh35c99f46",
+     "text": "round",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdhefc3eb17",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lussekatt.jpg"
+   },
+   "layout": "classic",
+   "prompt": "We ______ bread and buns in an oven.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "bake = cook in an oven.",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "bake"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [
+    "baek",
+    "bak"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "slide-swdhfb3fb2fe",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-65-route.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh57c32152",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-66-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh0db55440",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-67-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh297c9a41",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-68-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh20889cbc",
+   "hidden": false,
+   "picture": {
+    "image": "pic-couscous.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHEN is Yennayer?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Yennayer is on 12 January (Morocco: 14 January).",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdhc1bb3beb",
+     "text": "13 December",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh5898eb55",
+     "text": "22 December",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhe191f434",
+     "text": "12 January",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdhd96e67a3",
+     "text": "25 December",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "slide-swdh99b6444f",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-69-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhb864e4c6",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-70-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdhedf449ed",
+   "hidden": false,
+   "picture": {
+    "image": "pic-place-northafrica.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHO celebrates Yennayer?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Amazigh people in North Africa celebrate Yennayer.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh4628bbdc",
+     "text": "families in Australia",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh838fdd8a",
+     "text": "children in Sweden",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh1142b9fc",
+     "text": "Amazigh people",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdh84a98b79",
+     "text": "Jewish people",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "slide-swdh91d1fc2d",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-71-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh643f9b0d",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-72-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhab90723b",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-73-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhaea98cfa",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-74-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdheaacf938",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-75-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh3f769b03",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-76-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh54d1feb2",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-77-twin.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdhd54de35f",
+   "hidden": false,
+   "picture": {
+    "image": "pic-couscous.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHAT do families hide in the couscous?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "One seed — good luck for the new year!",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh5c9a208a",
+     "text": "a candle",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh4d9a5ef7",
+     "text": "a gift",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh2908fcfe",
+     "text": "a lamp",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhbc2f4d1c",
+     "text": "a seed",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "leaderboard-swdh2ad15bfa",
+   "type": "leaderboard",
+   "hidden": false,
+   "picture": null,
+   "topN": 5
+  },
+  {
+   "itemId": "slide-swdh21921246",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-78-route.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh91e52b09",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-79-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhb0fe3111",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-80-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh20438fbe",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-81-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh6235dc6c",
+   "hidden": false,
+   "picture": {
+    "image": "pic-tree.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Christmas 2026 is on a ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "25 December 2026 is a Friday.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdhc36c88e0",
+     "text": "Saturday",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh7f349081",
+     "text": "Friday",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdhda61d85a",
+     "text": "Sunday",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh48cc77e4",
+     "text": "Tuesday",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "slide-swdhf37c0d1a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-82-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhfe22a862",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-83-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhaf8c1892",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-84-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh319fc0fe",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-85-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh818ff7e1",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-86-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdheeb7c9ec",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-87-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh1c10af60",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-88-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh5a81f1bd",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-89-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh2eb83535",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-90-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh036eae4e",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-91-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh0ea566a8",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-92-w.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhcb0a7e79",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-93-twin.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh0f45ae0b",
+   "hidden": false,
+   "picture": {
+    "image": "pic-tree.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHEN is Christmas?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Christmas is on 25 December.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh7ceb7308",
+     "text": "13 December",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh3fdfe252",
+     "text": "22 December",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhb99db500",
+     "text": "12 January",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhdb6a4e8a",
+     "text": "25 December",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh00208514",
+   "hidden": false,
+   "picture": {
+    "image": "pic-beach.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHERE is December in SUMMER?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "South of the equator, December is summer.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh47f4cbd8",
+     "text": "Israel",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh2e6d9453",
+     "text": "Sweden",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhf7e8c6f6",
+     "text": "Taiwan",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh2ca8c9e6",
+     "text": "Australia",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdhc55e3794",
+   "hidden": false,
+   "picture": {
+    "image": "pic-nativity.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHO celebrates Christmas?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Christians — and many other families, in many countries.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdhdf9aac25",
+     "text": "only children in Sweden",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh1dc8ac69",
+     "text": "only Jewish people",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh01468739",
+     "text": "only Amazigh people",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhe811dbf3",
+     "text": "Christians — and many families",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh87663b32",
+   "hidden": false,
+   "picture": {
+    "image": "pic-gift.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Spell it!",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "gift = 禮物",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "gift"
+   ],
+   "alternativeAnswers": [
+    "present"
+   ],
+   "halfAnswers": [
+    "gfit",
+    "gif"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "slide-swdh3a7e25b4",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-94-together.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhdc3d3a62",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-95-special.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh3e093640",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-96-frame.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh0be9861b",
+   "hidden": false,
+   "picture": {
+    "image": "pic-familymeal.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Dongzhi and Christmas: families eat a meal ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Same WHY: to be together.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh34269114",
+     "text": "on the beach",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh5f5f0513",
+     "text": "at school",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhd373dbf8",
+     "text": "together",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdh62327b83",
+     "text": "in the dark",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh0a9694b1",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lucia.jpg"
+   },
+   "layout": "classic",
+   "prompt": "HOW do children in Sweden celebrate St Lucia?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Candles, white dresses and songs.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdhae80784e",
+     "text": "tangyuan",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh97264942",
+     "text": "red envelopes",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh82ce1ec5",
+     "text": "candles and songs",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdhd18fba2c",
+     "text": "a hidden seed",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh25b3247a",
+   "hidden": false,
+   "picture": {
+    "image": "pic-qingming.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Hanukkah and Tomb Sweeping Day: the same WHY is ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Same WHY: to remember. Different HOW.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdhae245188",
+     "text": "to remember",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdhd9ef586f",
+     "text": "to start again",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhcde3b736",
+     "text": "to go to school",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh84d90ec3",
+     "text": "to win a game",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdhcf3e6962",
+   "hidden": false,
+   "picture": {
+    "image": "pic-temple2.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Spell it!",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "temple = 寺廟",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "temple"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [
+    "tempel",
+    "templ"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "leaderboard-swdhf11565b7",
+   "type": "leaderboard",
+   "hidden": false,
+   "picture": null,
+   "topN": 5
+  },
+  {
+   "itemId": "slide-swdhb34a1724",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-97-end.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhf6d53b86",
+   "type": "slide",
+   "hidden": true,
+   "picture": {
+    "image": "slide-98-card.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh4bae2bc8",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-99-credits.jpg"
+   },
+   "header": "",
+   "body": ""
+  }
+ ]
+}

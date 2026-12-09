@@ -1,0 +1,1325 @@
+{
+ "quizId": "lesson-swdh-g8-winter",
+ "title": "Grade 8 - 2026-12 Winter Holidays - Same Why, Different Hows",
+ "description": "Grade 8 Winter Holidays, Part 1 lecture: five mini-stories (Dongzhi, Hanukkah, Christmas, St Lucia, Yennayer), each with a Taiwan twin; same why, different hows. Built from lesson.py in materials.",
+ "author": "",
+ "tags": [
+  "grade 8",
+  "winter holidays",
+  "global understanding"
+ ],
+ "createdAt": "2026-12-08T13:21:48.000Z",
+ "updatedAt": "2026-12-08T13:23:47.000Z",
+ "sources": [],
+ "settings": {
+  "scoring": {
+   "mode": "countdown",
+   "basePoints": 1000,
+   "floor": 0.8,
+   "streakMultiplier": 25,
+   "perfectGameMultiplier": 0.15
+  },
+  "leaderboardEvery": 0,
+  "lobbyMusic": "silent-night"
+ },
+ "items": [
+  {
+   "itemId": "slide-swdh07422990",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-01-title.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdha6f365e8",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-02-qwords.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhd3af9219",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-03-bigq.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh63d98cba",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-04-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdheee8cc7a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-05-route.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhf21d862c",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-06-card.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhe1a88337",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-07-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh09f2e74f",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-08-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhf87712f1",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-09-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhf0f1957a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-10-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh7c809125",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-11-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdheb9718d0",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-12-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh40d8909a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-13-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdhcebfd483",
+   "hidden": false,
+   "picture": {
+    "image": "pic-tangyuan.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHY do families eat tangyuan on Dongzhi?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Round tangyuan = the family is together.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh048c6e48",
+     "text": "to fix the house",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh7f885bc1",
+     "text": "to start school",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdha909400f",
+     "text": "to be together",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdhd6b180ac",
+     "text": "to win a game",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh7164331f",
+   "hidden": false,
+   "picture": {
+    "image": "pic-boil.jpg"
+   },
+   "layout": "classic",
+   "prompt": "We ______ tangyuan in hot water.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "boil = cook in hot water.",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "boil"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [
+    "boild",
+    "boyl",
+    "bol"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "slide-swdhf033a201",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-14-route.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh04907c35",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-15-card.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhfbb434e6",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-16-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhc8140e57",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-17-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh8b06427d",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-18-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh98a6ae40",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-19-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhaf0e3cf3",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-20-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh281f6a8f",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-21-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh07514b1b",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-22-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhe1fc1451",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-23-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh2264b4ff",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-24-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdha4f9abae",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-25-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdheadbac94",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-26-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdha9a88f48",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-27-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhdf20c58f",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-28-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh5c8fe5f3",
+   "hidden": false,
+   "picture": {
+    "image": "pic-fight.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHO broke things in the temple?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Soldiers came and broke things in the temple.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh56552596",
+     "text": "children",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh09a2cdb9",
+     "text": "soldiers",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdhbc5df78f",
+     "text": "teachers",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh1b3ad530",
+     "text": "farmers",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdhe596e17f",
+   "hidden": false,
+   "picture": {
+    "image": "pic-mazu.jpg"
+   },
+   "layout": "classic",
+   "prompt": "People pray in a ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "temple = 寺廟",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "temple"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [
+    "tempel",
+    "templ",
+    "tample"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "slide-swdha41280cd",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-29-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh33a7d131",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-30-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh24cb7e3c",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-31-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhc98dca3c",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-32-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhcf35f739",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-33-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhdc346593",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-34-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdha9219b49",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-35-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhae82ee5b",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-36-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh5cee1485",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-37-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdha3131a64",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-38-twin.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh7a014711",
+   "hidden": false,
+   "picture": {
+    "image": "pic-hanukkiah.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHY do Jewish families light candles on Hanukkah?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "They remember the temple and the lamp that burned 8 nights.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdha043dd8f",
+     "text": "to cook food",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhd8652130",
+     "text": "to start school",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhdf3d206d",
+     "text": "to remember the temple",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdh2b25de8a",
+     "text": "to read books",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdhde1fa149",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Put the Hanukkah story in order.",
+   "timeLimit": 25,
+   "pointMultiplier": 1,
+   "explanation": "break → fight and win → fix → eight nights.",
+   "promptImage": null,
+   "type": "stack-order",
+   "correctOrder": [
+    {
+     "answerId": "a-swdh5a66abf4",
+     "text": "Soldiers broke things in the temple.",
+     "image": null
+    },
+    {
+     "answerId": "a-swdh8147d4e3",
+     "text": "The Jewish people fought and won.",
+     "image": null
+    },
+    {
+     "answerId": "a-swdha189cd0d",
+     "text": "They fixed the temple.",
+     "image": null
+    },
+    {
+     "answerId": "a-swdhd83f789f",
+     "text": "The lamp burned for eight nights.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdhc44302c0",
+   "hidden": false,
+   "picture": {
+    "image": "pic-candle.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Spell it!",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "candle = 蠟燭",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "candle"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [
+    "candel",
+    "candl",
+    "kandle"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "leaderboard-swdha3ecbf53",
+   "type": "leaderboard",
+   "hidden": false,
+   "picture": null,
+   "topN": 5
+  },
+  {
+   "itemId": "slide-swdh90265935",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-39-route.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhacd9e339",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-40-card.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh8dcd8239",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-41-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhedb12bc1",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-42-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhf31cf935",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-43-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh6ec1838a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-44-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhf9d6edec",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-45-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh65c8e5ca",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-46-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhb2091011",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-47-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhd9657a27",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-48-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh49c75cdb",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-49-twin.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh6261605d",
+   "hidden": false,
+   "picture": {
+    "image": "pic-tree.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHEN is Christmas?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Christmas is on 25 December.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh32292da8",
+     "text": "22 December",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhd13b3fc4",
+     "text": "1 January",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhde9a01ec",
+     "text": "13 December",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhfb08abd8",
+     "text": "25 December",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh45eb4bbd",
+   "hidden": false,
+   "picture": {
+    "image": "pic-beach.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHERE is December in SUMMER?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "South of the equator, December is summer.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdhab4b7641",
+     "text": "Sweden",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh18f5db70",
+     "text": "Australia",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdh0bfcef73",
+     "text": "Canada",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhd9ae1d1f",
+     "text": "Japan",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh17aad1b4",
+   "hidden": false,
+   "picture": {
+    "image": "pic-gift.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Spell it!",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "gift = 禮物",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "gift"
+   ],
+   "alternativeAnswers": [
+    "present"
+   ],
+   "halfAnswers": [
+    "gfit",
+    "gif"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "leaderboard-swdh9bf96142",
+   "type": "leaderboard",
+   "hidden": false,
+   "picture": null,
+   "topN": 5
+  },
+  {
+   "itemId": "slide-swdh480c2124",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-50-route.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh680a72f6",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-51-card.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh9e0d1e58",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-52-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh347ba393",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-53-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh7eb69c23",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-54-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh1492b3c5",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-55-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh22e0e844",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-56-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh488d8a26",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-57-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh37851c27",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-58-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh36f5ca77",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-59-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh0d89b1f4",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-60-twin.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh3ef8769f",
+   "hidden": false,
+   "picture": {
+    "image": "pic-candle.jpg"
+   },
+   "layout": "classic",
+   "prompt": "The candle is ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "A candle gives light: it is bright.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdh792ce8fe",
+     "text": "dark",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh1d821a8a",
+     "text": "sweet",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhfeaaefd9",
+     "text": "round",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh578e7ab4",
+     "text": "bright",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh6efe1efb",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lussekatt.jpg"
+   },
+   "layout": "classic",
+   "prompt": "We ______ bread and buns in an oven.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "bake = cook in an oven.",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "bake"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [
+    "baek",
+    "bak"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "slide-swdhf9125dc3",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-61-route.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh0739a929",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-62-card.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhd5a62da1",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-63-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh19521e50",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-64-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhad14a609",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-65-word.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdhec5f92dd",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-66-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh2dca0e53",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-67-story.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh39488d45",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-68-twin.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdhadd9e1f3",
+   "hidden": false,
+   "picture": {
+    "image": "pic-couscous.jpg"
+   },
+   "layout": "classic",
+   "prompt": "WHAT do families hide in the couscous?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "One seed — good luck for the new year!",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdhfb2ab987",
+     "text": "a lamp",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh154e3bfa",
+     "text": "a gift",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhf2900339",
+     "text": "a candle",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdhf8300a82",
+     "text": "a seed",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "slide-swdh06f6fe5e",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-69-together.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh5ce83b2a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-70-special.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh5b70c9fa",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-71-frame.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "q-swdh66f1ac40",
+   "hidden": false,
+   "picture": {
+    "image": "pic-familymeal.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Dongzhi and Christmas: families eat a meal ______.",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Same WHY: to be together.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdha678d713",
+     "text": "on the beach",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh4505545d",
+     "text": "together",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-swdha0d45679",
+     "text": "in the dark",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh6ea1dabb",
+     "text": "at school",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdhe0225b16",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lucia.jpg"
+   },
+   "layout": "classic",
+   "prompt": "HOW do children in Sweden celebrate St Lucia?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Candles, white dresses and songs.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-swdhfcbb0b0c",
+     "text": "tangyuan",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh50d6d578",
+     "text": "a hidden seed",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh873d2d82",
+     "text": "red envelopes",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-swdh8f6e5c04",
+     "text": "candles and songs",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "q-swdh63735309",
+   "hidden": false,
+   "picture": {
+    "image": "pic-temple2.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Spell it!",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "temple = 寺廟",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "temple"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [
+    "tempel",
+    "templ"
+   ],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "leaderboard-swdh285aa828",
+   "type": "leaderboard",
+   "hidden": false,
+   "picture": null,
+   "topN": 5
+  },
+  {
+   "itemId": "slide-swdh16363474",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-72-end.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdh1ee8bc49",
+   "type": "slide",
+   "hidden": true,
+   "picture": {
+    "image": "slide-73-card.jpg"
+   },
+   "header": "",
+   "body": ""
+  },
+  {
+   "itemId": "slide-swdha3e0cb4a",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-74-credits.jpg"
+   },
+   "header": "",
+   "body": ""
+  }
+ ]
+}
