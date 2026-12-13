@@ -1878,6 +1878,23 @@
    "body": ""
   },
   {
+   "itemId": "podium-229184afde",
+   "type": "podium",
+   "hidden": false,
+   "picture": null,
+   "scope": "all"
+  },
+  {
+   "itemId": "slide-b660cfb25e",
+   "type": "slide",
+   "hidden": false,
+   "picture": null,
+   "header": "⭐ Bonus Questions ⭐",
+   "body": "",
+   "image": null,
+   "slideSeconds": 5
+  },
+  {
    "itemId": "q-awheeb7c9ec",
    "hidden": false,
    "picture": {
@@ -2246,6 +2263,13 @@
    },
    "header": "",
    "body": ""
+  },
+  {
+   "itemId": "podium-27e6e58986",
+   "type": "podium",
+   "hidden": false,
+   "picture": null,
+   "scope": "since"
   }
  ]
 }

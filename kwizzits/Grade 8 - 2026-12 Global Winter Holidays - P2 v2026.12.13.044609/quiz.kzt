@@ -609,6 +609,17 @@
    "picture": null
   },
   {
+   "itemId": "slide-awh94f59a1f",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-059-S47.jpg"
+   },
+   "header": "",
+   "body": "",
+   "image": "slide-059-S47.jpg"
+  },
+  {
    "itemId": "q-awhf924ae8d",
    "hidden": false,
    "picture": {
@@ -1187,11 +1198,11 @@
    "type": "slide",
    "hidden": false,
    "picture": {
-    "image": "slide-088-R3.jpg"
+    "image": "slide-088-P2R3.jpg"
    },
    "header": "",
    "body": "",
-   "image": "slide-088-R3.jpg",
+   "image": "slide-088-P2R3.jpg",
    "slideSeconds": 15
   },
   {
@@ -1199,11 +1210,11 @@
    "type": "slide",
    "hidden": false,
    "picture": {
-    "image": "slide-089-R3p.jpg"
+    "image": "slide-088-P2R3p.jpg"
    },
    "header": "",
    "body": "",
-   "image": "slide-089-R3p.jpg",
+   "image": "slide-088-P2R3p.jpg",
    "slideSeconds": 5
   },
   {
@@ -1340,6 +1351,23 @@
    "header": "",
    "body": "",
    "image": "slide-105-P2S79.jpg"
+  },
+  {
+   "itemId": "podium-ee6fe36595",
+   "type": "podium",
+   "hidden": false,
+   "picture": null,
+   "scope": "all"
+  },
+  {
+   "itemId": "slide-a690345485",
+   "type": "slide",
+   "hidden": false,
+   "picture": null,
+   "header": "⭐ Bonus Questions ⭐",
+   "body": "",
+   "image": null,
+   "slideSeconds": 5
   },
   {
    "itemId": "q-awheeb7c9ec",
@@ -1733,6 +1761,13 @@
    "header": "",
    "body": "",
    "image": "slide-106-credits.jpg"
+  },
+  {
+   "itemId": "podium-9284b7972d",
+   "type": "podium",
+   "hidden": false,
+   "picture": null,
+   "scope": "since"
   }
  ]
 }
