@@ -1,0 +1,1764 @@
+{
+ "quizId": "lesson-gwh-g8-eerc-p1-winter-2026.12.14.025338",
+ "title": "Grade 8 - 2026-12 Global Winter Holidays - EERC P1 v2026.12.14.025338",
+ "description": "EERC Part 1: Christmas and Hanukkah (Taiwan → Vatican City → Israel → home), 11 core words; Shalom Sesame Chanukah video at 65 % at the end of Hanukkah; Final Score, then review questions (P1 core + review words), Final Score. Cut from v2026.12.11.011850 by eerc_p1p2.py.",
+ "author": "",
+ "tags": [
+  "grade 8",
+  "winter holidays",
+  "global understanding"
+ ],
+ "createdAt": "2026-12-14T02:53:39.000Z",
+ "updatedAt": "2026-12-14T02:53:39.000Z",
+ "sources": [],
+ "settings": {
+  "scoring": {
+   "mode": "countdown",
+   "basePoints": 1000,
+   "floor": 0.8,
+   "streakMultiplier": 25,
+   "perfectGameMultiplier": 0.15
+  },
+  "leaderboardEvery": 0,
+  "lobbyMusic": "silent-night"
+ },
+ "items": [
+  {
+   "itemId": "e1-001",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-001-S1.jpg"
+   },
+   "header": "",
+   "body": "",
+   "music": "jingle-bells",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-002",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-001b-PB.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10
+  },
+  {
+   "itemId": "e1-003",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-002-S2.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-004",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-003-S3.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-005",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-004-S4.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-006",
+   "hidden": false,
+   "picture": {
+    "image": "pic-holi.jpg"
+   },
+   "layout": "classic",
+   "prompt": "A holiday is a…",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "A holiday is a special day. 🎉",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awhc239b70c",
+     "text": "school day",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awh5e6ca8cf",
+     "text": "special day",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-awha6f3b3f9",
+     "text": "small dinner",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awh20da73b4",
+     "text": "big test",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e1-007",
+   "hidden": false,
+   "picture": {
+    "image": "pic-fireworks.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Christmas is a h______.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "Christmas is a holiday.",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "holiday"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-008",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-005-S5.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-009",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-006-S6.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-010",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-007-S7.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-011",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-008-S8.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-012",
+   "hidden": false,
+   "picture": {
+    "image": "pic-celebrate.jpg"
+   },
+   "layout": "classic",
+   "prompt": "When you celebrate, you do something special for an important day.",
+   "timeLimit": 10,
+   "pointMultiplier": 1,
+   "explanation": "Celebrate: do something special.",
+   "promptImage": null,
+   "type": "true-false",
+   "correctAnswer": true
+  },
+  {
+   "itemId": "e1-013",
+   "hidden": false,
+   "picture": {
+    "image": "pic-xmas-party.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Many families c________ Christmas on December 25.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "We celebrate Christmas.",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "celebrate"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-014",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-009-S9.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-010-E1S10.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e1-015"
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-011-E1S11.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e1-016"
+  },
+  {
+   "itemId": "e1-017",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-013-S12.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-018",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-016-S13.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-019",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-017-S14.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-020",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-018-S15.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-021",
+   "hidden": false,
+   "picture": {
+    "image": "pic-tree.jpg"
+   },
+   "layout": "classic",
+   "prompt": "A Christmas tree is a tradition.",
+   "timeLimit": 10,
+   "pointMultiplier": 1,
+   "explanation": "It has been done the same way for a very long time. It is a tradition.",
+   "promptImage": null,
+   "type": "true-false",
+   "correctAnswer": true
+  },
+  {
+   "itemId": "e1-022",
+   "hidden": false,
+   "picture": {
+    "image": "pic-tradition.jpg"
+   },
+   "layout": "classic",
+   "prompt": "It has been done the same way for a very long time. It is a t________.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "tradition"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-023",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-019-S16.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-024",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-020-S17.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-025",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-021-S18.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-026",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Which one is a feast?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "A feast is a very BIG dinner.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh7c362ba5",
+     "text": "",
+     "image": "ans-familymeal.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awhb9565282",
+     "text": "",
+     "image": "ans-hanukkiah.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awh6016167a",
+     "text": "",
+     "image": "ans-temple2.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awh99b75f30",
+     "text": "",
+     "image": "ans-xmas-card.jpg",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e1-027",
+   "hidden": false,
+   "picture": {
+    "image": "pic-feast.jpg"
+   },
+   "layout": "classic",
+   "prompt": "On Christmas, families eat a big f____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "feast"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-028",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-022-S19.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-029",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-022b-PM.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-023-E1S20.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e1-030"
+  },
+  {
+   "itemId": "e1-031",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-025-S21.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-032",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-026-S22.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-033",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-027-S23.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-034",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-028-S24.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-035",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Which one is a temple?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "People pray at a temple.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh8476592c",
+     "text": "",
+     "image": "ans-lamp.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awhccecca27",
+     "text": "",
+     "image": "ans-candle.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awh61bcaa2d",
+     "text": "",
+     "image": "ans-temple2.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awh3504ffca",
+     "text": "",
+     "image": "ans-familymeal.jpg",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e1-036",
+   "hidden": false,
+   "picture": {
+    "image": "pic-pray.jpg"
+   },
+   "layout": "classic",
+   "prompt": "What do we call a building where people pray? T_____",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "temple"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-037",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-029-S25.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-038",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-030-S26.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-039",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-031-S27.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-040",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-032-S27a.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-041",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-033-S27b.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-042",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-034-S27c.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-043",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-035-S27d.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-044",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-036-S27e.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-045",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-037-S27f.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-046",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-038-S28.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-047",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-039-S29.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-048",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-040-S30.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-049",
+   "hidden": false,
+   "picture": {
+    "image": "pic-broken-toy.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Destroyed means…",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh0104fe1c",
+     "text": "very new",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awh8e1d87c2",
+     "text": "very clean",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awh01665adc",
+     "text": "very big",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awhfe8a9668",
+     "text": "very broken",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "e1-050",
+   "hidden": false,
+   "picture": {
+    "image": "pic-destroyed-2.jpg"
+   },
+   "layout": "classic",
+   "prompt": "The building in this picture is d________.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "It is very broken. It is destroyed.",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "destroyed"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-051",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-041-S31.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-052",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-042-S32.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-053",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-043-S33.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-054",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-044-S34.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-055",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-045-S35.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-056",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-046-S36.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-057",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lamp-dark.jpg"
+   },
+   "layout": "classic",
+   "prompt": "A lamp gives off light in the dark.",
+   "timeLimit": 10,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "true-false",
+   "correctAnswer": true
+  },
+  {
+   "itemId": "e1-058",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lamp-dark.jpg"
+   },
+   "layout": "classic",
+   "prompt": "It is dark. Please turn on the l___.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "lamp"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-059",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-047-S37.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-060",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-048-S38.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-061",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-049-S39.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-062",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-050-S40.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-063",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-051-S41.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-064",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-052-S42.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-065",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-053-S43.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-066",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Which one is a candle?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "They all give off light. Only one is a candle!",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh5ecf1fee",
+     "text": "",
+     "image": "ans-gelt.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awhac0493a2",
+     "text": "",
+     "image": "ans-candle.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awhc5826a1f",
+     "text": "",
+     "image": "ans-lamp.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awhe09631bc",
+     "text": "",
+     "image": "ans-lanterns.jpg",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e1-067",
+   "hidden": false,
+   "picture": {
+    "image": "pic-bday-cake.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Please light the c_____ on the cake.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "candle"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-068",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-054-S44.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-069",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-055-S45.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-070",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-056-S46.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-071",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lanterns.jpg"
+   },
+   "layout": "classic",
+   "prompt": "A festival is a big…",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh4b4dc93a",
+     "text": "toy",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awh32c0aac5",
+     "text": "building",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awhef34d10a",
+     "text": "celebration",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-awhbca95067",
+     "text": "test",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e1-072",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lanterns.jpg"
+   },
+   "layout": "classic",
+   "prompt": "In Taiwan, we have the Lantern F_______.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "festival"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-073",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-059-S47.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-074",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-060-S48.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-075",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-061-S49.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-076",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-062-S50.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-077",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Which one is a top?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "A top turns and turns.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh46e62235",
+     "text": "",
+     "image": "ans-lanterns.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awhdbace8a7",
+     "text": "",
+     "image": "ans-gelt.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awhe884e472",
+     "text": "",
+     "image": "ans-top.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awh4561c630",
+     "text": "",
+     "image": "ans-candle.jpg",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e1-078",
+   "hidden": false,
+   "picture": {
+    "image": "pic-dreidel.jpg"
+   },
+   "layout": "classic",
+   "prompt": "A dreidel is a kind of t__.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "top"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-079",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-063-S51.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-080",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-064-S52.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e1-081",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-065-S53.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e1-082",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-066-S54.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-083",
+   "hidden": false,
+   "picture": {
+    "image": "pic-gelt.jpg"
+   },
+   "layout": "classic",
+   "prompt": "You can buy things at 7-Eleven with chocolate coins.",
+   "timeLimit": 10,
+   "pointMultiplier": 1,
+   "explanation": "They are chocolate. You eat them!",
+   "promptImage": null,
+   "type": "true-false",
+   "correctAnswer": false
+  },
+  {
+   "itemId": "e1-084",
+   "hidden": false,
+   "picture": {
+    "image": "pic-gelt.jpg"
+   },
+   "layout": "classic",
+   "prompt": "In the dreidel game, children win chocolate c____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "coins"
+   ],
+   "alternativeAnswers": [
+    "coin"
+   ],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-085",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-067-S55.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-086",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-068-S56.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-087",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-069-S56b.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-088",
+   "type": "video",
+   "hidden": false,
+   "header": "",
+   "video": {
+    "youtube": "sQft5EdHzkk",
+    "speed": 0.65
+   }
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-102-E1S77.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e1-089"
+  },
+  {
+   "itemId": "e1-090",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-069b-PE.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10
+  },
+  {
+   "itemId": "e1-091",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-069d-S77a.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-092",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-104-S78.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e1-093",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-105-S79.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "type": "podium",
+   "hidden": false,
+   "picture": null,
+   "scope": "all",
+   "itemId": "e1-094"
+  },
+  {
+   "itemId": "e1-095",
+   "type": "slide",
+   "hidden": false,
+   "header": "⭐ Review Questions ⭐",
+   "body": "",
+   "slideSeconds": 5,
+   "picture": null
+  },
+  {
+   "itemId": "e1-096",
+   "hidden": false,
+   "picture": {
+    "image": "pic-pray.jpg"
+   },
+   "layout": "classic",
+   "prompt": "People pray in a t_____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "temple"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-097",
+   "hidden": false,
+   "picture": {
+    "image": "pic-hanukkah-families.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Hanukkah: Jewish people c________ for eight nights.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "promptImage": "pic-hanukkah-families.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "celebrate"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-098",
+   "hidden": false,
+   "picture": {
+    "image": "pic-top-taiwan.jpg"
+   },
+   "layout": "classic",
+   "prompt": "A dreidel is a kind of t__.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "top"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-099",
+   "hidden": false,
+   "picture": {
+    "image": "pic-destroyed-3.jpg"
+   },
+   "layout": "classic",
+   "prompt": "The building in this picture is d________.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "It is very broken. It is destroyed.",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "destroyed"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-100",
+   "hidden": false,
+   "picture": {
+    "image": "pic-bday-cake.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Light the c_____. It gives off light.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "candle"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-101",
+   "hidden": false,
+   "picture": {
+    "image": "pic-fireworks.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Lunar New Year is a h______. There is no school!",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "promptImage": "pic-fireworks.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "holiday"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-102",
+   "hidden": false,
+   "picture": {
+    "image": "pic-feast.jpg"
+   },
+   "layout": "classic",
+   "prompt": "A very big dinner is a f____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "feast"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-103",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lanterns.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Hanukkah is the F_______ of Lights.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "festival"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-104",
+   "hidden": false,
+   "picture": {
+    "image": "pic-xmas-card.jpg"
+   },
+   "layout": "classic",
+   "prompt": "It has been done the same way for a very long time. It is a t________.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "tradition"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-105",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lamp-dark.jpg"
+   },
+   "layout": "classic",
+   "prompt": "An old l___ needs oil.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "lamp"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-106",
+   "hidden": false,
+   "picture": {
+    "image": "pic-coins-both.jpg"
+   },
+   "layout": "classic",
+   "prompt": "In the dreidel game, children win chocolate c____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "coins"
+   ],
+   "alternativeAnswers": [
+    "coin"
+   ],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-107",
+   "hidden": false,
+   "picture": {
+    "image": "pic-pray.jpg"
+   },
+   "layout": "classic",
+   "prompt": "People p___ at a temple.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "promptImage": "pic-pray.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "pray"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-108",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lamp-dark.jpg"
+   },
+   "layout": "classic",
+   "prompt": "It is d___. Please turn on the lamp.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "promptImage": "pic-lamp-dark.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "dark"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-109",
+   "hidden": false,
+   "picture": {
+    "image": "pic-bday-cake.jpg"
+   },
+   "layout": "classic",
+   "prompt": "When you light a candle, it gives off l____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "promptImage": "pic-bday-cake.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "light"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e1-110",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lanterns.jpg"
+   },
+   "layout": "classic",
+   "prompt": "A lantern is a kind of lamp.",
+   "timeLimit": 10,
+   "pointMultiplier": 1,
+   "explanation": "Yes! A lantern is a lamp you can carry. 🏮",
+   "promptImage": "pic-lanterns.jpg",
+   "type": "true-false",
+   "correctAnswer": true
+  },
+  {
+   "itemId": "e1-111",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Which one is a lamp?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "A lamp can be old or new. A candle is wax.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh47f4cbd8",
+     "text": "",
+     "image": "ans-lanterns.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awh2e6d9453",
+     "text": "",
+     "image": "ans-candle.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awhf7e8c6f6",
+     "text": "",
+     "image": "ans-gelt.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awh2ca8c9e6",
+     "text": "",
+     "image": "ans-desk-lamp.jpg",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "e1-112",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Which ones give off light? Pick all!",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "The coins are shiny, but they do not give off light.",
+   "promptImage": null,
+   "type": "multi-select",
+   "answers": [
+    {
+     "answerId": "a-awhe811dbf3",
+     "text": "",
+     "image": "ans-lamp.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awh1dc8ac69",
+     "text": "",
+     "image": "ans-candle.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awh01468739",
+     "text": "",
+     "image": "ans-taipei101.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awhdf9aac25",
+     "text": "",
+     "image": "ans-gelt.jpg",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e1-113",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-106-credits.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "type": "podium",
+   "hidden": false,
+   "picture": null,
+   "scope": "since",
+   "itemId": "e1-114"
+  }
+ ]
+}

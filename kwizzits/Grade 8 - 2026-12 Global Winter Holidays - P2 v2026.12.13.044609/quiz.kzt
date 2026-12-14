@@ -501,7 +501,9 @@
    "acceptedAnswers": [
     "candle"
    ],
-   "alternativeAnswers": [],
+   "alternativeAnswers": [
+    "candles"
+   ],
    "halfAnswers": [],
    "caseSensitive": false
   },
@@ -596,6 +598,17 @@
    "alternativeAnswers": [],
    "halfAnswers": [],
    "caseSensitive": false
+  },
+  {
+   "itemId": "look-video-p271168592",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "pic-yt-sQft5EdHzkk.jpg"
+   },
+   "header": "Look at the big screen! 👀",
+   "body": "A video is coming up.",
+   "slideSeconds": 5
   },
   {
    "itemId": "video-p271168592",
@@ -702,7 +715,7 @@
    "prompt": "Which one is a top?",
    "timeLimit": 15,
    "pointMultiplier": 1,
-   "explanation": "A top turns and turns.",
+   "explanation": "A top turns and turns. It spins.",
    "promptImage": null,
    "type": "multiple-choice",
    "answers": [
@@ -1240,6 +1253,17 @@
    "image": "slide-091-S72b.jpg"
   },
   {
+   "itemId": "look-video-p2kwanzaa131",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "pic-yt-v_v5cpyWhNg.jpg"
+   },
+   "header": "Look at the big screen! 👀",
+   "body": "A video is coming up.",
+   "slideSeconds": 5
+  },
+  {
    "itemId": "video-p2kwanzaa131",
    "type": "video",
    "hidden": false,
@@ -1485,7 +1509,9 @@
    "acceptedAnswers": [
     "candle"
    ],
-   "alternativeAnswers": [],
+   "alternativeAnswers": [
+    "candles"
+   ],
    "halfAnswers": [],
    "caseSensitive": false
   },
@@ -1730,6 +1756,17 @@
    ]
   },
   {
+   "itemId": "look-video-p2cbckwanzaa",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "pic-yt-0NVUAzN86Y4.jpg"
+   },
+   "header": "Look at the big screen! 👀",
+   "body": "A video is coming up.",
+   "slideSeconds": 5
+  },
+  {
    "itemId": "video-p2cbckwanzaa",
    "type": "video",
    "hidden": false,
@@ -1739,6 +1776,17 @@
     "captions": true
    },
    "picture": null
+  },
+  {
+   "itemId": "look-video-p2sesamekwanzaa",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "pic-yt-0kV-6qVp98Q.jpg"
+   },
+   "header": "Look at the big screen! 👀",
+   "body": "A video is coming up.",
+   "slideSeconds": 5
   },
   {
    "itemId": "video-p2sesamekwanzaa",

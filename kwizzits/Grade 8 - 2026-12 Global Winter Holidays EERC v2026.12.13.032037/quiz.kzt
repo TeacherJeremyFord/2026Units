@@ -849,7 +849,9 @@
    "acceptedAnswers": [
     "candle"
    ],
-   "alternativeAnswers": [],
+   "alternativeAnswers": [
+    "candles"
+   ],
    "halfAnswers": [],
    "caseSensitive": false
   },
@@ -1062,7 +1064,7 @@
    "prompt": "Which one is a top?",
    "timeLimit": 15,
    "pointMultiplier": 1,
-   "explanation": "A top turns and turns.",
+   "explanation": "A top turns and turns. It spins.",
    "promptImage": null,
    "type": "multiple-choice",
    "answers": [
@@ -1351,6 +1353,17 @@
    "body": ""
   },
   {
+   "itemId": "look-video-eerca25991c2",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "pic-yt-sQft5EdHzkk.jpg"
+   },
+   "header": "Look at the big screen! 👀",
+   "body": "A video is coming up.",
+   "slideSeconds": 5
+  },
+  {
    "itemId": "video-eerca25991c2",
    "type": "video",
    "hidden": false,
@@ -1483,7 +1496,9 @@
    "acceptedAnswers": [
     "candle"
    ],
-   "alternativeAnswers": [],
+   "alternativeAnswers": [
+    "candles"
+   ],
    "halfAnswers": [],
    "caseSensitive": false
   },
