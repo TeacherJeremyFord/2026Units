@@ -1,0 +1,1424 @@
+{
+ "quizId": "lesson-gwh-g8-eerc-p2-winter-2026.12.14.072224",
+ "title": "Grade 8 - 2026-12 Global Winter Holidays - EERC P2 v2026.12.14.072224",
+ "description": "EERC Part 2: warm-up on P1's 11 core words and two Lunar New Year videos, then Kwanzaa (Los Angeles; ancestors, unity, cooperation; \"H is for Holiday\" and Sesame Street \"Kwanzaa\") and New Year's Eve in Kiribati, home; Final Score, then review questions (all 14 core words), Final Score. Cut from v2026.12.11.011850 by eerc_p1p2.py. v2026.12.14.060647: review adds \"You can buy chocolate coins from 7-Eleven.\" (True) after the chocolate coins question. v2026.12.14.063452: Chinese names in parentheses after the Taiwanese holidays in the questions. v2026.12.14.071257: a Lunar New Year lead-in slide before the first video; the second Lunar New Year video (Twinkl W5-xe-fAHws) cut. v2026.12.14.072224: feast recall pair (R4/R4p) redrawn with the colour Thanksgiving table; new top photo on \"Which one is a top?\".",
+ "author": "",
+ "tags": [
+  "grade 8",
+  "winter holidays",
+  "global understanding"
+ ],
+ "createdAt": "2026-12-14T02:59:23.000Z",
+ "updatedAt": "2026-12-14T07:22:24.000Z",
+ "sources": [],
+ "settings": {
+  "scoring": {
+   "mode": "countdown",
+   "basePoints": 1000,
+   "floor": 0.8,
+   "streakMultiplier": 25,
+   "perfectGameMultiplier": 0.15
+  },
+  "leaderboardEvery": 0,
+  "lobbyMusic": "silent-night"
+ },
+ "items": [
+  {
+   "itemId": "e2-001",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-001-S1.jpg"
+   },
+   "header": "",
+   "body": "",
+   "music": "jingle-bells",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-002",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-009-S9.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-003",
+   "type": "slide",
+   "hidden": false,
+   "header": "⭐ Part 1 words ⭐",
+   "body": "",
+   "slideSeconds": 5,
+   "picture": null
+  },
+  {
+   "itemId": "e2-004",
+   "hidden": false,
+   "picture": {
+    "image": "pic-holiday.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Tomb Sweeping Day (清明節) is a h______. There is no school!",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "Tomb Sweeping Day is a holiday.",
+   "promptImage": "pic-holiday.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "holiday"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-005",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lanterns.jpg"
+   },
+   "layout": "classic",
+   "prompt": "We c________ the Lantern Festival (元宵節) at night.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "We celebrate the Lantern Festival.",
+   "promptImage": "pic-lanterns.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "celebrate"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-006",
+   "hidden": false,
+   "picture": {
+    "image": "pic-tradition.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Making dumplings for Lunar New Year (農曆新年) is a tradition.",
+   "timeLimit": 10,
+   "pointMultiplier": 1,
+   "explanation": "Yes! Families have done it for a very long time.",
+   "promptImage": "pic-tradition.jpg",
+   "type": "true-false",
+   "correctAnswer": true
+  },
+  {
+   "itemId": "e2-007",
+   "hidden": false,
+   "picture": {
+    "image": "pic-nye-dinner.jpg"
+   },
+   "layout": "classic",
+   "prompt": "On Lunar New Year's Eve (除夕), families eat a…",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "A feast is a very big dinner.",
+   "promptImage": "pic-nye-dinner.jpg",
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-p2rev071",
+     "text": "small snack",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-p2rev072",
+     "text": "cold lunch box",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-p2rev073",
+     "text": "piece of candy",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-p2rev070",
+     "text": "big feast",
+     "image": null,
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "e2-008",
+   "hidden": false,
+   "picture": {
+    "image": "pic-mazu.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Many people visit Mazu's t_____ on holidays.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "Mazu is in a temple.",
+   "promptImage": "pic-mazu.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "temple"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-009",
+   "hidden": false,
+   "picture": {
+    "image": "pic-destroyed-2.jpg"
+   },
+   "layout": "classic",
+   "prompt": "In 1999, a big earthquake hit Taiwan. Many buildings were…",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Destroyed means very broken.",
+   "promptImage": "pic-destroyed-2.jpg",
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-p2rev111",
+     "text": "new",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-p2rev112",
+     "text": "clean",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-p2rev110",
+     "text": "destroyed",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-p2rev113",
+     "text": "happy",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e2-010",
+   "hidden": false,
+   "picture": {
+    "image": "pic-desk-lamp.jpg"
+   },
+   "layout": "classic",
+   "prompt": "I study at night. I turn on my l___.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "A lamp gives off light.",
+   "promptImage": "pic-desk-lamp.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "lamp"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-011",
+   "hidden": false,
+   "picture": {
+    "image": "pic-bday-cake.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Light the c_____. It gives off light.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "candle"
+   ],
+   "alternativeAnswers": [
+    "candles"
+   ],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-012",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lanterns.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Hanukkah is the F_______ of Lights.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "festival"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-013",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Which one is a top?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "A top turns and turns. It spins.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh46e62235",
+     "text": "",
+     "image": "ans-kinara.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awhdbace8a7",
+     "text": "",
+     "image": "ans-gelt.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awhe884e472",
+     "text": "",
+     "image": "ans-top.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awh4561c630",
+     "text": "",
+     "image": "ans-candle.jpg",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e2-014",
+   "hidden": false,
+   "picture": {
+    "image": "pic-gelt.jpg"
+   },
+   "layout": "classic",
+   "prompt": "You can buy things at 7-Eleven with chocolate coins.",
+   "timeLimit": 10,
+   "pointMultiplier": 1,
+   "explanation": "They are chocolate. You eat them!",
+   "promptImage": null,
+   "type": "true-false",
+   "correctAnswer": false
+  },
+  {
+   "itemId": "e2-014b",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "pic-nye-dinner.jpg"
+   },
+   "header": "🧧 Lunar New Year (農曆新年)",
+   "body": "It is coming soon! It is a holiday in Taiwan and in many other countries. How do families celebrate it? Let's watch!",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "look-e2-015",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "pic-yt-Mm9LJC_5g2o.jpg"
+   },
+   "header": "Look at the big screen! 👀",
+   "body": "A video is coming up.",
+   "slideSeconds": 5
+  },
+  {
+   "type": "video",
+   "hidden": false,
+   "header": "",
+   "video": {
+    "youtube": "Mm9LJC_5g2o",
+    "captions": true
+   },
+   "picture": null,
+   "itemId": "e2-015"
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-010-E2S10.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e2-017"
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-070-E2S57.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e2-018"
+  },
+  {
+   "itemId": "e2-019",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-071-S58.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "look-e2-020",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "pic-yt-v_v5cpyWhNg.jpg"
+   },
+   "header": "Look at the big screen! 👀",
+   "body": "A video is coming up.",
+   "slideSeconds": 5
+  },
+  {
+   "itemId": "e2-020",
+   "type": "video",
+   "hidden": false,
+   "header": "",
+   "video": {
+    "youtube": "v_v5cpyWhNg",
+    "captions": true
+   },
+   "picture": null
+  },
+  {
+   "itemId": "e2-021",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-072-S59.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e2-022",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-073-S60.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e2-023",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-074-S61.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-024",
+   "hidden": false,
+   "picture": {
+    "image": "pic-ancestors.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Our ancestors are our family…",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh882e1edc",
+     "text": "next door",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awhd3044743",
+     "text": "from long ago",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-awh0d28fdd8",
+     "text": "from school",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awh7513b69f",
+     "text": "in the future",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e2-025",
+   "hidden": false,
+   "picture": {
+    "image": "pic-family-tree.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Our family from long ago are our a________.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "ancestors"
+   ],
+   "alternativeAnswers": [
+    "ancestor"
+   ],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-026",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-075-S62.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-027",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-076-S63.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-077-E2S63b.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e2-028"
+  },
+  {
+   "itemId": "e2-029",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-078-R2.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 15
+  },
+  {
+   "itemId": "e2-030",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-079-R2p.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 5
+  },
+  {
+   "itemId": "e2-031",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-080-S64.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-032",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-081-S65.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-033",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-082-S66.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e2-034",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-083-S67.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e2-035",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-084-S68.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-036",
+   "hidden": false,
+   "picture": {
+    "image": "pic-unity.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Unity means we are together, as one.",
+   "timeLimit": 10,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "true-false",
+   "correctAnswer": true
+  },
+  {
+   "itemId": "e2-037",
+   "hidden": false,
+   "picture": {
+    "image": "pic-arm-in-arm.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Day 1 of Kwanzaa is Umoja. Umoja means u____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "unity"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-038",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-085-S69.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 6
+  },
+  {
+   "itemId": "e2-039",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-086-S70.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 4
+  },
+  {
+   "itemId": "e2-040",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-087-S71.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-041",
+   "hidden": false,
+   "picture": {
+    "image": "pic-cooperation.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Cooperation means we…",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "Cooperation: we work TOGETHER.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh3f769b03",
+     "text": "sleep",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awhab90723b",
+     "text": "work together",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-awhaea98cfa",
+     "text": "work alone",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awheaacf938",
+     "text": "fight",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e2-042",
+   "hidden": false,
+   "picture": {
+    "image": "pic-teamwork.jpg"
+   },
+   "layout": "classic",
+   "prompt": "We work together. That is c__________.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "cooperation"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-043",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-088-R3.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 15
+  },
+  {
+   "itemId": "e2-044",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-089-R3p.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 5
+  },
+  {
+   "itemId": "e2-045",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-090-S72.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-046",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-091-S72b.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "look-e2-047",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "pic-yt-0kV-6qVp98Q.jpg"
+   },
+   "header": "Look at the big screen! 👀",
+   "body": "A video is coming up.",
+   "slideSeconds": 5
+  },
+  {
+   "itemId": "e2-047",
+   "type": "video",
+   "hidden": false,
+   "header": "",
+   "video": {
+    "youtube": "0kV-6qVp98Q",
+    "captions": true
+   },
+   "picture": null
+  },
+  {
+   "itemId": "e2-048",
+   "type": "leaderboard",
+   "hidden": false,
+   "picture": null,
+   "topN": 5
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-092-E2S73.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e2-049"
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-093-E2S73b.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e2-050"
+  },
+  {
+   "itemId": "e2-051",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-094-S74.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-052",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-095-R4.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 15
+  },
+  {
+   "itemId": "e2-053",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-096-R4p.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 5
+  },
+  {
+   "itemId": "e2-054",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-097-S74b.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-055",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-098-R5.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 15
+  },
+  {
+   "itemId": "e2-056",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-099-R5p.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 5
+  },
+  {
+   "itemId": "e2-057",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-100-S75.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-058",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-101-S76.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-102-E2S77.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e2-059"
+  },
+  {
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-103-E2S77b.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 10,
+   "itemId": "e2-060"
+  },
+  {
+   "itemId": "e2-061",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "What do Hanukkah and Kwanzaa both have?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awhf37c0d1a",
+     "text": "a dreidel",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awhc36c88e0",
+     "text": "candles",
+     "image": null,
+     "correct": true
+    },
+    {
+     "answerId": "a-awha126e18a",
+     "text": "fireworks",
+     "image": null,
+     "correct": false
+    },
+    {
+     "answerId": "a-awh45642a29",
+     "text": "a Christmas tree",
+     "image": null,
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e2-062",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-104-S78.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "itemId": "e2-063",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-105-S79.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "type": "podium",
+   "hidden": false,
+   "picture": null,
+   "scope": "all",
+   "itemId": "e2-064"
+  },
+  {
+   "itemId": "e2-065",
+   "type": "slide",
+   "hidden": false,
+   "header": "⭐ Review Questions ⭐",
+   "body": "",
+   "slideSeconds": 5,
+   "picture": null
+  },
+  {
+   "itemId": "e2-066",
+   "hidden": false,
+   "picture": {
+    "image": "pic-pray.jpg"
+   },
+   "layout": "classic",
+   "prompt": "People pray in a t_____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "temple"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-067",
+   "hidden": false,
+   "picture": {
+    "image": "pic-hanukkah-families.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Hanukkah: Jewish people c________ for eight nights.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "promptImage": "pic-hanukkah-families.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "celebrate"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-068",
+   "hidden": false,
+   "picture": {
+    "image": "pic-top-taiwan.jpg"
+   },
+   "layout": "classic",
+   "prompt": "A dreidel is a kind of t__.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "top"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-069",
+   "hidden": false,
+   "picture": {
+    "image": "pic-teamwork.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Many hands, one job. That is c__________.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "cooperation"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-070",
+   "hidden": false,
+   "picture": {
+    "image": "pic-destroyed-3.jpg"
+   },
+   "layout": "classic",
+   "prompt": "The building in this picture is d________.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "It is very broken. It is destroyed.",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "destroyed"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-071",
+   "hidden": false,
+   "picture": {
+    "image": "pic-bday-cake.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Light the c_____. It gives off light.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "candle"
+   ],
+   "alternativeAnswers": [
+    "candles"
+   ],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-072",
+   "hidden": false,
+   "picture": {
+    "image": "pic-family-tree.jpg"
+   },
+   "layout": "classic",
+   "prompt": "In Taiwan, we pray to our a________.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "ancestors"
+   ],
+   "alternativeAnswers": [
+    "ancestor"
+   ],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-073",
+   "hidden": false,
+   "picture": {
+    "image": "pic-feast.jpg"
+   },
+   "layout": "classic",
+   "prompt": "A very big dinner is a f____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "feast"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-074",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lanterns.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Hanukkah is the F_______ of Lights.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "festival"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-075",
+   "hidden": false,
+   "picture": {
+    "image": "pic-xmas-card.jpg"
+   },
+   "layout": "classic",
+   "prompt": "It has been done the same way for a very long time. It is a t________.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "tradition"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-076",
+   "hidden": false,
+   "picture": {
+    "image": "pic-lamp-dark.jpg"
+   },
+   "layout": "classic",
+   "prompt": "An old l___ needs oil.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "lamp"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-077",
+   "hidden": false,
+   "picture": {
+    "image": "pic-arm-in-arm.jpg"
+   },
+   "layout": "classic",
+   "prompt": "We are one. That is u____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "unity"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-078",
+   "hidden": false,
+   "picture": {
+    "image": "pic-kwanzaa-family.jpg"
+   },
+   "layout": "classic",
+   "prompt": "Kwanzaa is a h______.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "promptImage": "pic-kwanzaa-family.jpg",
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "holiday"
+   ],
+   "alternativeAnswers": [],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-079",
+   "hidden": false,
+   "picture": {
+    "image": "pic-coins-both.jpg"
+   },
+   "layout": "classic",
+   "prompt": "In the dreidel game, children win chocolate c____.",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "",
+   "promptImage": null,
+   "type": "short-answer",
+   "acceptedAnswers": [
+    "coins"
+   ],
+   "alternativeAnswers": [
+    "coin"
+   ],
+   "halfAnswers": [],
+   "caseSensitive": false
+  },
+  {
+   "itemId": "e2-079b",
+   "hidden": false,
+   "picture": {
+    "image": "pic-gelt.jpg"
+   },
+   "layout": "classic",
+   "prompt": "You can buy chocolate coins from 7-Eleven.",
+   "timeLimit": 10,
+   "pointMultiplier": 1,
+   "explanation": "Yes! 7-Eleven sells them. Then you eat them!",
+   "promptImage": null,
+   "type": "true-false",
+   "correctAnswer": true
+  },
+  {
+   "itemId": "e2-080",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Which one is a lamp?",
+   "timeLimit": 15,
+   "pointMultiplier": 1,
+   "explanation": "A lamp can be old or new. A candle is wax.",
+   "promptImage": null,
+   "type": "multiple-choice",
+   "answers": [
+    {
+     "answerId": "a-awh47f4cbd8",
+     "text": "",
+     "image": "ans-kinara.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awh2e6d9453",
+     "text": "",
+     "image": "ans-candle.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awhf7e8c6f6",
+     "text": "",
+     "image": "ans-gelt.jpg",
+     "correct": false
+    },
+    {
+     "answerId": "a-awh2ca8c9e6",
+     "text": "",
+     "image": "ans-desk-lamp.jpg",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "itemId": "e2-081",
+   "hidden": false,
+   "picture": null,
+   "layout": "classic",
+   "prompt": "Which ones give off light? Pick all!",
+   "timeLimit": 20,
+   "pointMultiplier": 1,
+   "explanation": "The coins are shiny, but they do not give off light.",
+   "promptImage": null,
+   "type": "multi-select",
+   "answers": [
+    {
+     "answerId": "a-awhe811dbf3",
+     "text": "",
+     "image": "ans-lamp.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awh1dc8ac69",
+     "text": "",
+     "image": "ans-candle.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awh01468739",
+     "text": "",
+     "image": "ans-taipei101.jpg",
+     "correct": true
+    },
+    {
+     "answerId": "a-awhdf9aac25",
+     "text": "",
+     "image": "ans-gelt.jpg",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "e2-082",
+   "type": "slide",
+   "hidden": false,
+   "picture": {
+    "image": "slide-106-credits.jpg"
+   },
+   "header": "",
+   "body": "",
+   "slideSeconds": 20
+  },
+  {
+   "type": "podium",
+   "hidden": false,
+   "picture": null,
+   "scope": "since",
+   "itemId": "e2-083"
+  }
+ ]
+}
