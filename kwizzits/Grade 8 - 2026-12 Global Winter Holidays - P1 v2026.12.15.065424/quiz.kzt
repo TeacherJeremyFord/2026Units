@@ -1,7 +1,7 @@
 {
- "quizId": "lesson-gwh-g8-p1-winter-2026.12.15.013119",
- "title": "Grade 8 - 2026-12 Global Winter Holidays - P1 v2026.12.15.013119",
- "description": "Part 1: Christmas and Hanukkah (Taiwan → Vatican City → Israel → home), 11 core words; Shalom Sesame Chanukah video at 65 % at the end of Hanukkah; Final Score, then review questions (P1 core + review words), Final Score. Cut from v2026.12.11.011850 by eerc_p1p2.py. v2026.12.14.063452: Chinese names in parentheses after the Taiwanese holidays in the questions. v2026.12.14.075625: \"light\" also right (alternative) on the typed \"turn on the l___\" lamp question. v2026.12.15.012102: copy of Grade 8 - 2026-12 Global Winter Holidays - EERC P1 v2026.12.14.075625 with EERC dropped from the name. v2026.12.15.012328: coins taken out (the coin word slides, \"These are chocolate coins\" and every question about coins); the chocolate coins stay only as a wrong picture answer. v2026.12.15.013119: Vatican City → Israel map redrawn so the dotted line and plane show over the Israel label, clear of the name.",
+ "quizId": "lesson-gwh-g8-p1-winter-2026.12.15.065424",
+ "title": "Grade 8 - 2026-12 Global Winter Holidays - P1 v2026.12.15.065424",
+ "description": "Part 1: Christmas and Hanukkah (Taiwan → Vatican City → Israel → home), 11 core words; Shalom Sesame Chanukah video at 65 % at the end of Hanukkah; Final Score, then review questions (P1 core + review words), Final Score. Cut from v2026.12.11.011850 by eerc_p1p2.py. v2026.12.14.063452: Chinese names in parentheses after the Taiwanese holidays in the questions. v2026.12.14.075625: \"light\" also right (alternative) on the typed \"turn on the l___\" lamp question. v2026.12.15.012102: copy of Grade 8 - 2026-12 Global Winter Holidays - EERC P1 v2026.12.14.075625 with EERC dropped from the name. v2026.12.15.012328: coins taken out (the coin word slides, \"These are chocolate coins\" and every question about coins); the chocolate coins stay only as a wrong picture answer. v2026.12.15.013119: Vatican City → Israel map redrawn so the dotted line and plane show over the Israel label, clear of the name. v2026.12.15.065424: scoreboards wait for Next (settings.boardAuto off).",
  "author": "",
  "tags": [
   "grade 8",
@@ -20,7 +20,8 @@
    "perfectGameMultiplier": 0.15
   },
   "leaderboardEvery": 0,
-  "lobbyMusic": "silent-night"
+  "lobbyMusic": "silent-night",
+  "boardAuto": false
  },
  "items": [
   {
