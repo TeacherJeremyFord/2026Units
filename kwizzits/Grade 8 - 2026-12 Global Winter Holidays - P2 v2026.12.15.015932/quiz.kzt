@@ -374,7 +374,8 @@
    "header": "",
    "video": {
     "youtube": "v_v5cpyWhNg",
-    "captions": true
+    "captions": true,
+    "vtt": "captions-v_v5cpyWhNg.vtt"
    },
    "picture": null
   },
@@ -773,7 +774,8 @@
    "header": "",
    "video": {
     "youtube": "0kV-6qVp98Q",
-    "captions": true
+    "captions": true,
+    "vtt": "captions-0kV-6qVp98Q.vtt"
    },
    "picture": null
   },
@@ -922,7 +924,8 @@
    "header": "",
    "video": {
     "youtube": "Mm9LJC_5g2o",
-    "captions": true
+    "captions": true,
+    "vtt": "captions-Mm9LJC_5g2o.vtt"
    },
    "picture": null,
    "itemId": "e2-015"

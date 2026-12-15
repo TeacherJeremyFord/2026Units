@@ -1,0 +1,3 @@
+# Video captions (other people's words): kept on the teacher's machine and in the private Render repo, never in this public one.
+*.vtt
+*.srt
