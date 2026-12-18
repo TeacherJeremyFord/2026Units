@@ -838,7 +838,7 @@
     "image": "pic-lamp-dark.jpg"
    },
    "layout": "classic",
-   "prompt": "It is dark. Please turn on the l___.",
+   "prompt": "It is dark. Please turn on the L___.",
    "timeLimit": 20,
    "pointMultiplier": 1,
    "explanation": "",
@@ -1468,7 +1468,7 @@
     "image": "pic-lanterns.jpg"
    },
    "layout": "classic",
-   "prompt": "Hanukkah is the F_______ of Lights.",
+   "prompt": "Hanukkah is a f_______ of lights.",
    "timeLimit": 20,
    "pointMultiplier": 1,
    "explanation": "",

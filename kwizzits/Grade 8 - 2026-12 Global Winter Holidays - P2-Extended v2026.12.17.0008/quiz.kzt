@@ -292,7 +292,7 @@
         "image": "pic-lanterns.jpg"
       },
       "layout": "classic",
-      "prompt": "Hanukkah is the F_______ of Lights.",
+      "prompt": "Hanukkah is a f_______ of lights.",
       "timeLimit": 20,
       "pointMultiplier": 1,
       "explanation": "",
@@ -1320,7 +1320,7 @@
         "image": "pic-lanterns.jpg"
       },
       "layout": "classic",
-      "prompt": "Hanukkah is the F_______ of Lights.",
+      "prompt": "Hanukkah is a f_______ of lights.",
       "timeLimit": 20,
       "pointMultiplier": 2,
       "explanation": "",
