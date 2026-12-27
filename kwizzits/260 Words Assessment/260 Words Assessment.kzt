@@ -1,0 +1,8909 @@
+{
+ "quizId": "assessment-260-words",
+ "title": "260 Words Assessment v2026.12.26.2100",
+ "displayName": "260 Words",
+ "description": "One question per word of the 260 Words for Elementary School list (1-260, A-Z left out), in order, scored by section. Runs as Lecture, Game or Quiz; made for Quiz mode (each student at their own pace, carried on from the log next class).",
+ "author": "Kwizzit",
+ "tags": [
+  "assessment",
+  "260 words",
+  "elementary"
+ ],
+ "createdAt": "2026-12-26T21:00:00+08:00",
+ "updatedAt": "2026-12-26T21:00:00+08:00",
+ "sources": [],
+ "settings": {
+  "scoring": {
+   "mode": "countdown",
+   "basePoints": 1000,
+   "floor": 0.8,
+   "streakMultiplier": 25,
+   "perfectGameMultiplier": 0.15
+  }
+ },
+ "items": [
+  {
+   "itemId": "w001",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Family",
+   "word": 1,
+   "prompt": "Who is it?",
+   "answers": [
+    {
+     "answerId": "w001-0",
+     "text": "grandfather",
+     "correct": true
+    },
+    {
+     "answerId": "w001-1",
+     "text": "father",
+     "correct": false
+    },
+    {
+     "answerId": "w001-2",
+     "text": "brother",
+     "correct": false
+    },
+    {
+     "answerId": "w001-3",
+     "text": "grandmother",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "family-grandfather.svg"
+   }
+  },
+  {
+   "itemId": "w002",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Family",
+   "word": 2,
+   "prompt": "Who is it?",
+   "answers": [
+    {
+     "answerId": "w002-0",
+     "text": "grandmother",
+     "correct": true
+    },
+    {
+     "answerId": "w002-1",
+     "text": "mother",
+     "correct": false
+    },
+    {
+     "answerId": "w002-2",
+     "text": "sister",
+     "correct": false
+    },
+    {
+     "answerId": "w002-3",
+     "text": "grandfather",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "family-grandmother.svg"
+   }
+  },
+  {
+   "itemId": "w003",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Family",
+   "word": 3,
+   "prompt": "Who is it?",
+   "answers": [
+    {
+     "answerId": "w003-0",
+     "text": "father",
+     "correct": true
+    },
+    {
+     "answerId": "w003-1",
+     "text": "grandfather",
+     "correct": false
+    },
+    {
+     "answerId": "w003-2",
+     "text": "brother",
+     "correct": false
+    },
+    {
+     "answerId": "w003-3",
+     "text": "mother",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "family-father.svg"
+   }
+  },
+  {
+   "itemId": "w004",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Family",
+   "word": 4,
+   "prompt": "Who is it?",
+   "answers": [
+    {
+     "answerId": "w004-0",
+     "text": "mother",
+     "correct": true
+    },
+    {
+     "answerId": "w004-1",
+     "text": "grandmother",
+     "correct": false
+    },
+    {
+     "answerId": "w004-2",
+     "text": "sister",
+     "correct": false
+    },
+    {
+     "answerId": "w004-3",
+     "text": "father",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "family-mother.svg"
+   }
+  },
+  {
+   "itemId": "w005",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Family",
+   "word": 5,
+   "prompt": "Who is it?",
+   "answers": [
+    {
+     "answerId": "w005-0",
+     "text": "brother",
+     "correct": true
+    },
+    {
+     "answerId": "w005-1",
+     "text": "father",
+     "correct": false
+    },
+    {
+     "answerId": "w005-2",
+     "text": "grandfather",
+     "correct": false
+    },
+    {
+     "answerId": "w005-3",
+     "text": "sister",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "family-brother.svg"
+   }
+  },
+  {
+   "itemId": "w006",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Family",
+   "word": 6,
+   "prompt": "Who is it?",
+   "answers": [
+    {
+     "answerId": "w006-0",
+     "text": "sister",
+     "correct": true
+    },
+    {
+     "answerId": "w006-1",
+     "text": "mother",
+     "correct": false
+    },
+    {
+     "answerId": "w006-2",
+     "text": "grandmother",
+     "correct": false
+    },
+    {
+     "answerId": "w006-3",
+     "text": "brother",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "family-sister.svg"
+   }
+  },
+  {
+   "itemId": "w007",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "People & Jobs",
+   "word": 7,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w007-0",
+     "text": "boy",
+     "correct": true
+    },
+    {
+     "answerId": "w007-1",
+     "text": "girl",
+     "correct": false
+    },
+    {
+     "answerId": "w007-2",
+     "text": "baby",
+     "correct": false
+    },
+    {
+     "answerId": "w007-3",
+     "text": "farmer",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F466.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F466, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w008",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "People & Jobs",
+   "word": 8,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w008-0",
+     "text": "girl",
+     "correct": true
+    },
+    {
+     "answerId": "w008-1",
+     "text": "boy",
+     "correct": false
+    },
+    {
+     "answerId": "w008-2",
+     "text": "singer",
+     "correct": false
+    },
+    {
+     "answerId": "w008-3",
+     "text": "baby",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F467.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F467, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w009",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "People & Jobs",
+   "word": 9,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w009-0",
+     "text": "baby",
+     "correct": true
+    },
+    {
+     "answerId": "w009-1",
+     "text": "boy",
+     "correct": false
+    },
+    {
+     "answerId": "w009-2",
+     "text": "teacher",
+     "correct": false
+    },
+    {
+     "answerId": "w009-3",
+     "text": "doctor",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F476.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F476, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w010",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "People & Jobs",
+   "word": 10,
+   "prompt": "Amy and I play together every day. She is my ___.",
+   "answers": [
+    {
+     "answerId": "w010-0",
+     "text": "friend",
+     "correct": true
+    },
+    {
+     "answerId": "w010-1",
+     "text": "kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w010-2",
+     "text": "ruler",
+     "correct": false
+    },
+    {
+     "answerId": "w010-3",
+     "text": "Sunday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w011",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "People & Jobs",
+   "word": 11,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w011-0",
+     "text": "teacher",
+     "correct": true
+    },
+    {
+     "answerId": "w011-1",
+     "text": "farmer",
+     "correct": false
+    },
+    {
+     "answerId": "w011-2",
+     "text": "singer",
+     "correct": false
+    },
+    {
+     "answerId": "w011-3",
+     "text": "doctor",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F9D1-200D-1F3EB.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F9D1-200D-1F3EB, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w012",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "People & Jobs",
+   "word": 12,
+   "prompt": "I am ten. I go to school to learn. I am a ___.",
+   "answers": [
+    {
+     "answerId": "w012-0",
+     "text": "student",
+     "correct": true
+    },
+    {
+     "answerId": "w012-1",
+     "text": "doctor",
+     "correct": false
+    },
+    {
+     "answerId": "w012-2",
+     "text": "singer",
+     "correct": false
+    },
+    {
+     "answerId": "w012-3",
+     "text": "farmer",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w013",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "People & Jobs",
+   "word": 13,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w013-0",
+     "text": "singer",
+     "correct": true
+    },
+    {
+     "answerId": "w013-1",
+     "text": "farmer",
+     "correct": false
+    },
+    {
+     "answerId": "w013-2",
+     "text": "teacher",
+     "correct": false
+    },
+    {
+     "answerId": "w013-3",
+     "text": "baby",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F9D1-200D-1F3A4.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F9D1-200D-1F3A4, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w014",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "People & Jobs",
+   "word": 14,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w014-0",
+     "text": "farmer",
+     "correct": true
+    },
+    {
+     "answerId": "w014-1",
+     "text": "singer",
+     "correct": false
+    },
+    {
+     "answerId": "w014-2",
+     "text": "teacher",
+     "correct": false
+    },
+    {
+     "answerId": "w014-3",
+     "text": "doctor",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F9D1-200D-1F33E.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F9D1-200D-1F33E, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w015",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "People & Jobs",
+   "word": 15,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w015-0",
+     "text": "doctor",
+     "correct": true
+    },
+    {
+     "answerId": "w015-1",
+     "text": "farmer",
+     "correct": false
+    },
+    {
+     "answerId": "w015-2",
+     "text": "singer",
+     "correct": false
+    },
+    {
+     "answerId": "w015-3",
+     "text": "teacher",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F9D1-200D-2695-FE0F.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F9D1-200D-2695-FE0F, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w016",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "People & Jobs",
+   "word": 16,
+   "prompt": "A ___ helps the doctor at the hospital.",
+   "answers": [
+    {
+     "answerId": "w016-0",
+     "text": "nurse",
+     "correct": true
+    },
+    {
+     "answerId": "w016-1",
+     "text": "farmer",
+     "correct": false
+    },
+    {
+     "answerId": "w016-2",
+     "text": "singer",
+     "correct": false
+    },
+    {
+     "answerId": "w016-3",
+     "text": "student",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w017",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 17,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w017-0",
+     "text": "school",
+     "correct": true
+    },
+    {
+     "answerId": "w017-1",
+     "text": "bank",
+     "correct": false
+    },
+    {
+     "answerId": "w017-2",
+     "text": "zoo",
+     "correct": false
+    },
+    {
+     "answerId": "w017-3",
+     "text": "farm",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F3EB.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F3EB, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w018",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 18,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w018-0",
+     "text": "book",
+     "correct": true
+    },
+    {
+     "answerId": "w018-1",
+     "text": "ruler",
+     "correct": false
+    },
+    {
+     "answerId": "w018-2",
+     "text": "key",
+     "correct": false
+    },
+    {
+     "answerId": "w018-3",
+     "text": "chair",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F4D5.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F4D5, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w019",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 19,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w019-0",
+     "text": "ruler",
+     "correct": true
+    },
+    {
+     "answerId": "w019-1",
+     "text": "pencil",
+     "correct": false
+    },
+    {
+     "answerId": "w019-2",
+     "text": "key",
+     "correct": false
+    },
+    {
+     "answerId": "w019-3",
+     "text": "book",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F4CF.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F4CF, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w020",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 20,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w020-0",
+     "text": "marker",
+     "correct": true
+    },
+    {
+     "answerId": "w020-1",
+     "text": "ruler",
+     "correct": false
+    },
+    {
+     "answerId": "w020-2",
+     "text": "eraser",
+     "correct": false
+    },
+    {
+     "answerId": "w020-3",
+     "text": "key",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "drawn-marker.svg"
+   }
+  },
+  {
+   "itemId": "w021",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 21,
+   "prompt": "I made a mistake. I use an ___.",
+   "answers": [
+    {
+     "answerId": "w021-0",
+     "text": "eraser",
+     "correct": true
+    },
+    {
+     "answerId": "w021-1",
+     "text": "ruler",
+     "correct": false
+    },
+    {
+     "answerId": "w021-2",
+     "text": "pencil",
+     "correct": false
+    },
+    {
+     "answerId": "w021-3",
+     "text": "desk",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w022",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 22,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w022-0",
+     "text": "chair",
+     "correct": true
+    },
+    {
+     "answerId": "w022-1",
+     "text": "door",
+     "correct": false
+    },
+    {
+     "answerId": "w022-2",
+     "text": "window",
+     "correct": false
+    },
+    {
+     "answerId": "w022-3",
+     "text": "fan",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1FA91.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1FA91, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w023",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 23,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w023-0",
+     "text": "pencil",
+     "correct": true
+    },
+    {
+     "answerId": "w023-1",
+     "text": "ruler",
+     "correct": false
+    },
+    {
+     "answerId": "w023-2",
+     "text": "key",
+     "correct": false
+    },
+    {
+     "answerId": "w023-3",
+     "text": "book",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-270F.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 270F, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w024",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 24,
+   "prompt": "At school, I sit at my ___ and write.",
+   "answers": [
+    {
+     "answerId": "w024-0",
+     "text": "desk",
+     "correct": true
+    },
+    {
+     "answerId": "w024-1",
+     "text": "door",
+     "correct": false
+    },
+    {
+     "answerId": "w024-2",
+     "text": "key",
+     "correct": false
+    },
+    {
+     "answerId": "w024-3",
+     "text": "fan",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w025",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 25,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w025-0",
+     "text": "pen",
+     "correct": true
+    },
+    {
+     "answerId": "w025-1",
+     "text": "ruler",
+     "correct": false
+    },
+    {
+     "answerId": "w025-2",
+     "text": "book",
+     "correct": false
+    },
+    {
+     "answerId": "w025-3",
+     "text": "key",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F58A.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F58A, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w026",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 26,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w026-0",
+     "text": "notebook",
+     "correct": true
+    },
+    {
+     "answerId": "w026-1",
+     "text": "ruler",
+     "correct": false
+    },
+    {
+     "answerId": "w026-2",
+     "text": "chair",
+     "correct": false
+    },
+    {
+     "answerId": "w026-3",
+     "text": "key",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F4D3.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F4D3, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w027",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 27,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w027-0",
+     "text": "door",
+     "correct": true
+    },
+    {
+     "answerId": "w027-1",
+     "text": "window",
+     "correct": false
+    },
+    {
+     "answerId": "w027-2",
+     "text": "chair",
+     "correct": false
+    },
+    {
+     "answerId": "w027-3",
+     "text": "fan",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F6AA.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F6AA, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w028",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 28,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w028-0",
+     "text": "computer",
+     "correct": true
+    },
+    {
+     "answerId": "w028-1",
+     "text": "chair",
+     "correct": false
+    },
+    {
+     "answerId": "w028-2",
+     "text": "door",
+     "correct": false
+    },
+    {
+     "answerId": "w028-3",
+     "text": "fan",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F4BB.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F4BB, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w029",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 29,
+   "prompt": "Dinner is ready. Put the food on the ___.",
+   "answers": [
+    {
+     "answerId": "w029-0",
+     "text": "table",
+     "correct": true
+    },
+    {
+     "answerId": "w029-1",
+     "text": "door",
+     "correct": false
+    },
+    {
+     "answerId": "w029-2",
+     "text": "window",
+     "correct": false
+    },
+    {
+     "answerId": "w029-3",
+     "text": "fan",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w030",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 30,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w030-0",
+     "text": "window",
+     "correct": true
+    },
+    {
+     "answerId": "w030-1",
+     "text": "door",
+     "correct": false
+    },
+    {
+     "answerId": "w030-2",
+     "text": "chair",
+     "correct": false
+    },
+    {
+     "answerId": "w030-3",
+     "text": "computer",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1FA9F.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1FA9F, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w031",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 31,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w031-0",
+     "text": "bookbag",
+     "correct": true
+    },
+    {
+     "answerId": "w031-1",
+     "text": "book",
+     "correct": false
+    },
+    {
+     "answerId": "w031-2",
+     "text": "chair",
+     "correct": false
+    },
+    {
+     "answerId": "w031-3",
+     "text": "computer",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F392.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F392, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w032",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 32,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w032-0",
+     "text": "key",
+     "correct": true
+    },
+    {
+     "answerId": "w032-1",
+     "text": "ruler",
+     "correct": false
+    },
+    {
+     "answerId": "w032-2",
+     "text": "pen",
+     "correct": false
+    },
+    {
+     "answerId": "w032-3",
+     "text": "book",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F511.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F511, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w033",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "School",
+   "word": 33,
+   "prompt": "It's hot in here. Please turn on the ___.",
+   "answers": [
+    {
+     "answerId": "w033-0",
+     "text": "fan",
+     "correct": true
+    },
+    {
+     "answerId": "w033-1",
+     "text": "book",
+     "correct": false
+    },
+    {
+     "answerId": "w033-2",
+     "text": "desk",
+     "correct": false
+    },
+    {
+     "answerId": "w033-3",
+     "text": "ruler",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w034",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Subjects",
+   "word": 34,
+   "prompt": "We do experiments in ___ class.",
+   "answers": [
+    {
+     "answerId": "w034-0",
+     "text": "science",
+     "correct": true
+    },
+    {
+     "answerId": "w034-1",
+     "text": "PE",
+     "correct": false
+    },
+    {
+     "answerId": "w034-2",
+     "text": "music",
+     "correct": false
+    },
+    {
+     "answerId": "w034-3",
+     "text": "English",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w035",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Subjects",
+   "word": 35,
+   "prompt": "2 + 3 = 5. We learn this in ___ class.",
+   "answers": [
+    {
+     "answerId": "w035-0",
+     "text": "math",
+     "correct": true
+    },
+    {
+     "answerId": "w035-1",
+     "text": "music",
+     "correct": false
+    },
+    {
+     "answerId": "w035-2",
+     "text": "PE",
+     "correct": false
+    },
+    {
+     "answerId": "w035-3",
+     "text": "art",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w036",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Subjects",
+   "word": 36,
+   "prompt": "We run and jump in ___ class.",
+   "answers": [
+    {
+     "answerId": "w036-0",
+     "text": "PE",
+     "correct": true
+    },
+    {
+     "answerId": "w036-1",
+     "text": "math",
+     "correct": false
+    },
+    {
+     "answerId": "w036-2",
+     "text": "Chinese",
+     "correct": false
+    },
+    {
+     "answerId": "w036-3",
+     "text": "English",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w037",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Subjects",
+   "word": 37,
+   "prompt": "We sing songs in ___ class.",
+   "answers": [
+    {
+     "answerId": "w037-0",
+     "text": "music",
+     "correct": true
+    },
+    {
+     "answerId": "w037-1",
+     "text": "math",
+     "correct": false
+    },
+    {
+     "answerId": "w037-2",
+     "text": "science",
+     "correct": false
+    },
+    {
+     "answerId": "w037-3",
+     "text": "PE",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w038",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Subjects",
+   "word": 38,
+   "prompt": "We draw and paint in ___ class.",
+   "answers": [
+    {
+     "answerId": "w038-0",
+     "text": "art",
+     "correct": true
+    },
+    {
+     "answerId": "w038-1",
+     "text": "math",
+     "correct": false
+    },
+    {
+     "answerId": "w038-2",
+     "text": "science",
+     "correct": false
+    },
+    {
+     "answerId": "w038-3",
+     "text": "PE",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w039",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Subjects",
+   "word": 39,
+   "prompt": "In Taiwan, many people speak ___ at home.",
+   "answers": [
+    {
+     "answerId": "w039-0",
+     "text": "Chinese",
+     "correct": true
+    },
+    {
+     "answerId": "w039-1",
+     "text": "math",
+     "correct": false
+    },
+    {
+     "answerId": "w039-2",
+     "text": "PE",
+     "correct": false
+    },
+    {
+     "answerId": "w039-3",
+     "text": "science",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w040",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Subjects",
+   "word": 40,
+   "prompt": "We learn A, B, C in ___ class.",
+   "answers": [
+    {
+     "answerId": "w040-0",
+     "text": "English",
+     "correct": true
+    },
+    {
+     "answerId": "w040-1",
+     "text": "math",
+     "correct": false
+    },
+    {
+     "answerId": "w040-2",
+     "text": "PE",
+     "correct": false
+    },
+    {
+     "answerId": "w040-3",
+     "text": "music",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w041",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Sports",
+   "word": 41,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w041-0",
+     "text": "swim",
+     "correct": true
+    },
+    {
+     "answerId": "w041-1",
+     "text": "run",
+     "correct": false
+    },
+    {
+     "answerId": "w041-2",
+     "text": "jump",
+     "correct": false
+    },
+    {
+     "answerId": "w041-3",
+     "text": "sing",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F3CA.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F3CA, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w042",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Sports",
+   "word": 42,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w042-0",
+     "text": "run",
+     "correct": true
+    },
+    {
+     "answerId": "w042-1",
+     "text": "swim",
+     "correct": false
+    },
+    {
+     "answerId": "w042-2",
+     "text": "read",
+     "correct": false
+    },
+    {
+     "answerId": "w042-3",
+     "text": "sleep",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F3C3.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F3C3, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w043",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Sports",
+   "word": 43,
+   "prompt": "The frog can ___ up high.",
+   "answers": [
+    {
+     "answerId": "w043-0",
+     "text": "jump",
+     "correct": true
+    },
+    {
+     "answerId": "w043-1",
+     "text": "read",
+     "correct": false
+    },
+    {
+     "answerId": "w043-2",
+     "text": "write",
+     "correct": false
+    },
+    {
+     "answerId": "w043-3",
+     "text": "cook",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w044",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Sports",
+   "word": 44,
+   "prompt": "My dad runs slowly in the park every morning. He likes to ___.",
+   "answers": [
+    {
+     "answerId": "w044-0",
+     "text": "jog",
+     "correct": true
+    },
+    {
+     "answerId": "w044-1",
+     "text": "cook",
+     "correct": false
+    },
+    {
+     "answerId": "w044-2",
+     "text": "write",
+     "correct": false
+    },
+    {
+     "answerId": "w044-3",
+     "text": "read",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w045",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Toys",
+   "word": 45,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w045-0",
+     "text": "yo-yo",
+     "correct": true
+    },
+    {
+     "answerId": "w045-1",
+     "text": "kite",
+     "correct": false
+    },
+    {
+     "answerId": "w045-2",
+     "text": "ball",
+     "correct": false
+    },
+    {
+     "answerId": "w045-3",
+     "text": "doll",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1FA80.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1FA80, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w046",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Toys",
+   "word": 46,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w046-0",
+     "text": "doll",
+     "correct": true
+    },
+    {
+     "answerId": "w046-1",
+     "text": "kite",
+     "correct": false
+    },
+    {
+     "answerId": "w046-2",
+     "text": "ball",
+     "correct": false
+    },
+    {
+     "answerId": "w046-3",
+     "text": "yo-yo",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1FA86.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1FA86, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w047",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Toys",
+   "word": 47,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w047-0",
+     "text": "kite",
+     "correct": true
+    },
+    {
+     "answerId": "w047-1",
+     "text": "ball",
+     "correct": false
+    },
+    {
+     "answerId": "w047-2",
+     "text": "doll",
+     "correct": false
+    },
+    {
+     "answerId": "w047-3",
+     "text": "yo-yo",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1FA81.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1FA81, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w048",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Toys",
+   "word": 48,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w048-0",
+     "text": "ball",
+     "correct": true
+    },
+    {
+     "answerId": "w048-1",
+     "text": "kite",
+     "correct": false
+    },
+    {
+     "answerId": "w048-2",
+     "text": "doll",
+     "correct": false
+    },
+    {
+     "answerId": "w048-3",
+     "text": "yo-yo",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-26BD.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 26BD, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w049",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 49,
+   "prompt": "What ___ is your bag? It's red.",
+   "answers": [
+    {
+     "answerId": "w049-0",
+     "text": "color",
+     "correct": true
+    },
+    {
+     "answerId": "w049-1",
+     "text": "time",
+     "correct": false
+    },
+    {
+     "answerId": "w049-2",
+     "text": "name",
+     "correct": false
+    },
+    {
+     "answerId": "w049-3",
+     "text": "day",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w050",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 50,
+   "prompt": "What color is it?",
+   "answers": [
+    {
+     "answerId": "w050-0",
+     "text": "blue",
+     "correct": true
+    },
+    {
+     "answerId": "w050-1",
+     "text": "yellow",
+     "correct": false
+    },
+    {
+     "answerId": "w050-2",
+     "text": "brown",
+     "correct": false
+    },
+    {
+     "answerId": "w050-3",
+     "text": "pink",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "color-blue.svg"
+   }
+  },
+  {
+   "itemId": "w051",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 51,
+   "prompt": "What color is it?",
+   "answers": [
+    {
+     "answerId": "w051-0",
+     "text": "yellow",
+     "correct": true
+    },
+    {
+     "answerId": "w051-1",
+     "text": "black",
+     "correct": false
+    },
+    {
+     "answerId": "w051-2",
+     "text": "purple",
+     "correct": false
+    },
+    {
+     "answerId": "w051-3",
+     "text": "blue",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "color-yellow.svg"
+   }
+  },
+  {
+   "itemId": "w052",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 52,
+   "prompt": "What color is it?",
+   "answers": [
+    {
+     "answerId": "w052-0",
+     "text": "green",
+     "correct": true
+    },
+    {
+     "answerId": "w052-1",
+     "text": "pink",
+     "correct": false
+    },
+    {
+     "answerId": "w052-2",
+     "text": "gray",
+     "correct": false
+    },
+    {
+     "answerId": "w052-3",
+     "text": "red",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "color-green.svg"
+   }
+  },
+  {
+   "itemId": "w053",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 53,
+   "prompt": "What color is it?",
+   "answers": [
+    {
+     "answerId": "w053-0",
+     "text": "red",
+     "correct": true
+    },
+    {
+     "answerId": "w053-1",
+     "text": "blue",
+     "correct": false
+    },
+    {
+     "answerId": "w053-2",
+     "text": "white",
+     "correct": false
+    },
+    {
+     "answerId": "w053-3",
+     "text": "green",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "color-red.svg"
+   }
+  },
+  {
+   "itemId": "w054",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 54,
+   "prompt": "What color is it?",
+   "answers": [
+    {
+     "answerId": "w054-0",
+     "text": "black",
+     "correct": true
+    },
+    {
+     "answerId": "w054-1",
+     "text": "yellow",
+     "correct": false
+    },
+    {
+     "answerId": "w054-2",
+     "text": "pink",
+     "correct": false
+    },
+    {
+     "answerId": "w054-3",
+     "text": "green",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "color-black.svg"
+   }
+  },
+  {
+   "itemId": "w055",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 55,
+   "prompt": "What color is it?",
+   "answers": [
+    {
+     "answerId": "w055-0",
+     "text": "white",
+     "correct": true
+    },
+    {
+     "answerId": "w055-1",
+     "text": "brown",
+     "correct": false
+    },
+    {
+     "answerId": "w055-2",
+     "text": "purple",
+     "correct": false
+    },
+    {
+     "answerId": "w055-3",
+     "text": "red",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "color-white.svg"
+   }
+  },
+  {
+   "itemId": "w056",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 56,
+   "prompt": "What color is it?",
+   "answers": [
+    {
+     "answerId": "w056-0",
+     "text": "pink",
+     "correct": true
+    },
+    {
+     "answerId": "w056-1",
+     "text": "green",
+     "correct": false
+    },
+    {
+     "answerId": "w056-2",
+     "text": "black",
+     "correct": false
+    },
+    {
+     "answerId": "w056-3",
+     "text": "blue",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "color-pink.svg"
+   }
+  },
+  {
+   "itemId": "w057",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 57,
+   "prompt": "What color is it?",
+   "answers": [
+    {
+     "answerId": "w057-0",
+     "text": "purple",
+     "correct": true
+    },
+    {
+     "answerId": "w057-1",
+     "text": "yellow",
+     "correct": false
+    },
+    {
+     "answerId": "w057-2",
+     "text": "white",
+     "correct": false
+    },
+    {
+     "answerId": "w057-3",
+     "text": "green",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "color-purple.svg"
+   }
+  },
+  {
+   "itemId": "w058",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 58,
+   "prompt": "What color is it?",
+   "answers": [
+    {
+     "answerId": "w058-0",
+     "text": "brown",
+     "correct": true
+    },
+    {
+     "answerId": "w058-1",
+     "text": "blue",
+     "correct": false
+    },
+    {
+     "answerId": "w058-2",
+     "text": "white",
+     "correct": false
+    },
+    {
+     "answerId": "w058-3",
+     "text": "pink",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "color-brown.svg"
+   }
+  },
+  {
+   "itemId": "w059",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Colors",
+   "word": 59,
+   "prompt": "What color is it?",
+   "answers": [
+    {
+     "answerId": "w059-0",
+     "text": "gray",
+     "correct": true
+    },
+    {
+     "answerId": "w059-1",
+     "text": "yellow",
+     "correct": false
+    },
+    {
+     "answerId": "w059-2",
+     "text": "pink",
+     "correct": false
+    },
+    {
+     "answerId": "w059-3",
+     "text": "green",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "color-gray.svg"
+   }
+  },
+  {
+   "itemId": "w060",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 60,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w060-0",
+     "text": "one",
+     "correct": true
+    },
+    {
+     "answerId": "w060-1",
+     "text": "four",
+     "correct": false
+    },
+    {
+     "answerId": "w060-2",
+     "text": "seven",
+     "correct": false
+    },
+    {
+     "answerId": "w060-3",
+     "text": "ten",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-1.svg"
+   }
+  },
+  {
+   "itemId": "w061",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 61,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w061-0",
+     "text": "two",
+     "correct": true
+    },
+    {
+     "answerId": "w061-1",
+     "text": "five",
+     "correct": false
+    },
+    {
+     "answerId": "w061-2",
+     "text": "eight",
+     "correct": false
+    },
+    {
+     "answerId": "w061-3",
+     "text": "eleven",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-2.svg"
+   }
+  },
+  {
+   "itemId": "w062",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 62,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w062-0",
+     "text": "three",
+     "correct": true
+    },
+    {
+     "answerId": "w062-1",
+     "text": "six",
+     "correct": false
+    },
+    {
+     "answerId": "w062-2",
+     "text": "nine",
+     "correct": false
+    },
+    {
+     "answerId": "w062-3",
+     "text": "twelve",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-3.svg"
+   }
+  },
+  {
+   "itemId": "w063",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 63,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w063-0",
+     "text": "four",
+     "correct": true
+    },
+    {
+     "answerId": "w063-1",
+     "text": "seven",
+     "correct": false
+    },
+    {
+     "answerId": "w063-2",
+     "text": "ten",
+     "correct": false
+    },
+    {
+     "answerId": "w063-3",
+     "text": "one",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-4.svg"
+   }
+  },
+  {
+   "itemId": "w064",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 64,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w064-0",
+     "text": "five",
+     "correct": true
+    },
+    {
+     "answerId": "w064-1",
+     "text": "eight",
+     "correct": false
+    },
+    {
+     "answerId": "w064-2",
+     "text": "eleven",
+     "correct": false
+    },
+    {
+     "answerId": "w064-3",
+     "text": "two",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-5.svg"
+   }
+  },
+  {
+   "itemId": "w065",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 65,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w065-0",
+     "text": "six",
+     "correct": true
+    },
+    {
+     "answerId": "w065-1",
+     "text": "nine",
+     "correct": false
+    },
+    {
+     "answerId": "w065-2",
+     "text": "twelve",
+     "correct": false
+    },
+    {
+     "answerId": "w065-3",
+     "text": "three",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-6.svg"
+   }
+  },
+  {
+   "itemId": "w066",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 66,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w066-0",
+     "text": "seven",
+     "correct": true
+    },
+    {
+     "answerId": "w066-1",
+     "text": "ten",
+     "correct": false
+    },
+    {
+     "answerId": "w066-2",
+     "text": "one",
+     "correct": false
+    },
+    {
+     "answerId": "w066-3",
+     "text": "four",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-7.svg"
+   }
+  },
+  {
+   "itemId": "w067",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 67,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w067-0",
+     "text": "eight",
+     "correct": true
+    },
+    {
+     "answerId": "w067-1",
+     "text": "eleven",
+     "correct": false
+    },
+    {
+     "answerId": "w067-2",
+     "text": "two",
+     "correct": false
+    },
+    {
+     "answerId": "w067-3",
+     "text": "five",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-8.svg"
+   }
+  },
+  {
+   "itemId": "w068",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 68,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w068-0",
+     "text": "nine",
+     "correct": true
+    },
+    {
+     "answerId": "w068-1",
+     "text": "twelve",
+     "correct": false
+    },
+    {
+     "answerId": "w068-2",
+     "text": "three",
+     "correct": false
+    },
+    {
+     "answerId": "w068-3",
+     "text": "six",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-9.svg"
+   }
+  },
+  {
+   "itemId": "w069",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 69,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w069-0",
+     "text": "ten",
+     "correct": true
+    },
+    {
+     "answerId": "w069-1",
+     "text": "one",
+     "correct": false
+    },
+    {
+     "answerId": "w069-2",
+     "text": "four",
+     "correct": false
+    },
+    {
+     "answerId": "w069-3",
+     "text": "seven",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-10.svg"
+   }
+  },
+  {
+   "itemId": "w070",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 70,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w070-0",
+     "text": "eleven",
+     "correct": true
+    },
+    {
+     "answerId": "w070-1",
+     "text": "two",
+     "correct": false
+    },
+    {
+     "answerId": "w070-2",
+     "text": "five",
+     "correct": false
+    },
+    {
+     "answerId": "w070-3",
+     "text": "eight",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-11.svg"
+   }
+  },
+  {
+   "itemId": "w071",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Numbers",
+   "word": 71,
+   "prompt": "What number is it?",
+   "answers": [
+    {
+     "answerId": "w071-0",
+     "text": "twelve",
+     "correct": true
+    },
+    {
+     "answerId": "w071-1",
+     "text": "three",
+     "correct": false
+    },
+    {
+     "answerId": "w071-2",
+     "text": "six",
+     "correct": false
+    },
+    {
+     "answerId": "w071-3",
+     "text": "nine",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "number-12.svg"
+   }
+  },
+  {
+   "itemId": "w072",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Fruits",
+   "word": 72,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w072-0",
+     "text": "apple",
+     "correct": true
+    },
+    {
+     "answerId": "w072-1",
+     "text": "banana",
+     "correct": false
+    },
+    {
+     "answerId": "w072-2",
+     "text": "orange",
+     "correct": false
+    },
+    {
+     "answerId": "w072-3",
+     "text": "egg",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F34E.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F34E, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w073",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Fruits",
+   "word": 73,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w073-0",
+     "text": "banana",
+     "correct": true
+    },
+    {
+     "answerId": "w073-1",
+     "text": "apple",
+     "correct": false
+    },
+    {
+     "answerId": "w073-2",
+     "text": "orange",
+     "correct": false
+    },
+    {
+     "answerId": "w073-3",
+     "text": "bread",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F34C.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F34C, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w074",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Fruits",
+   "word": 74,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w074-0",
+     "text": "orange",
+     "correct": true
+    },
+    {
+     "answerId": "w074-1",
+     "text": "apple",
+     "correct": false
+    },
+    {
+     "answerId": "w074-2",
+     "text": "banana",
+     "correct": false
+    },
+    {
+     "answerId": "w074-3",
+     "text": "egg",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F34A.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F34A, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w075",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Drinks",
+   "word": 75,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w075-0",
+     "text": "milk",
+     "correct": true
+    },
+    {
+     "answerId": "w075-1",
+     "text": "juice",
+     "correct": false
+    },
+    {
+     "answerId": "w075-2",
+     "text": "water",
+     "correct": false
+    },
+    {
+     "answerId": "w075-3",
+     "text": "tea",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F95B.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F95B, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w076",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Drinks",
+   "word": 76,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w076-0",
+     "text": "juice",
+     "correct": true
+    },
+    {
+     "answerId": "w076-1",
+     "text": "water",
+     "correct": false
+    },
+    {
+     "answerId": "w076-2",
+     "text": "coffee",
+     "correct": false
+    },
+    {
+     "answerId": "w076-3",
+     "text": "bread",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F9C3.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F9C3, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w077",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Drinks",
+   "word": 77,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w077-0",
+     "text": "water",
+     "correct": true
+    },
+    {
+     "answerId": "w077-1",
+     "text": "milk",
+     "correct": false
+    },
+    {
+     "answerId": "w077-2",
+     "text": "juice",
+     "correct": false
+    },
+    {
+     "answerId": "w077-3",
+     "text": "tea",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F4A7.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F4A7, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w078",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Drinks",
+   "word": 78,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w078-0",
+     "text": "tea",
+     "correct": true
+    },
+    {
+     "answerId": "w078-1",
+     "text": "milk",
+     "correct": false
+    },
+    {
+     "answerId": "w078-2",
+     "text": "juice",
+     "correct": false
+    },
+    {
+     "answerId": "w078-3",
+     "text": "water",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F375.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F375, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w079",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Drinks",
+   "word": 79,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w079-0",
+     "text": "coffee",
+     "correct": true
+    },
+    {
+     "answerId": "w079-1",
+     "text": "milk",
+     "correct": false
+    },
+    {
+     "answerId": "w079-2",
+     "text": "juice",
+     "correct": false
+    },
+    {
+     "answerId": "w079-3",
+     "text": "water",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-2615.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 2615, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w080",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 80,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w080-0",
+     "text": "cake",
+     "correct": true
+    },
+    {
+     "answerId": "w080-1",
+     "text": "bread",
+     "correct": false
+    },
+    {
+     "answerId": "w080-2",
+     "text": "rice",
+     "correct": false
+    },
+    {
+     "answerId": "w080-3",
+     "text": "egg",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F370.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F370, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w081",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 81,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w081-0",
+     "text": "sandwich",
+     "correct": true
+    },
+    {
+     "answerId": "w081-1",
+     "text": "pizza",
+     "correct": false
+    },
+    {
+     "answerId": "w081-2",
+     "text": "cake",
+     "correct": false
+    },
+    {
+     "answerId": "w081-3",
+     "text": "rice",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F96A.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F96A, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w082",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 82,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w082-0",
+     "text": "hot dog",
+     "correct": true
+    },
+    {
+     "answerId": "w082-1",
+     "text": "pizza",
+     "correct": false
+    },
+    {
+     "answerId": "w082-2",
+     "text": "cake",
+     "correct": false
+    },
+    {
+     "answerId": "w082-3",
+     "text": "egg",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F32D.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F32D, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w083",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 83,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w083-0",
+     "text": "pizza",
+     "correct": true
+    },
+    {
+     "answerId": "w083-1",
+     "text": "cake",
+     "correct": false
+    },
+    {
+     "answerId": "w083-2",
+     "text": "rice",
+     "correct": false
+    },
+    {
+     "answerId": "w083-3",
+     "text": "egg",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F355.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F355, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w084",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 84,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w084-0",
+     "text": "hamburger",
+     "correct": true
+    },
+    {
+     "answerId": "w084-1",
+     "text": "pizza",
+     "correct": false
+    },
+    {
+     "answerId": "w084-2",
+     "text": "cake",
+     "correct": false
+    },
+    {
+     "answerId": "w084-3",
+     "text": "rice",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F354.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F354, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w085",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 85,
+   "prompt": "I like ___. It is meat from pigs.",
+   "answers": [
+    {
+     "answerId": "w085-0",
+     "text": "pork",
+     "correct": true
+    },
+    {
+     "answerId": "w085-1",
+     "text": "rice",
+     "correct": false
+    },
+    {
+     "answerId": "w085-2",
+     "text": "bread",
+     "correct": false
+    },
+    {
+     "answerId": "w085-3",
+     "text": "juice",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w086",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 86,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w086-0",
+     "text": "rice",
+     "correct": true
+    },
+    {
+     "answerId": "w086-1",
+     "text": "bread",
+     "correct": false
+    },
+    {
+     "answerId": "w086-2",
+     "text": "cake",
+     "correct": false
+    },
+    {
+     "answerId": "w086-3",
+     "text": "egg",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F35A.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F35A, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w087",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 87,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w087-0",
+     "text": "bread",
+     "correct": true
+    },
+    {
+     "answerId": "w087-1",
+     "text": "rice",
+     "correct": false
+    },
+    {
+     "answerId": "w087-2",
+     "text": "cake",
+     "correct": false
+    },
+    {
+     "answerId": "w087-3",
+     "text": "pizza",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F35E.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F35E, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w088",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 88,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w088-0",
+     "text": "chicken",
+     "correct": true
+    },
+    {
+     "answerId": "w088-1",
+     "text": "rice",
+     "correct": false
+    },
+    {
+     "answerId": "w088-2",
+     "text": "cake",
+     "correct": false
+    },
+    {
+     "answerId": "w088-3",
+     "text": "bread",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F357.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F357, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w089",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 89,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w089-0",
+     "text": "ice cream",
+     "correct": true
+    },
+    {
+     "answerId": "w089-1",
+     "text": "cake",
+     "correct": false
+    },
+    {
+     "answerId": "w089-2",
+     "text": "bread",
+     "correct": false
+    },
+    {
+     "answerId": "w089-3",
+     "text": "pizza",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F368.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F368, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w090",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 90,
+   "prompt": "I like ___. It is meat from cows.",
+   "answers": [
+    {
+     "answerId": "w090-0",
+     "text": "beef",
+     "correct": true
+    },
+    {
+     "answerId": "w090-1",
+     "text": "rice",
+     "correct": false
+    },
+    {
+     "answerId": "w090-2",
+     "text": "bread",
+     "correct": false
+    },
+    {
+     "answerId": "w090-3",
+     "text": "juice",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w091",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 91,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w091-0",
+     "text": "egg",
+     "correct": true
+    },
+    {
+     "answerId": "w091-1",
+     "text": "bread",
+     "correct": false
+    },
+    {
+     "answerId": "w091-2",
+     "text": "rice",
+     "correct": false
+    },
+    {
+     "answerId": "w091-3",
+     "text": "cake",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F95A.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F95A, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w092",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 92,
+   "prompt": "I eat ___ at 7:00 in the morning.",
+   "answers": [
+    {
+     "answerId": "w092-0",
+     "text": "breakfast",
+     "correct": true
+    },
+    {
+     "answerId": "w092-1",
+     "text": "lunch",
+     "correct": false
+    },
+    {
+     "answerId": "w092-2",
+     "text": "dinner",
+     "correct": false
+    },
+    {
+     "answerId": "w092-3",
+     "text": "juice",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w093",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 93,
+   "prompt": "I eat ___ at 12:00, in the middle of the day.",
+   "answers": [
+    {
+     "answerId": "w093-0",
+     "text": "lunch",
+     "correct": true
+    },
+    {
+     "answerId": "w093-1",
+     "text": "breakfast",
+     "correct": false
+    },
+    {
+     "answerId": "w093-2",
+     "text": "dinner",
+     "correct": false
+    },
+    {
+     "answerId": "w093-3",
+     "text": "juice",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w094",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Food",
+   "word": 94,
+   "prompt": "I eat ___ with my family at 7:00 at night.",
+   "answers": [
+    {
+     "answerId": "w094-0",
+     "text": "dinner",
+     "correct": true
+    },
+    {
+     "answerId": "w094-1",
+     "text": "breakfast",
+     "correct": false
+    },
+    {
+     "answerId": "w094-2",
+     "text": "lunch",
+     "correct": false
+    },
+    {
+     "answerId": "w094-3",
+     "text": "juice",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w095",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Feelings",
+   "word": 95,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w095-0",
+     "text": "happy",
+     "correct": true
+    },
+    {
+     "answerId": "w095-1",
+     "text": "sad",
+     "correct": false
+    },
+    {
+     "answerId": "w095-2",
+     "text": "angry",
+     "correct": false
+    },
+    {
+     "answerId": "w095-3",
+     "text": "sick",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F600.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F600, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w096",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Feelings",
+   "word": 96,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w096-0",
+     "text": "angry",
+     "correct": true
+    },
+    {
+     "answerId": "w096-1",
+     "text": "happy",
+     "correct": false
+    },
+    {
+     "answerId": "w096-2",
+     "text": "sad",
+     "correct": false
+    },
+    {
+     "answerId": "w096-3",
+     "text": "tall",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F620.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F620, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w097",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Feelings",
+   "word": 97,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w097-0",
+     "text": "sad",
+     "correct": true
+    },
+    {
+     "answerId": "w097-1",
+     "text": "happy",
+     "correct": false
+    },
+    {
+     "answerId": "w097-2",
+     "text": "angry",
+     "correct": false
+    },
+    {
+     "answerId": "w097-3",
+     "text": "tall",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F622.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F622, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w098",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Feelings",
+   "word": 98,
+   "prompt": "How are you? I'm ___, thank you.",
+   "answers": [
+    {
+     "answerId": "w098-0",
+     "text": "fine",
+     "correct": true
+    },
+    {
+     "answerId": "w098-1",
+     "text": "kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w098-2",
+     "text": "under",
+     "correct": false
+    },
+    {
+     "answerId": "w098-3",
+     "text": "Monday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w099",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Feelings",
+   "word": 99,
+   "prompt": "___ morning, Mr. Lin!",
+   "answers": [
+    {
+     "answerId": "w099-0",
+     "text": "good",
+     "correct": true
+    },
+    {
+     "answerId": "w099-1",
+     "text": "Sad",
+     "correct": false
+    },
+    {
+     "answerId": "w099-2",
+     "text": "Tall",
+     "correct": false
+    },
+    {
+     "answerId": "w099-3",
+     "text": "Angry",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w100",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Feelings",
+   "word": 100,
+   "prompt": "You got 100 on the test! ___ job!",
+   "answers": [
+    {
+     "answerId": "w100-0",
+     "text": "great",
+     "correct": true
+    },
+    {
+     "answerId": "w100-1",
+     "text": "Sad",
+     "correct": false
+    },
+    {
+     "answerId": "w100-2",
+     "text": "Short",
+     "correct": false
+    },
+    {
+     "answerId": "w100-3",
+     "text": "Angry",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w101",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 101,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w101-0",
+     "text": "turtle",
+     "correct": true
+    },
+    {
+     "answerId": "w101-1",
+     "text": "monkey",
+     "correct": false
+    },
+    {
+     "answerId": "w101-2",
+     "text": "fish",
+     "correct": false
+    },
+    {
+     "answerId": "w101-3",
+     "text": "tiger",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F422.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F422, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w102",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 102,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w102-0",
+     "text": "dog",
+     "correct": true
+    },
+    {
+     "answerId": "w102-1",
+     "text": "rabbit",
+     "correct": false
+    },
+    {
+     "answerId": "w102-2",
+     "text": "lion",
+     "correct": false
+    },
+    {
+     "answerId": "w102-3",
+     "text": "pig",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F415.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F415, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w103",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 103,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w103-0",
+     "text": "cat",
+     "correct": true
+    },
+    {
+     "answerId": "w103-1",
+     "text": "frog",
+     "correct": false
+    },
+    {
+     "answerId": "w103-2",
+     "text": "bear",
+     "correct": false
+    },
+    {
+     "answerId": "w103-3",
+     "text": "cow",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F408.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F408, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w104",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 104,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w104-0",
+     "text": "monkey",
+     "correct": true
+    },
+    {
+     "answerId": "w104-1",
+     "text": "bird",
+     "correct": false
+    },
+    {
+     "answerId": "w104-2",
+     "text": "tiger",
+     "correct": false
+    },
+    {
+     "answerId": "w104-3",
+     "text": "horse",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F412.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F412, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w105",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 105,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w105-0",
+     "text": "rabbit",
+     "correct": true
+    },
+    {
+     "answerId": "w105-1",
+     "text": "fish",
+     "correct": false
+    },
+    {
+     "answerId": "w105-2",
+     "text": "pig",
+     "correct": false
+    },
+    {
+     "answerId": "w105-3",
+     "text": "turtle",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F407.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F407, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w106",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 106,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w106-0",
+     "text": "frog",
+     "correct": true
+    },
+    {
+     "answerId": "w106-1",
+     "text": "lion",
+     "correct": false
+    },
+    {
+     "answerId": "w106-2",
+     "text": "cow",
+     "correct": false
+    },
+    {
+     "answerId": "w106-3",
+     "text": "dog",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F438.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F438, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w107",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 107,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w107-0",
+     "text": "bird",
+     "correct": true
+    },
+    {
+     "answerId": "w107-1",
+     "text": "bear",
+     "correct": false
+    },
+    {
+     "answerId": "w107-2",
+     "text": "horse",
+     "correct": false
+    },
+    {
+     "answerId": "w107-3",
+     "text": "cat",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F426.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F426, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w108",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 108,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w108-0",
+     "text": "fish",
+     "correct": true
+    },
+    {
+     "answerId": "w108-1",
+     "text": "tiger",
+     "correct": false
+    },
+    {
+     "answerId": "w108-2",
+     "text": "turtle",
+     "correct": false
+    },
+    {
+     "answerId": "w108-3",
+     "text": "monkey",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F41F.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F41F, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w109",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 109,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w109-0",
+     "text": "lion",
+     "correct": true
+    },
+    {
+     "answerId": "w109-1",
+     "text": "pig",
+     "correct": false
+    },
+    {
+     "answerId": "w109-2",
+     "text": "dog",
+     "correct": false
+    },
+    {
+     "answerId": "w109-3",
+     "text": "rabbit",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F981.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F981, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w110",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 110,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w110-0",
+     "text": "bear",
+     "correct": true
+    },
+    {
+     "answerId": "w110-1",
+     "text": "cow",
+     "correct": false
+    },
+    {
+     "answerId": "w110-2",
+     "text": "cat",
+     "correct": false
+    },
+    {
+     "answerId": "w110-3",
+     "text": "frog",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F43B.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F43B, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w111",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 111,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w111-0",
+     "text": "tiger",
+     "correct": true
+    },
+    {
+     "answerId": "w111-1",
+     "text": "horse",
+     "correct": false
+    },
+    {
+     "answerId": "w111-2",
+     "text": "monkey",
+     "correct": false
+    },
+    {
+     "answerId": "w111-3",
+     "text": "bird",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F405.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F405, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w112",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 112,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w112-0",
+     "text": "pig",
+     "correct": true
+    },
+    {
+     "answerId": "w112-1",
+     "text": "turtle",
+     "correct": false
+    },
+    {
+     "answerId": "w112-2",
+     "text": "rabbit",
+     "correct": false
+    },
+    {
+     "answerId": "w112-3",
+     "text": "fish",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F416.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F416, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w113",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 113,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w113-0",
+     "text": "cow",
+     "correct": true
+    },
+    {
+     "answerId": "w113-1",
+     "text": "dog",
+     "correct": false
+    },
+    {
+     "answerId": "w113-2",
+     "text": "frog",
+     "correct": false
+    },
+    {
+     "answerId": "w113-3",
+     "text": "lion",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F404.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F404, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w114",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Animals",
+   "word": 114,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w114-0",
+     "text": "horse",
+     "correct": true
+    },
+    {
+     "answerId": "w114-1",
+     "text": "cat",
+     "correct": false
+    },
+    {
+     "answerId": "w114-2",
+     "text": "bird",
+     "correct": false
+    },
+    {
+     "answerId": "w114-3",
+     "text": "bear",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F40E.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F40E, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w115",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Appearance",
+   "word": 115,
+   "prompt": "A giraffe has a long neck. It is very ___.",
+   "answers": [
+    {
+     "answerId": "w115-0",
+     "text": "tall",
+     "correct": true
+    },
+    {
+     "answerId": "w115-1",
+     "text": "under",
+     "correct": false
+    },
+    {
+     "answerId": "w115-2",
+     "text": "kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w115-3",
+     "text": "swim",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w116",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Appearance",
+   "word": 116,
+   "prompt": "My dad is tall, but my little brother is ___.",
+   "answers": [
+    {
+     "answerId": "w116-0",
+     "text": "short",
+     "correct": true
+    },
+    {
+     "answerId": "w116-1",
+     "text": "desk",
+     "correct": false
+    },
+    {
+     "answerId": "w116-2",
+     "text": "read",
+     "correct": false
+    },
+    {
+     "answerId": "w116-3",
+     "text": "on",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w117",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Appearance",
+   "word": 117,
+   "prompt": "A mouse is small, but an elephant is ___.",
+   "answers": [
+    {
+     "answerId": "w117-0",
+     "text": "big",
+     "correct": true
+    },
+    {
+     "answerId": "w117-1",
+     "text": "under",
+     "correct": false
+    },
+    {
+     "answerId": "w117-2",
+     "text": "kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w117-3",
+     "text": "swim",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w118",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Appearance",
+   "word": 118,
+   "prompt": "An elephant is big, but a mouse is ___.",
+   "answers": [
+    {
+     "answerId": "w118-0",
+     "text": "small",
+     "correct": true
+    },
+    {
+     "answerId": "w118-1",
+     "text": "desk",
+     "correct": false
+    },
+    {
+     "answerId": "w118-2",
+     "text": "read",
+     "correct": false
+    },
+    {
+     "answerId": "w118-3",
+     "text": "on",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w119",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Appearance",
+   "word": 119,
+   "prompt": "My grandpa is 80 years old. He is ___.",
+   "answers": [
+    {
+     "answerId": "w119-0",
+     "text": "old",
+     "correct": true
+    },
+    {
+     "answerId": "w119-1",
+     "text": "desk",
+     "correct": false
+    },
+    {
+     "answerId": "w119-2",
+     "text": "run",
+     "correct": false
+    },
+    {
+     "answerId": "w119-3",
+     "text": "under",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w120",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Appearance",
+   "word": 120,
+   "prompt": "I got this bike today. It is not old. It is ___.",
+   "answers": [
+    {
+     "answerId": "w120-0",
+     "text": "new",
+     "correct": true
+    },
+    {
+     "answerId": "w120-1",
+     "text": "window",
+     "correct": false
+    },
+    {
+     "answerId": "w120-2",
+     "text": "sing",
+     "correct": false
+    },
+    {
+     "answerId": "w120-3",
+     "text": "at",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w121",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Appearance",
+   "word": 121,
+   "prompt": "He doesn't eat a lot. He is not fat. He is ___.",
+   "answers": [
+    {
+     "answerId": "w121-0",
+     "text": "thin",
+     "correct": true
+    },
+    {
+     "answerId": "w121-1",
+     "text": "window",
+     "correct": false
+    },
+    {
+     "answerId": "w121-2",
+     "text": "jump",
+     "correct": false
+    },
+    {
+     "answerId": "w121-3",
+     "text": "by",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w122",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Appearance",
+   "word": 122,
+   "prompt": "The pig eats a lot. It is not thin. It is ___.",
+   "answers": [
+    {
+     "answerId": "w122-0",
+     "text": "fat",
+     "correct": true
+    },
+    {
+     "answerId": "w122-1",
+     "text": "door",
+     "correct": false
+    },
+    {
+     "answerId": "w122-2",
+     "text": "write",
+     "correct": false
+    },
+    {
+     "answerId": "w122-3",
+     "text": "in",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w123",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Abilities",
+   "word": 123,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w123-0",
+     "text": "dance",
+     "correct": true
+    },
+    {
+     "answerId": "w123-1",
+     "text": "sing",
+     "correct": false
+    },
+    {
+     "answerId": "w123-2",
+     "text": "swim",
+     "correct": false
+    },
+    {
+     "answerId": "w123-3",
+     "text": "read",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F483.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F483, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w124",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Abilities",
+   "word": 124,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w124-0",
+     "text": "sing",
+     "correct": true
+    },
+    {
+     "answerId": "w124-1",
+     "text": "dance",
+     "correct": false
+    },
+    {
+     "answerId": "w124-2",
+     "text": "write",
+     "correct": false
+    },
+    {
+     "answerId": "w124-3",
+     "text": "draw",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F3A4.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F3A4, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w125",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Abilities",
+   "word": 125,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w125-0",
+     "text": "read",
+     "correct": true
+    },
+    {
+     "answerId": "w125-1",
+     "text": "write",
+     "correct": false
+    },
+    {
+     "answerId": "w125-2",
+     "text": "sing",
+     "correct": false
+    },
+    {
+     "answerId": "w125-3",
+     "text": "dance",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F4D6.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F4D6, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w126",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Abilities",
+   "word": 126,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w126-0",
+     "text": "write",
+     "correct": true
+    },
+    {
+     "answerId": "w126-1",
+     "text": "read",
+     "correct": false
+    },
+    {
+     "answerId": "w126-2",
+     "text": "sing",
+     "correct": false
+    },
+    {
+     "answerId": "w126-3",
+     "text": "dance",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-270D.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 270D, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w127",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Abilities",
+   "word": 127,
+   "prompt": "I ___ a cat with my crayons.",
+   "answers": [
+    {
+     "answerId": "w127-0",
+     "text": "draw",
+     "correct": true
+    },
+    {
+     "answerId": "w127-1",
+     "text": "sing",
+     "correct": false
+    },
+    {
+     "answerId": "w127-2",
+     "text": "swim",
+     "correct": false
+    },
+    {
+     "answerId": "w127-3",
+     "text": "sleep",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w128",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Weather",
+   "word": 128,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w128-0",
+     "text": "hot",
+     "correct": true
+    },
+    {
+     "answerId": "w128-1",
+     "text": "cold",
+     "correct": false
+    },
+    {
+     "answerId": "w128-2",
+     "text": "rainy",
+     "correct": false
+    },
+    {
+     "answerId": "w128-3",
+     "text": "windy",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F975.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F975, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w129",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Weather",
+   "word": 129,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w129-0",
+     "text": "cold",
+     "correct": true
+    },
+    {
+     "answerId": "w129-1",
+     "text": "hot",
+     "correct": false
+    },
+    {
+     "answerId": "w129-2",
+     "text": "rainy",
+     "correct": false
+    },
+    {
+     "answerId": "w129-3",
+     "text": "sunny",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F976.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F976, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w130",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Weather",
+   "word": 130,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w130-0",
+     "text": "rainy",
+     "correct": true
+    },
+    {
+     "answerId": "w130-1",
+     "text": "sunny",
+     "correct": false
+    },
+    {
+     "answerId": "w130-2",
+     "text": "hot",
+     "correct": false
+    },
+    {
+     "answerId": "w130-3",
+     "text": "cold",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F327.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F327, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w131",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Weather",
+   "word": 131,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w131-0",
+     "text": "sunny",
+     "correct": true
+    },
+    {
+     "answerId": "w131-1",
+     "text": "rainy",
+     "correct": false
+    },
+    {
+     "answerId": "w131-2",
+     "text": "windy",
+     "correct": false
+    },
+    {
+     "answerId": "w131-3",
+     "text": "cold",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-2600.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 2600, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w132",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Weather",
+   "word": 132,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w132-0",
+     "text": "cloudy",
+     "correct": true
+    },
+    {
+     "answerId": "w132-1",
+     "text": "sunny",
+     "correct": false
+    },
+    {
+     "answerId": "w132-2",
+     "text": "hot",
+     "correct": false
+    },
+    {
+     "answerId": "w132-3",
+     "text": "cold",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-2601.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 2601, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w133",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Weather",
+   "word": 133,
+   "prompt": "Fall is ___. It is a little cold.",
+   "answers": [
+    {
+     "answerId": "w133-0",
+     "text": "cool",
+     "correct": true
+    },
+    {
+     "answerId": "w133-1",
+     "text": "desk",
+     "correct": false
+    },
+    {
+     "answerId": "w133-2",
+     "text": "swim",
+     "correct": false
+    },
+    {
+     "answerId": "w133-3",
+     "text": "under",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w134",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Weather",
+   "word": 134,
+   "prompt": "Spring is ___. It is a little hot.",
+   "answers": [
+    {
+     "answerId": "w134-0",
+     "text": "warm",
+     "correct": true
+    },
+    {
+     "answerId": "w134-1",
+     "text": "desk",
+     "correct": false
+    },
+    {
+     "answerId": "w134-2",
+     "text": "read",
+     "correct": false
+    },
+    {
+     "answerId": "w134-3",
+     "text": "by",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w135",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Weather",
+   "word": 135,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w135-0",
+     "text": "windy",
+     "correct": true
+    },
+    {
+     "answerId": "w135-1",
+     "text": "sunny",
+     "correct": false
+    },
+    {
+     "answerId": "w135-2",
+     "text": "rainy",
+     "correct": false
+    },
+    {
+     "answerId": "w135-3",
+     "text": "hot",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F32C.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F32C, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w136",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Holidays",
+   "word": 136,
+   "prompt": "It is Mom's birthday. I write her a ___.",
+   "answers": [
+    {
+     "answerId": "w136-0",
+     "text": "card",
+     "correct": true
+    },
+    {
+     "answerId": "w136-1",
+     "text": "bike",
+     "correct": false
+    },
+    {
+     "answerId": "w136-2",
+     "text": "lake",
+     "correct": false
+    },
+    {
+     "answerId": "w136-3",
+     "text": "pig",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w137",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Holidays",
+   "word": 137,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w137-0",
+     "text": "gift",
+     "correct": true
+    },
+    {
+     "answerId": "w137-1",
+     "text": "card",
+     "correct": false
+    },
+    {
+     "answerId": "w137-2",
+     "text": "flower",
+     "correct": false
+    },
+    {
+     "answerId": "w137-3",
+     "text": "kite",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F381.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F381, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w138",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Holidays",
+   "word": 138,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w138-0",
+     "text": "flower",
+     "correct": true
+    },
+    {
+     "answerId": "w138-1",
+     "text": "gift",
+     "correct": false
+    },
+    {
+     "answerId": "w138-2",
+     "text": "card",
+     "correct": false
+    },
+    {
+     "answerId": "w138-3",
+     "text": "kite",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F337.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F337, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w139",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 139,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w139-0",
+     "text": "home",
+     "correct": true
+    },
+    {
+     "answerId": "w139-1",
+     "text": "bank",
+     "correct": false
+    },
+    {
+     "answerId": "w139-2",
+     "text": "zoo",
+     "correct": false
+    },
+    {
+     "answerId": "w139-3",
+     "text": "school",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F3E0.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F3E0, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w140",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 140,
+   "prompt": "Mom cooks dinner in the ___.",
+   "answers": [
+    {
+     "answerId": "w140-0",
+     "text": "kitchen",
+     "correct": true
+    },
+    {
+     "answerId": "w140-1",
+     "text": "bedroom",
+     "correct": false
+    },
+    {
+     "answerId": "w140-2",
+     "text": "bathroom",
+     "correct": false
+    },
+    {
+     "answerId": "w140-3",
+     "text": "bank",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w141",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 141,
+   "prompt": "I take a bath in the ___.",
+   "answers": [
+    {
+     "answerId": "w141-0",
+     "text": "bathroom",
+     "correct": true
+    },
+    {
+     "answerId": "w141-1",
+     "text": "kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w141-2",
+     "text": "bedroom",
+     "correct": false
+    },
+    {
+     "answerId": "w141-3",
+     "text": "bank",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w142",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 142,
+   "prompt": "I sleep in my ___.",
+   "answers": [
+    {
+     "answerId": "w142-0",
+     "text": "bedroom",
+     "correct": true
+    },
+    {
+     "answerId": "w142-1",
+     "text": "kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w142-2",
+     "text": "bathroom",
+     "correct": false
+    },
+    {
+     "answerId": "w142-3",
+     "text": "bank",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w143",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 143,
+   "prompt": "We sit on the sofa and watch TV in the ___.",
+   "answers": [
+    {
+     "answerId": "w143-0",
+     "text": "living room",
+     "correct": true
+    },
+    {
+     "answerId": "w143-1",
+     "text": "bathroom",
+     "correct": false
+    },
+    {
+     "answerId": "w143-2",
+     "text": "bank",
+     "correct": false
+    },
+    {
+     "answerId": "w143-3",
+     "text": "zoo",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w144",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 144,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w144-0",
+     "text": "bank",
+     "correct": true
+    },
+    {
+     "answerId": "w144-1",
+     "text": "school",
+     "correct": false
+    },
+    {
+     "answerId": "w144-2",
+     "text": "home",
+     "correct": false
+    },
+    {
+     "answerId": "w144-3",
+     "text": "zoo",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F3E6.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F3E6, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w145",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 145,
+   "prompt": "I borrow books from the ___. I give them back next week.",
+   "answers": [
+    {
+     "answerId": "w145-0",
+     "text": "library",
+     "correct": true
+    },
+    {
+     "answerId": "w145-1",
+     "text": "bank",
+     "correct": false
+    },
+    {
+     "answerId": "w145-2",
+     "text": "zoo",
+     "correct": false
+    },
+    {
+     "answerId": "w145-3",
+     "text": "farm",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w146",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 146,
+   "prompt": "I buy a new book at the ___.",
+   "answers": [
+    {
+     "answerId": "w146-0",
+     "text": "bookstore",
+     "correct": true
+    },
+    {
+     "answerId": "w146-1",
+     "text": "bank",
+     "correct": false
+    },
+    {
+     "answerId": "w146-2",
+     "text": "zoo",
+     "correct": false
+    },
+    {
+     "answerId": "w146-3",
+     "text": "farm",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w147",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 147,
+   "prompt": "We see lions and tigers at the ___.",
+   "answers": [
+    {
+     "answerId": "w147-0",
+     "text": "zoo",
+     "correct": true
+    },
+    {
+     "answerId": "w147-1",
+     "text": "bank",
+     "correct": false
+    },
+    {
+     "answerId": "w147-2",
+     "text": "library",
+     "correct": false
+    },
+    {
+     "answerId": "w147-3",
+     "text": "school",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w148",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 148,
+   "prompt": "Cows and pigs live on a ___.",
+   "answers": [
+    {
+     "answerId": "w148-0",
+     "text": "farm",
+     "correct": true
+    },
+    {
+     "answerId": "w148-1",
+     "text": "bank",
+     "correct": false
+    },
+    {
+     "answerId": "w148-2",
+     "text": "library",
+     "correct": false
+    },
+    {
+     "answerId": "w148-3",
+     "text": "school",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w149",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "House & Places",
+   "word": 149,
+   "prompt": "We play on the swings in the ___.",
+   "answers": [
+    {
+     "answerId": "w149-0",
+     "text": "park",
+     "correct": true
+    },
+    {
+     "answerId": "w149-1",
+     "text": "bank",
+     "correct": false
+    },
+    {
+     "answerId": "w149-2",
+     "text": "kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w149-3",
+     "text": "library",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w150",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Transportation",
+   "word": 150,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w150-0",
+     "text": "car",
+     "correct": true
+    },
+    {
+     "answerId": "w150-1",
+     "text": "bus",
+     "correct": false
+    },
+    {
+     "answerId": "w150-2",
+     "text": "bike",
+     "correct": false
+    },
+    {
+     "answerId": "w150-3",
+     "text": "train",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F697.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F697, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w151",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Transportation",
+   "word": 151,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w151-0",
+     "text": "bike",
+     "correct": true
+    },
+    {
+     "answerId": "w151-1",
+     "text": "car",
+     "correct": false
+    },
+    {
+     "answerId": "w151-2",
+     "text": "bus",
+     "correct": false
+    },
+    {
+     "answerId": "w151-3",
+     "text": "plane",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F6B2.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F6B2, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w152",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Transportation",
+   "word": 152,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w152-0",
+     "text": "bus",
+     "correct": true
+    },
+    {
+     "answerId": "w152-1",
+     "text": "bike",
+     "correct": false
+    },
+    {
+     "answerId": "w152-2",
+     "text": "plane",
+     "correct": false
+    },
+    {
+     "answerId": "w152-3",
+     "text": "ship",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F68C.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F68C, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w153",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Transportation",
+   "word": 153,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w153-0",
+     "text": "train",
+     "correct": true
+    },
+    {
+     "answerId": "w153-1",
+     "text": "bus",
+     "correct": false
+    },
+    {
+     "answerId": "w153-2",
+     "text": "car",
+     "correct": false
+    },
+    {
+     "answerId": "w153-3",
+     "text": "plane",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F686.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F686, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w154",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Transportation",
+   "word": 154,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w154-0",
+     "text": "taxi",
+     "correct": true
+    },
+    {
+     "answerId": "w154-1",
+     "text": "bus",
+     "correct": false
+    },
+    {
+     "answerId": "w154-2",
+     "text": "bike",
+     "correct": false
+    },
+    {
+     "answerId": "w154-3",
+     "text": "plane",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F695.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F695, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w155",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Transportation",
+   "word": 155,
+   "prompt": "I don't take the bus. I walk. I go to school ___.",
+   "answers": [
+    {
+     "answerId": "w155-0",
+     "text": "on foot",
+     "correct": true
+    },
+    {
+     "answerId": "w155-1",
+     "text": "kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w155-2",
+     "text": "sunny",
+     "correct": false
+    },
+    {
+     "answerId": "w155-3",
+     "text": "happy",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w156",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Transportation",
+   "word": 156,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w156-0",
+     "text": "MRT",
+     "correct": true
+    },
+    {
+     "answerId": "w156-1",
+     "text": "bus",
+     "correct": false
+    },
+    {
+     "answerId": "w156-2",
+     "text": "plane",
+     "correct": false
+    },
+    {
+     "answerId": "w156-3",
+     "text": "bike",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F687.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F687, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w157",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Transportation",
+   "word": 157,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w157-0",
+     "text": "plane",
+     "correct": true
+    },
+    {
+     "answerId": "w157-1",
+     "text": "bus",
+     "correct": false
+    },
+    {
+     "answerId": "w157-2",
+     "text": "car",
+     "correct": false
+    },
+    {
+     "answerId": "w157-3",
+     "text": "bike",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-2708.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 2708, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w158",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Transportation",
+   "word": 158,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w158-0",
+     "text": "ship",
+     "correct": true
+    },
+    {
+     "answerId": "w158-1",
+     "text": "bus",
+     "correct": false
+    },
+    {
+     "answerId": "w158-2",
+     "text": "plane",
+     "correct": false
+    },
+    {
+     "answerId": "w158-3",
+     "text": "car",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F6A2.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F6A2, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w159",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Transportation",
+   "word": 159,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w159-0",
+     "text": "boat",
+     "correct": true
+    },
+    {
+     "answerId": "w159-1",
+     "text": "bus",
+     "correct": false
+    },
+    {
+     "answerId": "w159-2",
+     "text": "plane",
+     "correct": false
+    },
+    {
+     "answerId": "w159-3",
+     "text": "car",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-26F5.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 26F5, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w160",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 160,
+   "prompt": "What ___ is it? It's 3 o'clock.",
+   "answers": [
+    {
+     "answerId": "w160-0",
+     "text": "time",
+     "correct": true
+    },
+    {
+     "answerId": "w160-1",
+     "text": "color",
+     "correct": false
+    },
+    {
+     "answerId": "w160-2",
+     "text": "name",
+     "correct": false
+    },
+    {
+     "answerId": "w160-3",
+     "text": "Monday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w161",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 161,
+   "prompt": "What ___ is it today? It's Monday.",
+   "answers": [
+    {
+     "answerId": "w161-0",
+     "text": "day",
+     "correct": true
+    },
+    {
+     "answerId": "w161-1",
+     "text": "color",
+     "correct": false
+    },
+    {
+     "answerId": "w161-2",
+     "text": "name",
+     "correct": false
+    },
+    {
+     "answerId": "w161-3",
+     "text": "time",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w162",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 162,
+   "prompt": "The moon is out. I sleep at ___.",
+   "answers": [
+    {
+     "answerId": "w162-0",
+     "text": "night",
+     "correct": true
+    },
+    {
+     "answerId": "w162-1",
+     "text": "desk",
+     "correct": false
+    },
+    {
+     "answerId": "w162-2",
+     "text": "swim",
+     "correct": false
+    },
+    {
+     "answerId": "w162-3",
+     "text": "happy",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w163",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 163,
+   "prompt": "There are seven days in a ___.",
+   "answers": [
+    {
+     "answerId": "w163-0",
+     "text": "week",
+     "correct": true
+    },
+    {
+     "answerId": "w163-1",
+     "text": "kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w163-2",
+     "text": "color",
+     "correct": false
+    },
+    {
+     "answerId": "w163-3",
+     "text": "Sunday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w164",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 164,
+   "prompt": "___ is Monday. Tomorrow is Tuesday.",
+   "answers": [
+    {
+     "answerId": "w164-0",
+     "text": "today",
+     "correct": true
+    },
+    {
+     "answerId": "w164-1",
+     "text": "Winter",
+     "correct": false
+    },
+    {
+     "answerId": "w164-2",
+     "text": "Kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w164-3",
+     "text": "Friday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w165",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 165,
+   "prompt": "Saturday, ___, Monday",
+   "answers": [
+    {
+     "answerId": "w165-0",
+     "text": "Sunday",
+     "correct": true
+    },
+    {
+     "answerId": "w165-1",
+     "text": "Tuesday",
+     "correct": false
+    },
+    {
+     "answerId": "w165-2",
+     "text": "Wednesday",
+     "correct": false
+    },
+    {
+     "answerId": "w165-3",
+     "text": "Friday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w166",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 166,
+   "prompt": "Sunday, ___, Tuesday",
+   "answers": [
+    {
+     "answerId": "w166-0",
+     "text": "Monday",
+     "correct": true
+    },
+    {
+     "answerId": "w166-1",
+     "text": "Wednesday",
+     "correct": false
+    },
+    {
+     "answerId": "w166-2",
+     "text": "Thursday",
+     "correct": false
+    },
+    {
+     "answerId": "w166-3",
+     "text": "Saturday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w167",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 167,
+   "prompt": "Monday, ___, Wednesday",
+   "answers": [
+    {
+     "answerId": "w167-0",
+     "text": "Tuesday",
+     "correct": true
+    },
+    {
+     "answerId": "w167-1",
+     "text": "Thursday",
+     "correct": false
+    },
+    {
+     "answerId": "w167-2",
+     "text": "Friday",
+     "correct": false
+    },
+    {
+     "answerId": "w167-3",
+     "text": "Sunday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w168",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 168,
+   "prompt": "Tuesday, ___, Thursday",
+   "answers": [
+    {
+     "answerId": "w168-0",
+     "text": "Wednesday",
+     "correct": true
+    },
+    {
+     "answerId": "w168-1",
+     "text": "Friday",
+     "correct": false
+    },
+    {
+     "answerId": "w168-2",
+     "text": "Saturday",
+     "correct": false
+    },
+    {
+     "answerId": "w168-3",
+     "text": "Monday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w169",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 169,
+   "prompt": "Wednesday, ___, Friday",
+   "answers": [
+    {
+     "answerId": "w169-0",
+     "text": "Thursday",
+     "correct": true
+    },
+    {
+     "answerId": "w169-1",
+     "text": "Saturday",
+     "correct": false
+    },
+    {
+     "answerId": "w169-2",
+     "text": "Sunday",
+     "correct": false
+    },
+    {
+     "answerId": "w169-3",
+     "text": "Tuesday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w170",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 170,
+   "prompt": "Thursday, ___, Saturday",
+   "answers": [
+    {
+     "answerId": "w170-0",
+     "text": "Friday",
+     "correct": true
+    },
+    {
+     "answerId": "w170-1",
+     "text": "Sunday",
+     "correct": false
+    },
+    {
+     "answerId": "w170-2",
+     "text": "Monday",
+     "correct": false
+    },
+    {
+     "answerId": "w170-3",
+     "text": "Wednesday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w171",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 171,
+   "prompt": "Friday, ___, Sunday",
+   "answers": [
+    {
+     "answerId": "w171-0",
+     "text": "Saturday",
+     "correct": true
+    },
+    {
+     "answerId": "w171-1",
+     "text": "Monday",
+     "correct": false
+    },
+    {
+     "answerId": "w171-2",
+     "text": "Tuesday",
+     "correct": false
+    },
+    {
+     "answerId": "w171-3",
+     "text": "Thursday",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w172",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 172,
+   "prompt": "winter, ___, summer",
+   "answers": [
+    {
+     "answerId": "w172-0",
+     "text": "spring",
+     "correct": true
+    },
+    {
+     "answerId": "w172-1",
+     "text": "summer",
+     "correct": false
+    },
+    {
+     "answerId": "w172-2",
+     "text": "fall",
+     "correct": false
+    },
+    {
+     "answerId": "w172-3",
+     "text": "winter",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w173",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 173,
+   "prompt": "spring, ___, fall",
+   "answers": [
+    {
+     "answerId": "w173-0",
+     "text": "summer",
+     "correct": true
+    },
+    {
+     "answerId": "w173-1",
+     "text": "fall",
+     "correct": false
+    },
+    {
+     "answerId": "w173-2",
+     "text": "winter",
+     "correct": false
+    },
+    {
+     "answerId": "w173-3",
+     "text": "spring",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w174",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 174,
+   "prompt": "summer, ___, winter",
+   "answers": [
+    {
+     "answerId": "w174-0",
+     "text": "fall",
+     "correct": true
+    },
+    {
+     "answerId": "w174-1",
+     "text": "winter",
+     "correct": false
+    },
+    {
+     "answerId": "w174-2",
+     "text": "spring",
+     "correct": false
+    },
+    {
+     "answerId": "w174-3",
+     "text": "summer",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w175",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Time, Days & Seasons",
+   "word": 175,
+   "prompt": "fall, ___, spring",
+   "answers": [
+    {
+     "answerId": "w175-0",
+     "text": "winter",
+     "correct": true
+    },
+    {
+     "answerId": "w175-1",
+     "text": "spring",
+     "correct": false
+    },
+    {
+     "answerId": "w175-2",
+     "text": "summer",
+     "correct": false
+    },
+    {
+     "answerId": "w175-3",
+     "text": "fall",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w176",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Nature",
+   "word": 176,
+   "prompt": "There is a big ___ in the park. Ducks swim in it.",
+   "answers": [
+    {
+     "answerId": "w176-0",
+     "text": "lake",
+     "correct": true
+    },
+    {
+     "answerId": "w176-1",
+     "text": "bank",
+     "correct": false
+    },
+    {
+     "answerId": "w176-2",
+     "text": "desk",
+     "correct": false
+    },
+    {
+     "answerId": "w176-3",
+     "text": "kitchen",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w177",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Nature",
+   "word": 177,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w177-0",
+     "text": "sea",
+     "correct": true
+    },
+    {
+     "answerId": "w177-1",
+     "text": "sun",
+     "correct": false
+    },
+    {
+     "answerId": "w177-2",
+     "text": "moon",
+     "correct": false
+    },
+    {
+     "answerId": "w177-3",
+     "text": "star",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F30A.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F30A, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w178",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Nature",
+   "word": 178,
+   "prompt": "The ___ is hot and bright in the day.",
+   "answers": [
+    {
+     "answerId": "w178-0",
+     "text": "sun",
+     "correct": true
+    },
+    {
+     "answerId": "w178-1",
+     "text": "moon",
+     "correct": false
+    },
+    {
+     "answerId": "w178-2",
+     "text": "lake",
+     "correct": false
+    },
+    {
+     "answerId": "w178-3",
+     "text": "sea",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w179",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Nature",
+   "word": 179,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w179-0",
+     "text": "moon",
+     "correct": true
+    },
+    {
+     "answerId": "w179-1",
+     "text": "sun",
+     "correct": false
+    },
+    {
+     "answerId": "w179-2",
+     "text": "star",
+     "correct": false
+    },
+    {
+     "answerId": "w179-3",
+     "text": "sea",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F319.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F319, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w180",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Nature",
+   "word": 180,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w180-0",
+     "text": "star",
+     "correct": true
+    },
+    {
+     "answerId": "w180-1",
+     "text": "sun",
+     "correct": false
+    },
+    {
+     "answerId": "w180-2",
+     "text": "moon",
+     "correct": false
+    },
+    {
+     "answerId": "w180-3",
+     "text": "sea",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-2B50.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 2B50, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w181",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 181,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w181-0",
+     "text": "sick",
+     "correct": true
+    },
+    {
+     "answerId": "w181-1",
+     "text": "happy",
+     "correct": false
+    },
+    {
+     "answerId": "w181-2",
+     "text": "angry",
+     "correct": false
+    },
+    {
+     "answerId": "w181-3",
+     "text": "sad",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F912.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F912, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w182",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 182,
+   "prompt": "I am hot. My temperature is 39 °C. I have a ___.",
+   "answers": [
+    {
+     "answerId": "w182-0",
+     "text": "fever",
+     "correct": true
+    },
+    {
+     "answerId": "w182-1",
+     "text": "pen",
+     "correct": false
+    },
+    {
+     "answerId": "w182-2",
+     "text": "bank",
+     "correct": false
+    },
+    {
+     "answerId": "w182-3",
+     "text": "lake",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w183",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 183,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w183-0",
+     "text": "ear",
+     "correct": true
+    },
+    {
+     "answerId": "w183-1",
+     "text": "eye",
+     "correct": false
+    },
+    {
+     "answerId": "w183-2",
+     "text": "mouth",
+     "correct": false
+    },
+    {
+     "answerId": "w183-3",
+     "text": "nose",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F442.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F442, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w184",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 184,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w184-0",
+     "text": "eye",
+     "correct": true
+    },
+    {
+     "answerId": "w184-1",
+     "text": "mouth",
+     "correct": false
+    },
+    {
+     "answerId": "w184-2",
+     "text": "nose",
+     "correct": false
+    },
+    {
+     "answerId": "w184-3",
+     "text": "leg",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F441.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F441, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w185",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 185,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w185-0",
+     "text": "mouth",
+     "correct": true
+    },
+    {
+     "answerId": "w185-1",
+     "text": "nose",
+     "correct": false
+    },
+    {
+     "answerId": "w185-2",
+     "text": "leg",
+     "correct": false
+    },
+    {
+     "answerId": "w185-3",
+     "text": "ear",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F444.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F444, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w186",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 186,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w186-0",
+     "text": "nose",
+     "correct": true
+    },
+    {
+     "answerId": "w186-1",
+     "text": "leg",
+     "correct": false
+    },
+    {
+     "answerId": "w186-2",
+     "text": "ear",
+     "correct": false
+    },
+    {
+     "answerId": "w186-3",
+     "text": "eye",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F443.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F443, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w187",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 187,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w187-0",
+     "text": "leg",
+     "correct": true
+    },
+    {
+     "answerId": "w187-1",
+     "text": "ear",
+     "correct": false
+    },
+    {
+     "answerId": "w187-2",
+     "text": "eye",
+     "correct": false
+    },
+    {
+     "answerId": "w187-3",
+     "text": "mouth",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F9B5.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F9B5, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w188",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 188,
+   "prompt": "I wear a hat on my ___.",
+   "answers": [
+    {
+     "answerId": "w188-0",
+     "text": "head",
+     "correct": true
+    },
+    {
+     "answerId": "w188-1",
+     "text": "leg",
+     "correct": false
+    },
+    {
+     "answerId": "w188-2",
+     "text": "ear",
+     "correct": false
+    },
+    {
+     "answerId": "w188-3",
+     "text": "mouth",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w189",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 189,
+   "prompt": "I brush my long ___ in the morning.",
+   "answers": [
+    {
+     "answerId": "w189-0",
+     "text": "hair",
+     "correct": true
+    },
+    {
+     "answerId": "w189-1",
+     "text": "ear",
+     "correct": false
+    },
+    {
+     "answerId": "w189-2",
+     "text": "leg",
+     "correct": false
+    },
+    {
+     "answerId": "w189-3",
+     "text": "nose",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w190",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 190,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w190-0",
+     "text": "hand",
+     "correct": true
+    },
+    {
+     "answerId": "w190-1",
+     "text": "leg",
+     "correct": false
+    },
+    {
+     "answerId": "w190-2",
+     "text": "ear",
+     "correct": false
+    },
+    {
+     "answerId": "w190-3",
+     "text": "face",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-270B.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 270B, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w191",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Health & Body",
+   "word": 191,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w191-0",
+     "text": "face",
+     "correct": true
+    },
+    {
+     "answerId": "w191-1",
+     "text": "hand",
+     "correct": false
+    },
+    {
+     "answerId": "w191-2",
+     "text": "leg",
+     "correct": false
+    },
+    {
+     "answerId": "w191-3",
+     "text": "ear",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F642.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F642, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w192",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 192,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w192-0",
+     "text": "jacket",
+     "correct": true
+    },
+    {
+     "answerId": "w192-1",
+     "text": "shirt",
+     "correct": false
+    },
+    {
+     "answerId": "w192-2",
+     "text": "dress",
+     "correct": false
+    },
+    {
+     "answerId": "w192-3",
+     "text": "socks",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F9E5.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F9E5, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w193",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 193,
+   "prompt": "It's very cold. I wear a long, warm ___.",
+   "answers": [
+    {
+     "answerId": "w193-0",
+     "text": "coat",
+     "correct": true
+    },
+    {
+     "answerId": "w193-1",
+     "text": "shorts",
+     "correct": false
+    },
+    {
+     "answerId": "w193-2",
+     "text": "cake",
+     "correct": false
+    },
+    {
+     "answerId": "w193-3",
+     "text": "bike",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w194",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 194,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w194-0",
+     "text": "shirt",
+     "correct": true
+    },
+    {
+     "answerId": "w194-1",
+     "text": "socks",
+     "correct": false
+    },
+    {
+     "answerId": "w194-2",
+     "text": "shoes",
+     "correct": false
+    },
+    {
+     "answerId": "w194-3",
+     "text": "dress",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F454.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F454, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w195",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 195,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w195-0",
+     "text": "T-shirt",
+     "correct": true
+    },
+    {
+     "answerId": "w195-1",
+     "text": "socks",
+     "correct": false
+    },
+    {
+     "answerId": "w195-2",
+     "text": "shoes",
+     "correct": false
+    },
+    {
+     "answerId": "w195-3",
+     "text": "jeans",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F455.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F455, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w196",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 196,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w196-0",
+     "text": "jeans",
+     "correct": true
+    },
+    {
+     "answerId": "w196-1",
+     "text": "socks",
+     "correct": false
+    },
+    {
+     "answerId": "w196-2",
+     "text": "dress",
+     "correct": false
+    },
+    {
+     "answerId": "w196-3",
+     "text": "shoes",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F456.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F456, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w197",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 197,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w197-0",
+     "text": "dress",
+     "correct": true
+    },
+    {
+     "answerId": "w197-1",
+     "text": "socks",
+     "correct": false
+    },
+    {
+     "answerId": "w197-2",
+     "text": "jeans",
+     "correct": false
+    },
+    {
+     "answerId": "w197-3",
+     "text": "shoes",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F457.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F457, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w198",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 198,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w198-0",
+     "text": "shorts",
+     "correct": true
+    },
+    {
+     "answerId": "w198-1",
+     "text": "socks",
+     "correct": false
+    },
+    {
+     "answerId": "w198-2",
+     "text": "shoes",
+     "correct": false
+    },
+    {
+     "answerId": "w198-3",
+     "text": "dress",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1FA73.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1FA73, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w199",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 199,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w199-0",
+     "text": "skirt",
+     "correct": true
+    },
+    {
+     "answerId": "w199-1",
+     "text": "shoes",
+     "correct": false
+    },
+    {
+     "answerId": "w199-2",
+     "text": "socks",
+     "correct": false
+    },
+    {
+     "answerId": "w199-3",
+     "text": "jacket",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "drawn-skirt.svg"
+   }
+  },
+  {
+   "itemId": "w200",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 200,
+   "prompt": "In winter I wear long ___, not shorts.",
+   "answers": [
+    {
+     "answerId": "w200-0",
+     "text": "pants",
+     "correct": true
+    },
+    {
+     "answerId": "w200-1",
+     "text": "shoes",
+     "correct": false
+    },
+    {
+     "answerId": "w200-2",
+     "text": "kite",
+     "correct": false
+    },
+    {
+     "answerId": "w200-3",
+     "text": "bag",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w201",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 201,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w201-0",
+     "text": "shoes",
+     "correct": true
+    },
+    {
+     "answerId": "w201-1",
+     "text": "socks",
+     "correct": false
+    },
+    {
+     "answerId": "w201-2",
+     "text": "shirt",
+     "correct": false
+    },
+    {
+     "answerId": "w201-3",
+     "text": "dress",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F45F.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F45F, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w202",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Clothing",
+   "word": 202,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w202-0",
+     "text": "socks",
+     "correct": true
+    },
+    {
+     "answerId": "w202-1",
+     "text": "shoes",
+     "correct": false
+    },
+    {
+     "answerId": "w202-2",
+     "text": "shirt",
+     "correct": false
+    },
+    {
+     "answerId": "w202-3",
+     "text": "dress",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F9E6.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F9E6, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w203",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Daily Routines",
+   "word": 203,
+   "prompt": "I ___ at 6:30 in the morning and wash my face.",
+   "answers": [
+    {
+     "answerId": "w203-0",
+     "text": "get up",
+     "correct": true
+    },
+    {
+     "answerId": "w203-1",
+     "text": "go to bed",
+     "correct": false
+    },
+    {
+     "answerId": "w203-2",
+     "text": "go home",
+     "correct": false
+    },
+    {
+     "answerId": "w203-3",
+     "text": "do my homework",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w204",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Daily Routines",
+   "word": 204,
+   "prompt": "After school, I ___ at my desk.",
+   "answers": [
+    {
+     "answerId": "w204-0",
+     "text": "do my homework",
+     "correct": true
+    },
+    {
+     "answerId": "w204-1",
+     "text": "go to bed",
+     "correct": false
+    },
+    {
+     "answerId": "w204-2",
+     "text": "get up",
+     "correct": false
+    },
+    {
+     "answerId": "w204-3",
+     "text": "go home",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w205",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Daily Routines",
+   "word": 205,
+   "prompt": "I ___ at 7:30. I take the bus to my classroom.",
+   "answers": [
+    {
+     "answerId": "w205-0",
+     "text": "go to school",
+     "correct": true
+    },
+    {
+     "answerId": "w205-1",
+     "text": "go to bed",
+     "correct": false
+    },
+    {
+     "answerId": "w205-2",
+     "text": "do my homework",
+     "correct": false
+    },
+    {
+     "answerId": "w205-3",
+     "text": "cook",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w206",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Daily Routines",
+   "word": 206,
+   "prompt": "It's 9:00 at night. I'm sleepy. I ___.",
+   "answers": [
+    {
+     "answerId": "w206-0",
+     "text": "go to bed",
+     "correct": true
+    },
+    {
+     "answerId": "w206-1",
+     "text": "get up",
+     "correct": false
+    },
+    {
+     "answerId": "w206-2",
+     "text": "go to school",
+     "correct": false
+    },
+    {
+     "answerId": "w206-3",
+     "text": "cook",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w207",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Daily Routines",
+   "word": 207,
+   "prompt": "School is over at 4:00. I take the bus and ___ to my family.",
+   "answers": [
+    {
+     "answerId": "w207-0",
+     "text": "go home",
+     "correct": true
+    },
+    {
+     "answerId": "w207-1",
+     "text": "get up",
+     "correct": false
+    },
+    {
+     "answerId": "w207-2",
+     "text": "cook",
+     "correct": false
+    },
+    {
+     "answerId": "w207-3",
+     "text": "do my homework",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w208",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Pronouns",
+   "word": 208,
+   "prompt": "Hello! ___ Tom. What's your name?",
+   "answers": [
+    {
+     "answerId": "w208-0",
+     "text": "I am",
+     "correct": true
+    },
+    {
+     "answerId": "w208-1",
+     "text": "You are",
+     "correct": false
+    },
+    {
+     "answerId": "w208-2",
+     "text": "They are",
+     "correct": false
+    },
+    {
+     "answerId": "w208-3",
+     "text": "We are",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w209",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Pronouns",
+   "word": 209,
+   "prompt": "Tom, ___ my best friend.",
+   "answers": [
+    {
+     "answerId": "w209-0",
+     "text": "you are",
+     "correct": true
+    },
+    {
+     "answerId": "w209-1",
+     "text": "I am",
+     "correct": false
+    },
+    {
+     "answerId": "w209-2",
+     "text": "they are",
+     "correct": false
+    },
+    {
+     "answerId": "w209-3",
+     "text": "it is",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w210",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Pronouns",
+   "word": 210,
+   "prompt": "This is my dad. ___ a doctor.",
+   "answers": [
+    {
+     "answerId": "w210-0",
+     "text": "He is",
+     "correct": true
+    },
+    {
+     "answerId": "w210-1",
+     "text": "She is",
+     "correct": false
+    },
+    {
+     "answerId": "w210-2",
+     "text": "They are",
+     "correct": false
+    },
+    {
+     "answerId": "w210-3",
+     "text": "We are",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w211",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Pronouns",
+   "word": 211,
+   "prompt": "This is my mom. ___ a teacher.",
+   "answers": [
+    {
+     "answerId": "w211-0",
+     "text": "She is",
+     "correct": true
+    },
+    {
+     "answerId": "w211-1",
+     "text": "He is",
+     "correct": false
+    },
+    {
+     "answerId": "w211-2",
+     "text": "They are",
+     "correct": false
+    },
+    {
+     "answerId": "w211-3",
+     "text": "We are",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w212",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Pronouns",
+   "word": 212,
+   "prompt": "Look at my bag. ___ new.",
+   "answers": [
+    {
+     "answerId": "w212-0",
+     "text": "It is",
+     "correct": true
+    },
+    {
+     "answerId": "w212-1",
+     "text": "They are",
+     "correct": false
+    },
+    {
+     "answerId": "w212-2",
+     "text": "We are",
+     "correct": false
+    },
+    {
+     "answerId": "w212-3",
+     "text": "He is",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w213",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Pronouns",
+   "word": 213,
+   "prompt": "Amy and I are friends. ___ in the same class.",
+   "answers": [
+    {
+     "answerId": "w213-0",
+     "text": "We are",
+     "correct": true
+    },
+    {
+     "answerId": "w213-1",
+     "text": "They are",
+     "correct": false
+    },
+    {
+     "answerId": "w213-2",
+     "text": "He is",
+     "correct": false
+    },
+    {
+     "answerId": "w213-3",
+     "text": "She is",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w214",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Pronouns",
+   "word": 214,
+   "prompt": "Tom and Ben are my friends. ___ students.",
+   "answers": [
+    {
+     "answerId": "w214-0",
+     "text": "They are",
+     "correct": true
+    },
+    {
+     "answerId": "w214-1",
+     "text": "He is",
+     "correct": false
+    },
+    {
+     "answerId": "w214-2",
+     "text": "She is",
+     "correct": false
+    },
+    {
+     "answerId": "w214-3",
+     "text": "It is",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w215",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Helping Words",
+   "word": 215,
+   "prompt": "Birds ___ fly.",
+   "answers": [
+    {
+     "answerId": "w215-0",
+     "text": "can",
+     "correct": true
+    },
+    {
+     "answerId": "w215-1",
+     "text": "is",
+     "correct": false
+    },
+    {
+     "answerId": "w215-2",
+     "text": "are",
+     "correct": false
+    },
+    {
+     "answerId": "w215-3",
+     "text": "am",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w216",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Helping Words",
+   "word": 216,
+   "prompt": "___ you like apples? Yes, I do.",
+   "answers": [
+    {
+     "answerId": "w216-0",
+     "text": "Do",
+     "correct": true
+    },
+    {
+     "answerId": "w216-1",
+     "text": "Is",
+     "correct": false
+    },
+    {
+     "answerId": "w216-2",
+     "text": "Are",
+     "correct": false
+    },
+    {
+     "answerId": "w216-3",
+     "text": "Am",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w217",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Helping Words",
+   "word": 217,
+   "prompt": "___ I come in? Yes, you may.",
+   "answers": [
+    {
+     "answerId": "w217-0",
+     "text": "May",
+     "correct": true
+    },
+    {
+     "answerId": "w217-1",
+     "text": "Do",
+     "correct": false
+    },
+    {
+     "answerId": "w217-2",
+     "text": "Is",
+     "correct": false
+    },
+    {
+     "answerId": "w217-3",
+     "text": "Are",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w218",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "This, That, A",
+   "word": 218,
+   "prompt": "___ is my pen. It is here in my hand.",
+   "answers": [
+    {
+     "answerId": "w218-0",
+     "text": "This",
+     "correct": true
+    },
+    {
+     "answerId": "w218-1",
+     "text": "Those",
+     "correct": false
+    },
+    {
+     "answerId": "w218-2",
+     "text": "We",
+     "correct": false
+    },
+    {
+     "answerId": "w218-3",
+     "text": "They",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w219",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "This, That, A",
+   "word": 219,
+   "prompt": "I have ___ apple.",
+   "answers": [
+    {
+     "answerId": "w219-0",
+     "text": "an",
+     "correct": true
+    },
+    {
+     "answerId": "w219-1",
+     "text": "is",
+     "correct": false
+    },
+    {
+     "answerId": "w219-2",
+     "text": "at",
+     "correct": false
+    },
+    {
+     "answerId": "w219-3",
+     "text": "on",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w220",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "This, That, A",
+   "word": 220,
+   "prompt": "Look over there! ___ is my school.",
+   "answers": [
+    {
+     "answerId": "w220-0",
+     "text": "That",
+     "correct": true
+    },
+    {
+     "answerId": "w220-1",
+     "text": "These",
+     "correct": false
+    },
+    {
+     "answerId": "w220-2",
+     "text": "We",
+     "correct": false
+    },
+    {
+     "answerId": "w220-3",
+     "text": "They",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w221",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Question Words",
+   "word": 221,
+   "prompt": "___ is she? She is my sister.",
+   "answers": [
+    {
+     "answerId": "w221-0",
+     "text": "Who",
+     "correct": true
+    },
+    {
+     "answerId": "w221-1",
+     "text": "Where",
+     "correct": false
+    },
+    {
+     "answerId": "w221-2",
+     "text": "When",
+     "correct": false
+    },
+    {
+     "answerId": "w221-3",
+     "text": "How many",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w222",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Question Words",
+   "word": 222,
+   "prompt": "___ is this? It's a pen.",
+   "answers": [
+    {
+     "answerId": "w222-0",
+     "text": "What",
+     "correct": true
+    },
+    {
+     "answerId": "w222-1",
+     "text": "Who",
+     "correct": false
+    },
+    {
+     "answerId": "w222-2",
+     "text": "Where",
+     "correct": false
+    },
+    {
+     "answerId": "w222-3",
+     "text": "When",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w223",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Question Words",
+   "word": 223,
+   "prompt": "___ are you? I'm fine.",
+   "answers": [
+    {
+     "answerId": "w223-0",
+     "text": "How",
+     "correct": true
+    },
+    {
+     "answerId": "w223-1",
+     "text": "Who",
+     "correct": false
+    },
+    {
+     "answerId": "w223-2",
+     "text": "Where",
+     "correct": false
+    },
+    {
+     "answerId": "w223-3",
+     "text": "What",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w224",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Question Words",
+   "word": 224,
+   "prompt": "___ is my bag? It's under the desk.",
+   "answers": [
+    {
+     "answerId": "w224-0",
+     "text": "Where",
+     "correct": true
+    },
+    {
+     "answerId": "w224-1",
+     "text": "Who",
+     "correct": false
+    },
+    {
+     "answerId": "w224-2",
+     "text": "How",
+     "correct": false
+    },
+    {
+     "answerId": "w224-3",
+     "text": "When",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w225",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Question Words",
+   "word": 225,
+   "prompt": "___ cats do you have? Two.",
+   "answers": [
+    {
+     "answerId": "w225-0",
+     "text": "How many",
+     "correct": true
+    },
+    {
+     "answerId": "w225-1",
+     "text": "Who",
+     "correct": false
+    },
+    {
+     "answerId": "w225-2",
+     "text": "Where",
+     "correct": false
+    },
+    {
+     "answerId": "w225-3",
+     "text": "When",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w226",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Question Words",
+   "word": 226,
+   "prompt": "___ is the cake? It's 50 dollars.",
+   "answers": [
+    {
+     "answerId": "w226-0",
+     "text": "How much",
+     "correct": true
+    },
+    {
+     "answerId": "w226-1",
+     "text": "Who",
+     "correct": false
+    },
+    {
+     "answerId": "w226-2",
+     "text": "Where",
+     "correct": false
+    },
+    {
+     "answerId": "w226-3",
+     "text": "When",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w227",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Question Words",
+   "word": 227,
+   "prompt": "___ is your birthday? It's in May.",
+   "answers": [
+    {
+     "answerId": "w227-0",
+     "text": "When",
+     "correct": true
+    },
+    {
+     "answerId": "w227-1",
+     "text": "Who",
+     "correct": false
+    },
+    {
+     "answerId": "w227-2",
+     "text": "How many",
+     "correct": false
+    },
+    {
+     "answerId": "w227-3",
+     "text": "Where",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w228",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Nouns",
+   "word": 228,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w228-0",
+     "text": "box",
+     "correct": true
+    },
+    {
+     "answerId": "w228-1",
+     "text": "bag",
+     "correct": false
+    },
+    {
+     "answerId": "w228-2",
+     "text": "cup",
+     "correct": false
+    },
+    {
+     "answerId": "w228-3",
+     "text": "key",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F4E6.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F4E6, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w229",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Nouns",
+   "word": 229,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w229-0",
+     "text": "bag",
+     "correct": true
+    },
+    {
+     "answerId": "w229-1",
+     "text": "box",
+     "correct": false
+    },
+    {
+     "answerId": "w229-2",
+     "text": "cup",
+     "correct": false
+    },
+    {
+     "answerId": "w229-3",
+     "text": "key",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F45C.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F45C, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w230",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Nouns",
+   "word": 230,
+   "prompt": "What's your ___? I'm Amy.",
+   "answers": [
+    {
+     "answerId": "w230-0",
+     "text": "name",
+     "correct": true
+    },
+    {
+     "answerId": "w230-1",
+     "text": "color",
+     "correct": false
+    },
+    {
+     "answerId": "w230-2",
+     "text": "time",
+     "correct": false
+    },
+    {
+     "answerId": "w230-3",
+     "text": "day",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w231",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Nouns",
+   "word": 231,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w231-0",
+     "text": "dollar",
+     "correct": true
+    },
+    {
+     "answerId": "w231-1",
+     "text": "card",
+     "correct": false
+    },
+    {
+     "answerId": "w231-2",
+     "text": "box",
+     "correct": false
+    },
+    {
+     "answerId": "w231-3",
+     "text": "key",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F4B5.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F4B5, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w232",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Nouns",
+   "word": 232,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w232-0",
+     "text": "cup",
+     "correct": true
+    },
+    {
+     "answerId": "w232-1",
+     "text": "box",
+     "correct": false
+    },
+    {
+     "answerId": "w232-2",
+     "text": "bag",
+     "correct": false
+    },
+    {
+     "answerId": "w232-3",
+     "text": "key",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F964.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F964, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w233",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Nouns",
+   "word": 233,
+   "prompt": "I live in Taipei. I am from ___.",
+   "answers": [
+    {
+     "answerId": "w233-0",
+     "text": "Taiwan",
+     "correct": true
+    },
+    {
+     "answerId": "w233-1",
+     "text": "Monday",
+     "correct": false
+    },
+    {
+     "answerId": "w233-2",
+     "text": "kitchen",
+     "correct": false
+    },
+    {
+     "answerId": "w233-3",
+     "text": "winter",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w234",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Prepositions",
+   "word": 234,
+   "prompt": "Where is the ball? It is ___ the box.",
+   "answers": [
+    {
+     "answerId": "w234-0",
+     "text": "in",
+     "correct": true
+    },
+    {
+     "answerId": "w234-1",
+     "text": "on",
+     "correct": false
+    },
+    {
+     "answerId": "w234-2",
+     "text": "under",
+     "correct": false
+    },
+    {
+     "answerId": "w234-3",
+     "text": "next to",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "drawn-in.svg"
+   }
+  },
+  {
+   "itemId": "w235",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Prepositions",
+   "word": 235,
+   "prompt": "Where is the ball? It is ___ the box.",
+   "answers": [
+    {
+     "answerId": "w235-0",
+     "text": "on",
+     "correct": true
+    },
+    {
+     "answerId": "w235-1",
+     "text": "in",
+     "correct": false
+    },
+    {
+     "answerId": "w235-2",
+     "text": "under",
+     "correct": false
+    },
+    {
+     "answerId": "w235-3",
+     "text": "next to",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "drawn-on.svg"
+   }
+  },
+  {
+   "itemId": "w236",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Prepositions",
+   "word": 236,
+   "prompt": "I am ___ school now.",
+   "answers": [
+    {
+     "answerId": "w236-0",
+     "text": "at",
+     "correct": true
+    },
+    {
+     "answerId": "w236-1",
+     "text": "under",
+     "correct": false
+    },
+    {
+     "answerId": "w236-2",
+     "text": "on",
+     "correct": false
+    },
+    {
+     "answerId": "w236-3",
+     "text": "from",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w237",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Prepositions",
+   "word": 237,
+   "prompt": "I go to school ___ bus.",
+   "answers": [
+    {
+     "answerId": "w237-0",
+     "text": "by",
+     "correct": true
+    },
+    {
+     "answerId": "w237-1",
+     "text": "in",
+     "correct": false
+    },
+    {
+     "answerId": "w237-2",
+     "text": "under",
+     "correct": false
+    },
+    {
+     "answerId": "w237-3",
+     "text": "at",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w238",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Prepositions",
+   "word": 238,
+   "prompt": "I am ___ Taiwan.",
+   "answers": [
+    {
+     "answerId": "w238-0",
+     "text": "from",
+     "correct": true
+    },
+    {
+     "answerId": "w238-1",
+     "text": "under",
+     "correct": false
+    },
+    {
+     "answerId": "w238-2",
+     "text": "at",
+     "correct": false
+    },
+    {
+     "answerId": "w238-3",
+     "text": "by",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w239",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Prepositions",
+   "word": 239,
+   "prompt": "Where is the ball? It is ___ the table.",
+   "answers": [
+    {
+     "answerId": "w239-0",
+     "text": "under",
+     "correct": true
+    },
+    {
+     "answerId": "w239-1",
+     "text": "in",
+     "correct": false
+    },
+    {
+     "answerId": "w239-2",
+     "text": "on",
+     "correct": false
+    },
+    {
+     "answerId": "w239-3",
+     "text": "next to",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "drawn-under.svg"
+   }
+  },
+  {
+   "itemId": "w240",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Prepositions",
+   "word": 240,
+   "prompt": "Where is the ball? It is ___ the box.",
+   "answers": [
+    {
+     "answerId": "w240-0",
+     "text": "next to",
+     "correct": true
+    },
+    {
+     "answerId": "w240-1",
+     "text": "in",
+     "correct": false
+    },
+    {
+     "answerId": "w240-2",
+     "text": "on",
+     "correct": false
+    },
+    {
+     "answerId": "w240-3",
+     "text": "under",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "drawn-next-to.svg"
+   }
+  },
+  {
+   "itemId": "w241",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Prepositions",
+   "word": 241,
+   "prompt": "This gift is ___ you. Happy birthday!",
+   "answers": [
+    {
+     "answerId": "w241-0",
+     "text": "for",
+     "correct": true
+    },
+    {
+     "answerId": "w241-1",
+     "text": "under",
+     "correct": false
+    },
+    {
+     "answerId": "w241-2",
+     "text": "at",
+     "correct": false
+    },
+    {
+     "answerId": "w241-3",
+     "text": "in",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w242",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Prepositions",
+   "word": 242,
+   "prompt": "I go ___ school every day.",
+   "answers": [
+    {
+     "answerId": "w242-0",
+     "text": "to",
+     "correct": true
+    },
+    {
+     "answerId": "w242-1",
+     "text": "under",
+     "correct": false
+    },
+    {
+     "answerId": "w242-2",
+     "text": "on",
+     "correct": false
+    },
+    {
+     "answerId": "w242-3",
+     "text": "for",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w243",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 243,
+   "prompt": "I ___ rice for lunch.",
+   "answers": [
+    {
+     "answerId": "w243-0",
+     "text": "eat",
+     "correct": true
+    },
+    {
+     "answerId": "w243-1",
+     "text": "read",
+     "correct": false
+    },
+    {
+     "answerId": "w243-2",
+     "text": "sleep",
+     "correct": false
+    },
+    {
+     "answerId": "w243-3",
+     "text": "swim",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w244",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 244,
+   "prompt": "I ___ to school by bus.",
+   "answers": [
+    {
+     "answerId": "w244-0",
+     "text": "go",
+     "correct": true
+    },
+    {
+     "answerId": "w244-1",
+     "text": "eat",
+     "correct": false
+    },
+    {
+     "answerId": "w244-2",
+     "text": "sleep",
+     "correct": false
+    },
+    {
+     "answerId": "w244-3",
+     "text": "read",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w245",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 245,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w245-0",
+     "text": "sleep",
+     "correct": true
+    },
+    {
+     "answerId": "w245-1",
+     "text": "eat",
+     "correct": false
+    },
+    {
+     "answerId": "w245-2",
+     "text": "read",
+     "correct": false
+    },
+    {
+     "answerId": "w245-3",
+     "text": "sing",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F634.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F634, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w246",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 246,
+   "prompt": "I ___ apples. They are my favorite fruit.",
+   "answers": [
+    {
+     "answerId": "w246-0",
+     "text": "like",
+     "correct": true
+    },
+    {
+     "answerId": "w246-1",
+     "text": "sleep",
+     "correct": false
+    },
+    {
+     "answerId": "w246-2",
+     "text": "swim",
+     "correct": false
+    },
+    {
+     "answerId": "w246-3",
+     "text": "go",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w247",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 247,
+   "prompt": "I'm hungry. I ___ a sandwich, please.",
+   "answers": [
+    {
+     "answerId": "w247-0",
+     "text": "want",
+     "correct": true
+    },
+    {
+     "answerId": "w247-1",
+     "text": "sleep",
+     "correct": false
+    },
+    {
+     "answerId": "w247-2",
+     "text": "go",
+     "correct": false
+    },
+    {
+     "answerId": "w247-3",
+     "text": "swim",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w248",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 248,
+   "prompt": "I ___ English at school.",
+   "answers": [
+    {
+     "answerId": "w248-0",
+     "text": "study",
+     "correct": true
+    },
+    {
+     "answerId": "w248-1",
+     "text": "sleep",
+     "correct": false
+    },
+    {
+     "answerId": "w248-2",
+     "text": "swim",
+     "correct": false
+    },
+    {
+     "answerId": "w248-3",
+     "text": "go",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w249",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 249,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w249-0",
+     "text": "walk",
+     "correct": true
+    },
+    {
+     "answerId": "w249-1",
+     "text": "swim",
+     "correct": false
+    },
+    {
+     "answerId": "w249-2",
+     "text": "fly",
+     "correct": false
+    },
+    {
+     "answerId": "w249-3",
+     "text": "sleep",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F6B6.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F6B6, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w250",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 250,
+   "prompt": "I ___ a hat on my head.",
+   "answers": [
+    {
+     "answerId": "w250-0",
+     "text": "wear",
+     "correct": true
+    },
+    {
+     "answerId": "w250-1",
+     "text": "eat",
+     "correct": false
+    },
+    {
+     "answerId": "w250-2",
+     "text": "sleep",
+     "correct": false
+    },
+    {
+     "answerId": "w250-3",
+     "text": "fly",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w251",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 251,
+   "prompt": "Pick the word.",
+   "answers": [
+    {
+     "answerId": "w251-0",
+     "text": "cook",
+     "correct": true
+    },
+    {
+     "answerId": "w251-1",
+     "text": "swim",
+     "correct": false
+    },
+    {
+     "answerId": "w251-2",
+     "text": "fly",
+     "correct": false
+    },
+    {
+     "answerId": "w251-3",
+     "text": "read",
+     "correct": false
+    }
+   ],
+   "picture": {
+    "image": "om-1F9D1-200D-1F373.svg"
+   },
+   "credits": [
+    {
+     "link": "https://openmoji.org",
+     "note": "OpenMoji 1F9D1-200D-1F373, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "itemId": "w252",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 252,
+   "prompt": "I ___ basketball with my friends.",
+   "answers": [
+    {
+     "answerId": "w252-0",
+     "text": "play",
+     "correct": true
+    },
+    {
+     "answerId": "w252-1",
+     "text": "eat",
+     "correct": false
+    },
+    {
+     "answerId": "w252-2",
+     "text": "sleep",
+     "correct": false
+    },
+    {
+     "answerId": "w252-3",
+     "text": "cook",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w253",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 253,
+   "prompt": "I ___ two brothers.",
+   "answers": [
+    {
+     "answerId": "w253-0",
+     "text": "have",
+     "correct": true
+    },
+    {
+     "answerId": "w253-1",
+     "text": "am",
+     "correct": false
+    },
+    {
+     "answerId": "w253-2",
+     "text": "is",
+     "correct": false
+    },
+    {
+     "answerId": "w253-3",
+     "text": "are",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w254",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 254,
+   "prompt": "Birds can ___ in the sky.",
+   "answers": [
+    {
+     "answerId": "w254-0",
+     "text": "fly",
+     "correct": true
+    },
+    {
+     "answerId": "w254-1",
+     "text": "cook",
+     "correct": false
+    },
+    {
+     "answerId": "w254-2",
+     "text": "read",
+     "correct": false
+    },
+    {
+     "answerId": "w254-3",
+     "text": "swim",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w255",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Other Verbs",
+   "word": 255,
+   "prompt": "___ you for the gift!",
+   "answers": [
+    {
+     "answerId": "w255-0",
+     "text": "Thank",
+     "correct": true
+    },
+    {
+     "answerId": "w255-1",
+     "text": "Want",
+     "correct": false
+    },
+    {
+     "answerId": "w255-2",
+     "text": "Like",
+     "correct": false
+    },
+    {
+     "answerId": "w255-3",
+     "text": "Have",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w256",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Others",
+   "word": 256,
+   "prompt": "Are you a student? ___, I am.",
+   "answers": [
+    {
+     "answerId": "w256-0",
+     "text": "Yes",
+     "correct": true
+    },
+    {
+     "answerId": "w256-1",
+     "text": "No",
+     "correct": false
+    },
+    {
+     "answerId": "w256-2",
+     "text": "Not",
+     "correct": false
+    },
+    {
+     "answerId": "w256-3",
+     "text": "There",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w257",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Others",
+   "word": 257,
+   "prompt": "Are you a teacher? ___, I'm not. I'm a student.",
+   "answers": [
+    {
+     "answerId": "w257-0",
+     "text": "No",
+     "correct": true
+    },
+    {
+     "answerId": "w257-1",
+     "text": "Yes",
+     "correct": false
+    },
+    {
+     "answerId": "w257-2",
+     "text": "Not",
+     "correct": false
+    },
+    {
+     "answerId": "w257-3",
+     "text": "Other",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w258",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Others",
+   "word": 258,
+   "prompt": "I am ___ sad. I'm happy.",
+   "answers": [
+    {
+     "answerId": "w258-0",
+     "text": "not",
+     "correct": true
+    },
+    {
+     "answerId": "w258-1",
+     "text": "yes",
+     "correct": false
+    },
+    {
+     "answerId": "w258-2",
+     "text": "there",
+     "correct": false
+    },
+    {
+     "answerId": "w258-3",
+     "text": "other",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w259",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Others",
+   "word": 259,
+   "prompt": "___ is a cat under the table.",
+   "answers": [
+    {
+     "answerId": "w259-0",
+     "text": "There",
+     "correct": true
+    },
+    {
+     "answerId": "w259-1",
+     "text": "Yes",
+     "correct": false
+    },
+    {
+     "answerId": "w259-2",
+     "text": "No",
+     "correct": false
+    },
+    {
+     "answerId": "w259-3",
+     "text": "Not",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "itemId": "w260",
+   "type": "multiple-choice",
+   "hidden": false,
+   "section": "Others",
+   "word": 260,
+   "prompt": "I have two pens. One is red. The ___ is blue.",
+   "answers": [
+    {
+     "answerId": "w260-0",
+     "text": "other",
+     "correct": true
+    },
+    {
+     "answerId": "w260-1",
+     "text": "not",
+     "correct": false
+    },
+    {
+     "answerId": "w260-2",
+     "text": "yes",
+     "correct": false
+    },
+    {
+     "answerId": "w260-3",
+     "text": "there",
+     "correct": false
+    }
+   ]
+  }
+ ]
+}
